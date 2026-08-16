@@ -21,6 +21,7 @@ const translations = {
         'index.hero.contact': 'Contact Me',
         // ── Index · Featured Projects ──
         'index.featured.title': 'Featured <span>Projects</span>',
+        'index.rag.desc':       'RAG - Question Answering based on RAG for Italian texts: Combines a retrieval module with a generation module to produce answers on recovered documents. Used to reduce hallucinations of generative models by providing external evidence.',
         'index.escape.desc':    'Escape Room Multiplayer Game is a real-time web application where players collaborate to solve puzzles and overcome challenges within a fixed time limit.',
         'index.fitflow.desc':   'FitFlow is a cross-platform application (iOS, MacOS, Android, Desktop) developed with .NET MAUI that offers a comprehensive solution for gym management.',
         'index.learn':   'Learn More',
@@ -87,6 +88,7 @@ const translations = {
         'projects.filter.desktop': 'Desktop Applications',
         'projects.filter.mobile':  'Mobile Apps',
         // ── Projects · Cards ──
+        'projects.rag.p':       'RAG - Question Answering based on RAG for Italian texts: Combines a retrieval module (recovery of relevant texts) with a generation module to produce answers on the recovered documents. Employed to reduce hallucinations of generative models by providing external evidence, allowing updated answers without retraining the generator.',
         'projects.escape.p':    'Escape Room Multiplayer Game is a real-time web application where players collaborate to solve puzzles and overcome challenges within a fixed time limit. The game features interactive elements, timer countdowns, and team coordination.',
         'projects.fitflow.p':   'A cross-platform application (iOS, MacOS, Android, Desktop) built with .NET MAUI that manages gym customers, personal trainers, workout plans, equipment, and a booking system to provide a pre-scheduled training plan, saving time.',
         'projects.risk.p':      'Risk is a multiplayer desktop application inspired by the board game Risiko, developed entirely in Scala. The project features a modular and functional architecture, supporting two game modes: local and online.',
@@ -134,6 +136,7 @@ const translations = {
         'index.hero.contact': 'Contattami',
         // ── Index · Featured Projects ──
         'index.featured.title': 'Progetti in <span>Evidenza</span>',
+        'index.rag.desc':       'RAG - Question Answering basato su RAG per testi in italiano: Combina un modulo di retrieval con un modulo di generazione per produrre risposte sui documenti recuperati. Impiegato per ridurre le hallucination dei modelli generativi.',
         'index.escape.desc':    'Escape Room è un gioco multiplayer in tempo reale in cui i giocatori collaborano per risolvere enigmi e superare sfide entro un limite di tempo.',
         'index.fitflow.desc':   "FitFlow è un'applicazione multi-piattaforma (iOS, MacOS, Android, Desktop) sviluppata con .NET MAUI che offre una soluzione completa per la gestione della palestra.",
         'index.learn':   'Scopri',
@@ -200,6 +203,7 @@ const translations = {
         'projects.filter.desktop': 'Applicazioni Desktop',
         'projects.filter.mobile':  'App Mobile',
         // ── Projects · Cards ──
+        'projects.rag.p':       'RAG - Question Answering basato su RAG per testi in italiano: Combina un modulo di retrieval (recupero di testi rilevanti) con un modulo di generazione per produrre risposte sui documenti recuperati. Impiegato per ridurre le hallucination dei modelli generativi fornendo evidenza esterna, permettendo risposte aggiornate senza ri-addestrare il generatore.',
         'projects.escape.p':    'Escape Room è un gioco multiplayer in tempo reale dove i giocatori collaborano per risolvere enigmi entro un limite di tempo. Include elementi interattivi, countdown e coordinamento di squadra.',
         'projects.fitflow.p':   'App multi-piattaforma (iOS, MacOS, Android, Desktop) con .NET MAUI che gestisce clienti, personal trainer, piani di allenamento, attrezzature e un sistema di prenotazione.',
         'projects.risk.p':      'Applicazione desktop multiplayer ispirata a Risiko, sviluppata interamente in Scala. Architettura modulare e funzionale con supporto per modalità locale e online.',
