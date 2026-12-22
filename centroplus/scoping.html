@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scoping | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="scoping.html" class="active"><span class="num">1</span><span>Scoping</span></a><ul class="sub"><li><a href="doc/scoping-01-analisi-stakeholder.html">01 – Analisi degli stakeholder</a></li><li><a href="doc/scoping-02-desideri-e-bisogni.html">02 – Desideri e bisogni</a></li><li><a href="doc/scoping-03-cos-conditions-of-satisfaction.html">03 – CoS (Conditions of Satisfaction)</a></li><li><a href="doc/scoping-04-analisi-di-mercato.html">04 – Analisi di mercato</a></li><li><a href="doc/scoping-05-analisi-finanziaria.html">05 – Analisi finanziaria</a></li><li><a href="doc/scoping-06-swot.html">06 – Analisi SWOT</a></li><li><a href="doc/scoping-07-pos-project-overview-statement.html">07 – Project Overview Statement (POS)</a></li><li><a href="doc/scoping-08-rbs-requirements-breakdown-structure.html">08 – RBS (Requirements Breakdown Structure)</a></li><li><a href="doc/scoping-09-stato-del-progetto.html">09 – Stato del progetto (fine Scoping)</a></li><li class="label">Verbali</li><li><a href="doc/verbale-scoping-meeting-i-bisogni.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting I – Bisogni degli stakeholder</a></li><li><a href="doc/verbale-scoping-meeting-ii-mercato-fattibilita.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting II – Mercato e fattibilità</a></li><li><a href="doc/verbale-scoping-meeting-iii-analisi-tecnica.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting III – Analisi tecnica</a></li></ul></li><li><a href="planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="index.html">CentroPlus</a> › Fase 1</div><div class="md"><h1>Fase di Scoping</h1>
+<p><strong>Obiettivo:</strong> chiarire fin dall'inizio cosa realizzerà il progetto, perché, per chi, con quali vincoli, rischi e opportunità, e verificarne la fattibilità economica prima di investire nella pianificazione.</p>
+<p><strong>Periodo:</strong> 4 – 15 gennaio 2027.</p>
+<p>La fase si articola in <strong>tre meeting</strong>, ognuno con uno scopo preciso e partecipanti diversi. Il <strong>Project Manager</strong> e la <strong>Product Owner</strong> partecipano a tutti: il primo guida il processo, la seconda rappresenta il committente e prende le decisioni sul prodotto.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Meeting</th>
+<th>Data</th>
+<th>Scopo</th>
+<th>Documenti prodotti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>I – Bisogni</strong></td>
+<td>7 gen 2027</td>
+<td>Capire chi userà l'app e cosa gli serve davvero</td>
+<td>Analisi stakeholder, Desideri e bisogni, CoS</td>
+</tr>
+<tr>
+<td><strong>II – Mercato e fattibilità</strong></td>
+<td>12 gen 2027</td>
+<td>Make or buy, analisi costi/benefici, obiettivi formalizzati</td>
+<td>Analisi di mercato, Analisi finanziaria, SWOT, POS</td>
+</tr>
+<tr>
+<td><strong>III – Analisi tecnica</strong></td>
+<td>14 gen 2027</td>
+<td>Requisiti funzionali e non funzionali, vincoli tecnici</td>
+<td>RBS, Stato del progetto</td>
+</tr>
+</tbody>
+</table></div>
+<p>I verbali (ordine del giorno, partecipanti, sintesi dello svolgimento, decisioni e azioni) sono nella cartella <code>Meeting/</code>.</p>
+<h3 id="documenti-prodotti-nello-scoping">Documenti prodotti nello scoping</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Documento</th>
+<th>Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td><a href="doc/scoping-01-analisi-stakeholder.html"><strong>Analisi degli stakeholder</strong></a></td>
+<td>Elenco degli stakeholder, matrice potere/interesse e strategia di coinvolgimento per ciascuno</td>
+</tr>
+<tr>
+<td>02</td>
+<td><a href="doc/scoping-02-desideri-e-bisogni.html"><strong>Desideri e bisogni</strong></a></td>
+<td>Per ogni stakeholder: cosa chiede (desiderio), di cosa ha davvero bisogno (bisogno) e come lo copre il progetto. Include le personas degli iscritti.</td>
+</tr>
+<tr>
+<td>03</td>
+<td><a href="doc/scoping-03-cos-conditions-of-satisfaction.html"><strong>CoS – Conditions of Satisfaction</strong></a></td>
+<td>Le condizioni concordate con il cliente per considerare il progetto riuscito, cosa è incluso e cosa escluso</td>
+</tr>
+<tr>
+<td>04</td>
+<td><a href="doc/scoping-04-analisi-di-mercato.html"><strong>Analisi di mercato</strong></a></td>
+<td>Alternative disponibili (software già pronti, app per i campi, sviluppo su misura) e valutazione make-or-buy con matrice pesata</td>
+</tr>
+<tr>
+<td>05</td>
+<td><a href="doc/scoping-05-analisi-finanziaria.html"><strong>Analisi finanziaria</strong></a></td>
+<td>Investimento, costi ricorrenti, benefici attesi in tre scenari, ROI, VAN e tempo di rientro, confronto con l'alternativa SaaS</td>
+</tr>
+<tr>
+<td>06</td>
+<td><a href="doc/scoping-06-swot.html"><strong>SWOT</strong></a></td>
+<td>Punti di forza, debolezza, opportunità e minacce</td>
+</tr>
+<tr>
+<td>07</td>
+<td><a href="doc/scoping-07-pos-project-overview-statement.html"><strong>POS – Project Overview Statement</strong></a></td>
+<td>Sintesi del progetto: problema, obiettivo, obiettivi specifici, criteri di successo, assunzioni, rischi e ostacoli</td>
+</tr>
+<tr>
+<td>08</td>
+<td><a href="doc/scoping-08-rbs-requirements-breakdown-structure.html"><strong>RBS – Requirements Breakdown Structure</strong></a></td>
+<td>Requisiti funzionali e non funzionali scomposti ad albero, base delle epic del product backlog</td>
+</tr>
+<tr>
+<td>09</td>
+<td><a href="doc/scoping-09-stato-del-progetto.html"><strong>Stato del progetto</strong></a></td>
+<td>Fotografia del progetto a fine scoping: decisioni prese, questioni aperte, prossimi passi</td>
+</tr>
+</tbody>
+</table></div>
+</div><h2 class="md" style="margin-top:36px">Documenti</h2><div class="doc-list"><a href="doc/scoping-01-analisi-stakeholder.html"><i class="fa-solid fa-file-lines"></i><span>01 – Analisi degli stakeholder</span></a><a href="doc/scoping-02-desideri-e-bisogni.html"><i class="fa-solid fa-file-lines"></i><span>02 – Desideri e bisogni</span></a><a href="doc/scoping-03-cos-conditions-of-satisfaction.html"><i class="fa-solid fa-file-lines"></i><span>03 – CoS (Conditions of Satisfaction)</span></a><a href="doc/scoping-04-analisi-di-mercato.html"><i class="fa-solid fa-file-lines"></i><span>04 – Analisi di mercato</span></a><a href="doc/scoping-05-analisi-finanziaria.html"><i class="fa-solid fa-file-lines"></i><span>05 – Analisi finanziaria</span></a><a href="doc/scoping-06-swot.html"><i class="fa-solid fa-file-lines"></i><span>06 – Analisi SWOT</span></a><a href="doc/scoping-07-pos-project-overview-statement.html"><i class="fa-solid fa-file-lines"></i><span>07 – Project Overview Statement (POS)</span></a><a href="doc/scoping-08-rbs-requirements-breakdown-structure.html"><i class="fa-solid fa-file-lines"></i><span>08 – RBS (Requirements Breakdown Structure)</span></a><a href="doc/scoping-09-stato-del-progetto.html"><i class="fa-solid fa-file-lines"></i><span>09 – Stato del progetto (fine Scoping)</span></a></div><h2 class="md">Verbali delle riunioni</h2><div class="doc-list"><a href="doc/verbale-scoping-meeting-i-bisogni.html"><i class="fa-solid fa-people-group"></i><span>Scoping Meeting I – Bisogni degli stakeholder</span></a><a href="doc/verbale-scoping-meeting-ii-mercato-fattibilita.html"><i class="fa-solid fa-people-group"></i><span>Scoping Meeting II – Mercato e fattibilità</span></a><a href="doc/verbale-scoping-meeting-iii-analisi-tecnica.html"><i class="fa-solid fa-people-group"></i><span>Scoping Meeting III – Analisi tecnica</span></a></div><nav class="pager"><a class="prev" href="index.html"><small>← Precedente</small>Panoramica</a><a class="next" href="planning.html"><small>Successivo →</small>Planning</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

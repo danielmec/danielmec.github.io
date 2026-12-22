@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 – Issue log | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a><ul class="sub"><li><a href="../doc/monitoring-01-burnup-e-velocity.html">01 – Burnup e velocity</a></li><li><a href="../doc/monitoring-02-earned-value.html">02 – Earned Value (AgileEVM)</a></li><li><a href="../doc/monitoring-03-report-mensile-giugno.html">03 – Report mensile di avanzamento (esempio: giugno 2027)</a></li><li><a href="../doc/monitoring-04-issue-log.html" class="active">04 – Issue log</a></li><li><a href="../doc/monitoring-05-registro-rischi-consuntivo.html">05 – Registro dei rischi a consuntivo</a></li></ul></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../monitoring.html">Monitoring & Controlling</a> › Documento 04</div><div class="md"><h1>04 – Issue log</h1>
+<p><em>CentroPlus – aggiornato al 30 luglio 2027</em></p>
+<p>Un <strong>rischio</strong> è un evento che <em>potrebbe</em> accadere. Un <strong>issue</strong> è un problema che <em>è già accaduto</em> e va risolto. Quando un rischio si verifica diventa un issue, e il collegamento è indicato nella colonna &quot;Rischio&quot;.</p>
+<p>Gli issue sono tracciati in Jira (tipo &quot;Impedimento&quot;). Lo Scrum Master li porta al daily, il PM li riporta nel report mensile.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Aperto</th>
+<th>Titolo e descrizione</th>
+<th>Impatto</th>
+<th>Rischio</th>
+<th>Responsabile</th>
+<th>Stato</th>
+<th>Risoluzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>I-01</td>
+<td>03/02 (S0)</td>
+<td><strong>Tornelli di Forlì non compatibili</strong> con il QR: modello vecchio, senza API</td>
+<td>Medio</td>
+<td>R07</td>
+<td>Bianchi</td>
+<td>✅ Chiuso 05/02</td>
+<td>Piano B: tablet con lettore QR a Forlì (storia 3.4 già prevista)</td>
+</tr>
+<tr>
+<td>I-02</td>
+<td>04/02 (S0)</td>
+<td><strong>Dati di Cesena incompleti</strong> al 7% (soglia 5%)</td>
+<td>Medio</td>
+<td>R05</td>
+<td>Bertozzi</td>
+<td>✅ Chiuso 26/02</td>
+<td>La reception completa i record; controllo automatico prima della migrazione</td>
+</tr>
+<tr>
+<td>I-03</td>
+<td>08/03 (S3)</td>
+<td>La <strong>DPIA richiede un consenso esplicito</strong> separato per il certificato medico</td>
+<td>Alto, blocca la R1</td>
+<td>R06</td>
+<td>Meco</td>
+<td>✅ Chiuso 17/03</td>
+<td>CR-01 approvata (+3 SP), DPIA firmata il 17/03</td>
+</tr>
+<tr>
+<td>I-04</td>
+<td>15/03 (S3)</td>
+<td><strong>Apple rifiuta la versione di test:</strong> manca la cancellazione dell'account dall'app</td>
+<td>Alto, blocca la R1</td>
+<td>R11</td>
+<td>Galli</td>
+<td>✅ Chiuso 26/03</td>
+<td>Funzione aggiunta come difetto bloccante nello Sprint 4. Requisito reale: <a href="https://developer.apple.com/support/offering-account-deletion-in-your-app" target="_blank" rel="noopener">App Store Review Guideline 5.1.1(v)</a></td>
+</tr>
+<tr>
+<td>I-05</td>
+<td>05/05 (S7)</td>
+<td><strong>Galli assente 4 giorni</strong> per malattia</td>
+<td>Basso</td>
+<td>R10</td>
+<td>Bianchi (SM)</td>
+<td>✅ Chiuso 11/05</td>
+<td>Conti copre il mobile (supporto da RASCI); 3 SP slittano allo Sprint 8</td>
+</tr>
+<tr>
+<td>I-06</td>
+<td>20/05 (S8)</td>
+<td><strong>Test di carico:</strong> 3,1 s di risposta (obiettivo &lt; 2 s)</td>
+<td>Alto, blocca la R2</td>
+<td>R08</td>
+<td>Bianchi</td>
+<td>✅ Chiuso 24/05</td>
+<td>Cache della disponibilità dei campi: 1,4 s</td>
+</tr>
+<tr>
+<td>I-07</td>
+<td>01/06 (S9)</td>
+<td><strong>12 difetti</strong> segnalati da Forlì nella prima settimana</td>
+<td>Medio</td>
+<td>–</td>
+<td>Valentini</td>
+<td>✅ Chiuso 11/06</td>
+<td>Corretti nello Sprint 9; il 15% della capacità viene riservato al supporto</td>
+</tr>
+<tr>
+<td>I-08</td>
+<td>02/06 (S9)</td>
+<td><strong>Account dei pagamenti non ancora verificato</strong> dal fornitore</td>
+<td>Medio</td>
+<td>R12</td>
+<td>Ricci</td>
+<td>✅ Chiuso 25/06</td>
+<td>Storie dei pagamenti spostate allo Sprint 11, sostituite con l'agenda PT</td>
+</tr>
+<tr>
+<td>I-09</td>
+<td>03/05</td>
+<td><strong>Adozione bassa tra gli over 60</strong> di Cesena (28% contro una media del 46%)</td>
+<td>Medio</td>
+<td>R02</td>
+<td>Bertozzi</td>
+<td>🟡 In monitoraggio</td>
+<td>Migliorie di leggibilità (M-03), pomeriggi di assistenza in reception; verifica a ottobre</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Riepilogo:</strong> 9 issue aperti, 8 chiusi, 1 in monitoraggio. Tempo medio di risoluzione: circa 9 giorni. <strong>Nessun issue ha fatto slittare una release.</strong></p>
+</div><nav class="pager"><a class="prev" href="../doc/monitoring-03-report-mensile-giugno.html"><small>← Precedente</small>03 – Report mensile di avanzamento (esempio: giugno 2027)</a><a class="next" href="../doc/monitoring-05-registro-rischi-consuntivo.html"><small>Successivo →</small>05 – Registro dei rischi a consuntivo</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>02 – Earned Value (AgileEVM) | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a><ul class="sub"><li><a href="../doc/monitoring-01-burnup-e-velocity.html">01 – Burnup e velocity</a></li><li><a href="../doc/monitoring-02-earned-value.html" class="active">02 – Earned Value (AgileEVM)</a></li><li><a href="../doc/monitoring-03-report-mensile-giugno.html">03 – Report mensile di avanzamento (esempio: giugno 2027)</a></li><li><a href="../doc/monitoring-04-issue-log.html">04 – Issue log</a></li><li><a href="../doc/monitoring-05-registro-rischi-consuntivo.html">05 – Registro dei rischi a consuntivo</a></li></ul></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../monitoring.html">Monitoring & Controlling</a> › Documento 02</div><div class="md"><h1>02 – Earned Value (AgileEVM)</h1>
+<p><em>CentroPlus – fase di sviluppo, Sprint 1–12</em></p>
+<h2 id="metodo">Metodo</h2>
+<p>In Scrum il &quot;lavoro completato&quot; si misura in story point, quindi si usa l'<strong>AgileEVM</strong>, cioè l'Earned Value adattato agli sprint.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Grandezza</th>
+<th>Come si calcola</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>BAC</strong> (budget della fase di sviluppo)</td>
+<td>Costo pianificato del personale degli Sprint 1–12 = <strong>109.008 €</strong></td>
+</tr>
+<tr>
+<td><strong>PV</strong> (valore pianificato)</td>
+<td>Costo pianificato cumulato fino allo sprint (dal documento <em>Budget</em>)</td>
+</tr>
+<tr>
+<td><strong>EV</strong> (valore guadagnato)</td>
+<td>BAC × (SP completati ÷ SP totali dello scope attuale)</td>
+</tr>
+<tr>
+<td><strong>AC</strong> (costo reale)</td>
+<td>Costo effettivo cumulato, dai fogli ore</td>
+</tr>
+<tr>
+<td><strong>SPI</strong> = EV / PV · <strong>CPI</strong> = EV / AC</td>
+<td>&gt; 1 = meglio del piano · &lt; 1 = peggio</td>
+</tr>
+<tr>
+<td><strong>EAC</strong> = BAC / CPI</td>
+<td>Previsione del costo finale</td>
+</tr>
+</tbody>
+</table></div>
+<p>Scoping, planning, Sprint 0 e chiusura sono a costo fisso e vengono confrontati a consuntivo (vedi sotto).</p>
+<p><img src="../img/earned_value.png" alt="Earned Value" /></p>
+<h2 id="andamento-ai-punti-di-controllo">Andamento ai punti di controllo</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Punto di controllo</th>
+<th>SP fatti / totali</th>
+<th>PV</th>
+<th>EV</th>
+<th>AC</th>
+<th>SPI</th>
+<th>CPI</th>
+<th>EAC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fine S4 – R1</td>
+<td>74 / 217</td>
+<td>36.028 €</td>
+<td>37.173 €</td>
+<td>36.384 €</td>
+<td>1,03</td>
+<td>1,02</td>
+<td>106.694 €</td>
+</tr>
+<tr>
+<td>Fine S8 – R2</td>
+<td>162 / 225</td>
+<td>72.980 €</td>
+<td>78.486 €</td>
+<td>73.336 €</td>
+<td>1,08</td>
+<td>1,07</td>
+<td>101.856 €</td>
+</tr>
+<tr>
+<td>Fine S9</td>
+<td>176 / 233</td>
+<td>81.294 €</td>
+<td>82.341 €</td>
+<td>82.006 €</td>
+<td>1,01</td>
+<td>1,00</td>
+<td>108.565 €</td>
+</tr>
+<tr>
+<td>Fine S10</td>
+<td>194 / 225</td>
+<td>90.532 €</td>
+<td>93.989 €</td>
+<td>92.212 €</td>
+<td>1,04</td>
+<td>1,02</td>
+<td>106.947 €</td>
+</tr>
+<tr>
+<td><strong>Fine S12 – R3</strong></td>
+<td><strong>225 / 225</strong></td>
+<td><strong>109.008 €</strong></td>
+<td><strong>109.008 €</strong></td>
+<td><strong>111.808 €</strong></td>
+<td><strong>1,00</strong></td>
+<td><strong>0,97</strong></td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lettura">Lettura</h2>
+<ul>
+<li><strong>Fino alla R2 il progetto è avanti e sotto costo</strong> (SPI e CPI intorno a 1,07): la velocity è sopra la stima.</li>
+<li><strong>Nello Sprint 9 gli indici scendono a 1,0</strong> per due motivi:
+<ul>
+<li>la velocity cala;</li>
+<li>lo scope cresce (+8 SP di migliorie per gli over 60), quindi la percentuale completata si abbassa.</li>
+</ul>
+</li>
+<li><strong>Attenzione all'effetto della riduzione dello scope:</strong> nello Sprint 10 l'EV &quot;salta&quot; perché la quota divisa (8 SP) esce dallo scope. È un limite noto dell'AgileEVM: quando lo scope cambia, l'EV va letto insieme al burnup, non da solo.</li>
+<li><strong>A fine progetto:</strong> CPI 0,97, cioè <strong>+2.800 € sul personale</strong> dello sviluppo. Sono le giornate extra di tester e UX nella R3 (UAT su 3 sedi, migliorie per gli over 60).</li>
+</ul>
+<h2 id="consuntivo-dell-intero-progetto">Consuntivo dell'intero progetto</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Voce</th>
+<th>Budget</th>
+<th>Consuntivo</th>
+<th>Scostamento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scoping e planning</td>
+<td>8.809 €</td>
+<td>8.809 €</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Sprint 0</td>
+<td>4.619 €</td>
+<td>4.619 €</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Sviluppo (S1–S12)</td>
+<td>109.008 €</td>
+<td>111.808 €</td>
+<td>+2.800 €</td>
+</tr>
+<tr>
+<td>Chiusura</td>
+<td>5.199 €</td>
+<td>5.199 €</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Altri costi</td>
+<td>7.000 €</td>
+<td>7.700 €</td>
+<td>+700 € (ambiente per il test di carico, trasferte a Rimini)</td>
+</tr>
+<tr>
+<td><strong>Totale (BAC)</strong></td>
+<td><strong>134.635 €</strong></td>
+<td><strong>138.135 €</strong></td>
+<td><strong>+3.500 € (+2,6%)</strong></td>
+</tr>
+<tr>
+<td>Contingency</td>
+<td>13.464 €</td>
+<td>3.500 € usati</td>
+<td><strong>9.964 € non usati</strong></td>
+</tr>
+<tr>
+<td><strong>Budget totale</strong></td>
+<td><strong>148.099 €</strong></td>
+<td><strong>138.135 €</strong></td>
+<td><strong>−9.964 €</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Lo sforamento rispetto al BAC è coperto dalla contingency, ed era previsto proprio per questo. Il margine di AppForge sale da 26.901 € (pianificato) a <strong>36.865 € (21%)</strong>.</p>
+</div><nav class="pager"><a class="prev" href="../doc/monitoring-01-burnup-e-velocity.html"><small>← Precedente</small>01 – Burnup e velocity</a><a class="next" href="../doc/monitoring-03-report-mensile-giugno.html"><small>Successivo →</small>03 – Report mensile di avanzamento (esempio: giugno 2027)</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

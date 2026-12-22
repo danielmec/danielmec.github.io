@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>03 – Diario degli sprint | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a><ul class="sub"><li><a href="../doc/execution-01-regole-del-team.html">01 – Regole operative del team</a></li><li><a href="../doc/execution-02-gestione-delle-modifiche.html">02 – Gestione delle modifiche e registro delle change request</a></li><li><a href="../doc/execution-03-diario-degli-sprint.html" class="active">03 – Diario degli sprint</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-sprint-01-planning.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 1 – Sprint Planning</a></li><li><a href="../doc/verbale-sprint-04-review-e-retrospettiva.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 4 – Sprint Review (Release 1) e Retrospettiva</a></li><li><a href="../doc/verbale-steering-committee-r2.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Release 2 e CR-02</a></li></ul></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../execution.html">Launching ed Execution</a> › Documento 03</div><div class="md"><h1>03 – Diario degli sprint</h1>
+<p><em>CentroPlus – 1 febbraio – 23 luglio 2027</em></p>
+<p>La sintesi di ogni sprint: obiettivo, story point pianificati e completati, eventi rilevanti. Una storia conta come completata solo se rispetta la Definition of Done.</p>
+<h2 id="sprint-0-1-5-febbraio-fondamenta">Sprint 0 (1–5 febbraio): fondamenta</h2>
+<ul>
+<li>Ambienti di test e produzione, pipeline di rilascio e design system pronti.</li>
+<li><strong>Spike sui tornelli:</strong> quelli di Cesena accettano il QR tramite API ✅; quelli di Forlì sono un modello vecchio e non lo accettano ❌. Si attiva il <strong>piano B del rischio R07</strong>: tablet con lettore QR a Forlì, già previsto dalla storia 3.4, quindi senza costi aggiuntivi di sviluppo.</li>
+<li><strong>Pulizia dei dati:</strong> a Cesena il 7% dei record è incompleto, oltre la soglia del 5% (trigger del rischio R05). La reception completa i dati entro febbraio.</li>
+</ul>
+<h2 id="release-1-mvp-cesena">Release 1 – MVP Cesena</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Sprint</th>
+<th>Obiettivo dello sprint</th>
+<th>Pianificati</th>
+<th>Completati</th>
+<th>Eventi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S1 (8–19 feb)</td>
+<td>Un iscritto può registrarsi e accedere</td>
+<td>20</td>
+<td>17</td>
+<td>Rodaggio: la storia 2.2 slitta allo sprint 2</td>
+</tr>
+<tr>
+<td>S2 (22 feb–5 mar)</td>
+<td>Un iscritto può prenotare e disdire un corso</td>
+<td>21</td>
+<td>21</td>
+<td></td>
+</tr>
+<tr>
+<td>S3 (8–19 mar)</td>
+<td>Certificato medico e notifiche</td>
+<td>22</td>
+<td>22</td>
+<td><strong>CR-01</strong> (consenso per i dati sanitari, +3 SP). <strong>DPIA approvata il 17/03</strong> (M1 ✅). Apple rifiuta la prima versione di test perché manca la cancellazione dell'account in app: corretta come difetto nello Sprint 4 (I-04)</td>
+</tr>
+<tr>
+<td>S4 (22 mar–2 apr)</td>
+<td>Backoffice reception e migrazione di Cesena</td>
+<td>14</td>
+<td>14</td>
+<td>9 giorni (Pasquetta), più UAT e formazione</td>
+</tr>
+<tr>
+<td><strong>Totale R1</strong></td>
+<td></td>
+<td></td>
+<td><strong>74</strong></td>
+<td><strong>R1 in esercizio a Cesena il 2/04 (M2 ✅)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Dopo la R1:</strong> 4 settimane dopo il rilascio il <strong>46%</strong> degli iscritti di Cesena usa l'app, sopra la soglia di allarme del 40% (R02). Gli over 60 restano sotto la media e chiedono più leggibilità (→ M-03).</p>
+<h2 id="release-2-campi-e-accesso-cesena-forlì">Release 2 – Campi e accesso (Cesena + Forlì)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Sprint</th>
+<th>Obiettivo dello sprint</th>
+<th>Pianificati</th>
+<th>Completati</th>
+<th>Eventi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S5 (5–16 apr)</td>
+<td>Prenotazione dei campi indoor</td>
+<td>23</td>
+<td>23</td>
+<td>Velocity in crescita: si anticipano storie Should dalla R3</td>
+</tr>
+<tr>
+<td>S6 (19–30 apr)</td>
+<td>QR code e accesso alle sedi</td>
+<td>24</td>
+<td>24</td>
+<td><strong>CR-02</strong> (tornei di padel) presentata dallo sponsor</td>
+</tr>
+<tr>
+<td>S7 (3–14 mag)</td>
+<td>Tornelli e lista d'attesa</td>
+<td>22</td>
+<td>19</td>
+<td>Galli assente 4 giorni (R10, sotto la soglia di allarme): lavoro in coppia, una storia slitta</td>
+</tr>
+<tr>
+<td>S8 (17–28 mag)</td>
+<td>Test di carico, migrazione dei dati, rilascio</td>
+<td>22</td>
+<td>22</td>
+<td><strong>Test di carico: 3,1 s → 1,4 s</strong> dopo l'ottimizzazione (R08)</td>
+</tr>
+<tr>
+<td><strong>Totale R2</strong></td>
+<td></td>
+<td></td>
+<td><strong>88</strong></td>
+<td><strong>R2 in esercizio a Cesena e Forlì il 28/05 (M3 ✅). Tutti i Must completati.</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>I 77 SP previsti per la R2 sono tutti completati. Gli 11 SP in più sono storie della R3 anticipate: profilo famiglia (1.7) e affollamento della sala pesi (2.6).</p>
+<h2 id="release-3-servizi-e-pagamenti-tutte-le-sedi">Release 3 – Servizi e pagamenti (tutte le sedi)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Sprint</th>
+<th>Obiettivo dello sprint</th>
+<th>Pianificati</th>
+<th>Completati</th>
+<th>Eventi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S9 (31 mag–11 giu)</td>
+<td>Pagamento online degli abbonamenti</td>
+<td>20</td>
+<td>14</td>
+<td>Festa della Repubblica. Correzione di difetti segnalati da Forlì. <strong>Verifica dell'account dei pagamenti in ritardo</strong> (R12): le storie dei pagamenti vengono sostituite dall'agenda PT</td>
+</tr>
+<tr>
+<td>S10 (14–25 giu)</td>
+<td>Agenda PT e migliorie per gli over 60</td>
+<td>20</td>
+<td>18</td>
+<td>Monte Carlo rifatto con la velocity dello Sprint 9: probabilità di completare tutta la R3 al <strong>66%</strong>, al <strong>95%</strong> senza la quota divisa. La <strong>PO la toglie subito</strong> (M-04), invece di scoprirlo l'ultimo giorno</td>
+</tr>
+<tr>
+<td>S11 (28 giu–9 lug)</td>
+<td>Pagamenti online</td>
+<td>20</td>
+<td>17</td>
+<td>Account dei pagamenti attivo dal 25/06</td>
+</tr>
+<tr>
+<td>S12 (12–23 lug)</td>
+<td>Statistiche e rilascio di Rimini</td>
+<td>18</td>
+<td>14</td>
+<td>UAT nelle 3 sedi e formazione a Rimini</td>
+</tr>
+<tr>
+<td><strong>Totale R3</strong></td>
+<td></td>
+<td></td>
+<td><strong>63</strong></td>
+<td><strong>R3 in esercizio nelle 3 sedi il 23/07 (M4 ✅)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="riepilogo">Riepilogo</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Valore</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP completati</td>
+<td><strong>225</strong> su 233 finali (214 iniziali + 3 della CR-01 + 16 dallo scope bank)</td>
+</tr>
+<tr>
+<td>Non completati</td>
+<td>8 SP: quota divisa del campo (Could), spostata nella roadmap</td>
+</tr>
+<tr>
+<td>Velocity media</td>
+<td>18,8 SP/sprint (stima: 22) · R1 18,5 · R2 22,0 · R3 15,8</td>
+</tr>
+<tr>
+<td>Release</td>
+<td><strong>Tutte e 3 nei tempi previsti</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Lettura.</strong> Il calo della velocity nella R3 non dipende dallo sviluppo ma dal lavoro non pianificato: correzione di difetti dalle sedi già attive, UAT su più sedi, dipendenza dal fornitore dei pagamenti. È una delle lezioni apprese del progetto. Grazie al contratto a scope variabile, il calo ha toccato solo una storia Could, senza spostare date né aumentare il prezzo.</p>
+</div><nav class="pager"><a class="prev" href="../doc/execution-02-gestione-delle-modifiche.html"><small>← Precedente</small>02 – Gestione delle modifiche e registro delle change request</a><a class="next" href="../doc/verbale-sprint-01-planning.html"><small>Successivo →</small>Sprint 1 – Sprint Planning</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

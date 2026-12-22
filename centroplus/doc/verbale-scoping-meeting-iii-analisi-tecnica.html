@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scoping Meeting III – Analisi tecnica | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a><ul class="sub"><li><a href="../doc/scoping-01-analisi-stakeholder.html">01 – Analisi degli stakeholder</a></li><li><a href="../doc/scoping-02-desideri-e-bisogni.html">02 – Desideri e bisogni</a></li><li><a href="../doc/scoping-03-cos-conditions-of-satisfaction.html">03 – CoS (Conditions of Satisfaction)</a></li><li><a href="../doc/scoping-04-analisi-di-mercato.html">04 – Analisi di mercato</a></li><li><a href="../doc/scoping-05-analisi-finanziaria.html">05 – Analisi finanziaria</a></li><li><a href="../doc/scoping-06-swot.html">06 – Analisi SWOT</a></li><li><a href="../doc/scoping-07-pos-project-overview-statement.html">07 – Project Overview Statement (POS)</a></li><li><a href="../doc/scoping-08-rbs-requirements-breakdown-structure.html">08 – RBS (Requirements Breakdown Structure)</a></li><li><a href="../doc/scoping-09-stato-del-progetto.html">09 – Stato del progetto (fine Scoping)</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-scoping-meeting-i-bisogni.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting I – Bisogni degli stakeholder</a></li><li><a href="../doc/verbale-scoping-meeting-ii-mercato-fattibilita.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting II – Mercato e fattibilità</a></li><li><a href="../doc/verbale-scoping-meeting-iii-analisi-tecnica.html" class="active"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting III – Analisi tecnica</a></li></ul></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../scoping.html">Scoping</a> › Verbale</div><div class="md"><h1>Scoping Meeting III – Analisi tecnica</h1>
+<p><strong>Data:</strong> 14 gennaio 2027, 14:00–17:00 · <strong>Luogo:</strong> sede AppForge, Cesena · <strong>Moderatore:</strong> Daniel Meco · <strong>Verbalizzante:</strong> Federico Bianchi</p>
+<h2 id="partecipanti">Partecipanti</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Nome</th>
+<th>Ruolo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Daniel Meco</td>
+<td>Project Manager</td>
+</tr>
+<tr>
+<td>Chiara Bertozzi</td>
+<td>Product Owner</td>
+</tr>
+<tr>
+<td>Federico Bianchi</td>
+<td>Sviluppatore senior, Scrum Master</td>
+</tr>
+<tr>
+<td>Martina Lombardi</td>
+<td>UX/UI designer</td>
+</tr>
+<tr>
+<td>Giacomo Mazzotti</td>
+<td>Responsabile campi (prima ora)</td>
+</tr>
+<tr>
+<td>Avv. Laura Bassi</td>
+<td>DPO (30 minuti, collegata)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ordine-del-giorno">Ordine del giorno</h2>
+<ol>
+<li>Costruzione dell'RBS</li>
+<li>Requisiti non funzionali</li>
+<li>Integrazioni: tornelli, pagamenti, store</li>
+<li>Privacy del certificato medico</li>
+<li>Priorità MoSCoW indicative</li>
+</ol>
+<h2 id="sintesi">Sintesi</h2>
+<ul>
+<li><strong>RBS.</strong> Partendo dai desideri e bisogni si individuano 8 aree e 29 requisiti. Ogni area funzionale diventerà una epic.</li>
+<li><strong>Prestazioni.</strong> Il venerdì alle 12:00 si aprono le prenotazioni del padel e centinaia di utenti si collegano insieme. Requisito: 500 utenti contemporanei, con risposta in meno di 2 secondi.</li>
+<li><strong>Tornelli.</strong> Non è noto se accettino il QR code: va verificato nello Sprint 0. Piano B: tablet con lettore QR.</li>
+<li><strong>App mobile multipiattaforma.</strong> Un solo codice per iOS e Android, coerente con un team di 3 sviluppatori.</li>
+<li><strong>Privacy.</strong> La DPO richiede una valutazione d'impatto privacy (DPIA), il consenso esplicito e la cifratura del certificato. La DPIA va approvata prima della R1.</li>
+</ul>
+<h2 id="decisioni">Decisioni</h2>
+<p>RBS approvata · framework multipiattaforma · tablet come piano B · DPIA prerequisito della R1.</p>
+<h2 id="azioni">Azioni</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Azione</th>
+<th>Chi</th>
+<th>Entro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RBS e stato del progetto</td>
+<td>Daniel Meco</td>
+<td>15/01</td>
+</tr>
+<tr>
+<td>Contattare il fornitore dei tornelli</td>
+<td>Daniel Meco</td>
+<td>29/01</td>
+</tr>
+<tr>
+<td>Account Apple e Google</td>
+<td>Federico Bianchi</td>
+<td>29/01</td>
+</tr>
+<tr>
+<td>Avviare la DPIA</td>
+<td>Avv. Laura Bassi</td>
+<td>05/02</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Documenti prodotti:</strong> 08 RBS · 09 Stato del progetto</p>
+</div><nav class="pager"><a class="prev" href="../doc/verbale-scoping-meeting-ii-mercato-fattibilita.html"><small>← Precedente</small>Scoping Meeting II – Mercato e fattibilità</a><a class="next" href="../planning.html"><small>Successivo →</small>Planning</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

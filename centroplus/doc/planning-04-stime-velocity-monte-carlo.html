@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 – Stime, velocity e previsione Monte Carlo | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a><ul class="sub"><li><a href="../doc/planning-01-wbs.html">01 – WBS (Work Breakdown Structure)</a></li><li><a href="../doc/planning-02-product-backlog.html">02 – Product Backlog</a></li><li><a href="../doc/planning-03-priorita-kano-moscow.html">03 – Priorità: modello di Kano + MoSCoW</a></li><li><a href="../doc/planning-04-stime-velocity-monte-carlo.html" class="active">04 – Stime, velocity e previsione Monte Carlo</a></li><li><a href="../doc/planning-05-release-plan-e-gantt.html">05 – Release plan e Gantt</a></li><li><a href="../doc/planning-06-budget.html">06 – Budget</a></li><li><a href="../doc/planning-07-analisi-dei-rischi.html">07 – Analisi dei rischi</a></li><li><a href="../doc/planning-08-piano-di-comunicazione.html">08 – Piano di comunicazione</a></li><li><a href="../doc/planning-09-dor-dod.html">09 – Definition of Ready e Definition of Done</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-planning-kickoff.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Kick-off di progetto</a></li><li><a href="../doc/verbale-planning-meeting-i-backlog.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting I – WBS, backlog e priorità</a></li><li><a href="../doc/verbale-planning-meeting-ii-stime-release.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting II – Stime e release plan</a></li><li><a href="../doc/verbale-planning-meeting-iii-rischi-budget.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting III – Rischi, budget e comunicazione</a></li><li><a href="../doc/verbale-steering-committee-approvazione-piano.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Approvazione del piano (M0)</a></li></ul></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../planning.html">Planning</a> › Documento 04</div><div class="md"><h1>04 – Stime, velocity e previsione Monte Carlo</h1>
+<p><em>CentroPlus – v1.0 – 22 gennaio 2027 (Planning Meeting II)</em></p>
+<h2 id="1-stima-delle-user-story-planning-poker">1. Stima delle user story: planning poker</h2>
+<p>Gli sviluppatori stimano ogni user story in <strong>story point</strong> (1, 2, 3, 5, 8, 13), cioè una misura relativa di complessità e incertezza, non di ore.</p>
+<ul>
+<li>Ogni sviluppatore mostra la propria carta insieme agli altri.</li>
+<li>Se le stime sono lontane, chi ha dato la più alta e chi la più bassa spiegano il loro ragionamento, poi si rivota.</li>
+<li>La storia di riferimento (= 3 SP) è &quot;disdire una prenotazione&quot; (2.2).</li>
+</ul>
+<p><strong>Esempio:</strong> la storia 3.3, integrazione dei tornelli, è partita da stime tra 5 e 21. La discussione ha fatto emergere che l'interfaccia del fornitore è ancora sconosciuta. Il consenso finale è 13, con lo spike dello Sprint 0 per ridurre l'incertezza.</p>
+<h2 id="2-velocity-attesa">2. Velocity attesa</h2>
+<p>Il team non ha ancora uno storico su questo progetto, quindi la velocity è stimata dalla capacità:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Voce</th>
+<th>Ore per sprint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3 sviluppatori × 10 giorni × 6 ore produttive</td>
+<td>180</td>
+</tr>
+<tr>
+<td>− 25% del senior come Scrum Master</td>
+<td>−15</td>
+</tr>
+<tr>
+<td>− eventi Scrum (circa 10%)</td>
+<td>−17</td>
+</tr>
+<tr>
+<td><strong>Capacità netta</strong></td>
+<td><strong>≈ 148 h</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Nei progetti precedenti AppForge ha registrato circa <strong>6,5 ore per story point</strong>, quindi la velocity attesa è <strong>≈ 22 SP/sprint</strong> (intervallo plausibile: 16–28).</p>
+<h2 id="3-previsione-monte-carlo">3. Previsione Monte Carlo</h2>
+<p>Una stima a punto singolo (&quot;22 SP a sprint, quindi finiamo il …&quot;) nasconde l'incertezza. La simulazione Monte Carlo risponde invece alla domanda: <strong>con quale probabilità finiamo in tempo?</strong></p>
+<p><strong>Modello</strong> (20.000 simulazioni):</p>
+<ul>
+<li><strong>velocità media del team</strong> incerta, distribuita in modo triangolare (minimo 16, più probabile 22, massimo 28);</li>
+<li>ogni sprint varia di <strong>±20%</strong> intorno alla media;</li>
+<li>il <strong>primo sprint</strong> rende il 20% in meno (rodaggio);</li>
+<li>nell'ultimo scenario, lo scope cresce fino al <strong>20%</strong> per nuove richieste.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Obiettivo</th>
+<th>Probabilità di riuscita</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1 con lo scope <strong>iniziale</strong> (86 SP) entro lo Sprint 4</td>
+<td><strong>40%</strong> ❌</td>
+</tr>
+<tr>
+<td>R1 con lo scope <strong>ridotto</strong> (71 SP) entro lo Sprint 4</td>
+<td><strong>≈ 87%</strong> ✅</td>
+</tr>
+<tr>
+<td>Tutti i Must (148 SP) entro lo Sprint 8 (R2)</td>
+<td><strong>87%</strong></td>
+</tr>
+<tr>
+<td>Must + Should (196 SP) entro lo Sprint 12</td>
+<td><strong>99%</strong></td>
+</tr>
+<tr>
+<td>Tutto il backlog (214 SP) entro lo Sprint 12</td>
+<td><strong>93%</strong></td>
+</tr>
+<tr>
+<td>Tutto il backlog con <strong>+20% di scope</strong> entro lo Sprint 12</td>
+<td><strong>76%</strong></td>
+</tr>
+<tr>
+<td>Must + Should con <strong>+20% di scope</strong> entro lo Sprint 12</td>
+<td><strong>91%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-decisioni-prese-grazie-alla-simulazione">4. Decisioni prese grazie alla simulazione</h2>
+<ol>
+<li><strong>La R1 è stata ridotta da 86 a 71 SP.</strong> Con lo scope iniziale c'era solo il 40% di probabilità di essere pronti il 2 aprile. Validazione dei certificati, configurazione degli abbonamenti e lista d'attesa (15 SP) sono passate alla R2: nel frattempo la reception continua a controllare i certificati a mano, come fa oggi.</li>
+<li><strong>I Must sono garantiti con buona confidenza (87%) già alla R2</strong>, il che rende sostenibile il contratto a scope variabile.</li>
+<li><strong>I Could sono la variabile di aggiustamento:</strong> se lo scope cresce, sono i primi a uscire.</li>
+<li>La simulazione verrà <strong>ripetuta a ogni release</strong> con la velocity reale misurata (vedi Monitoring &amp; Controlling).</li>
+</ol>
+</div><nav class="pager"><a class="prev" href="../doc/planning-03-priorita-kano-moscow.html"><small>← Precedente</small>03 – Priorità: modello di Kano + MoSCoW</a><a class="next" href="../doc/planning-05-release-plan-e-gantt.html"><small>Successivo →</small>05 – Release plan e Gantt</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Launching ed Execution | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="execution.html" class="active"><span class="num">3</span><span>Launching ed Execution</span></a><ul class="sub"><li><a href="doc/execution-01-regole-del-team.html">01 – Regole operative del team</a></li><li><a href="doc/execution-02-gestione-delle-modifiche.html">02 – Gestione delle modifiche e registro delle change request</a></li><li><a href="doc/execution-03-diario-degli-sprint.html">03 – Diario degli sprint</a></li><li class="label">Verbali</li><li><a href="doc/verbale-sprint-01-planning.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 1 – Sprint Planning</a></li><li><a href="doc/verbale-sprint-04-review-e-retrospettiva.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 4 – Sprint Review (Release 1) e Retrospettiva</a></li><li><a href="doc/verbale-steering-committee-r2.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Release 2 e CR-02</a></li></ul></li><li><a href="monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="index.html">CentroPlus</a> › Fase 3</div><div class="md"><h1>Launching ed Execution</h1>
+<p><strong>Periodo:</strong> 1 febbraio – 23 luglio 2027 (Sprint 0 + 12 sprint, 3 release).</p>
+<p><strong>Launching.</strong> Nello Sprint 0 il team definisce le proprie <strong>regole operative</strong>:</p>
+<ul>
+<li>accordi di lavoro;</li>
+<li>chi decide cosa e con quale stile (consenso per le scelte tecniche, consultivo per prodotto e progetto);</li>
+<li>metodo di problem solving in 5 passi con la tecnica dei &quot;5 perché&quot;;</li>
+<li>gestione dei conflitti.</li>
+</ul>
+<p>Regole esplicite dall'inizio evitano che i conflitti emergano nel momento peggiore, a ridosso di un rilascio.</p>
+<p><strong>Gestione delle modifiche su due livelli.</strong> In Agile le modifiche sono attese, ma non hanno tutte lo stesso peso:</p>
+<ul>
+<li><strong>Tipo A:</strong> le nuove storie che rientrano nello <strong>scope bank</strong> (22 SP riservati nella R3) le decide la PO, senza burocrazia.</li>
+<li><strong>Tipo B:</strong> le modifiche che toccano Must, date o prezzo richiedono una <strong>Change Request formale</strong>, con analisi d'impatto e decisione dello Steering Committee.</li>
+</ul>
+<p>Due casi lo mostrano:</p>
+<ul>
+<li>la <strong>CR-01</strong> (consenso per i dati sanitari, richiesta dalla DPO) è stata approvata e assorbita nella R1;</li>
+<li>la <strong>CR-02</strong> (tornei di padel, 21 SP) è stata <strong>rinviata</strong> a un progetto evolutivo: avrebbe esaurito lo scope bank prima dell'avvio di Forlì e Rimini. A posteriori la scelta si è rivelata corretta, perché lo scope bank è servito per le migliorie richieste dagli over 60.</li>
+</ul>
+<p><strong>Andamento.</strong> Tutte e tre le release sono state rilasciate nei tempi previsti. Diversi rischi del registro si sono verificati e sono stati gestiti con i piani B previsti:</p>
+<ul>
+<li>tornelli di Forlì non compatibili (tablet);</li>
+<li>dati incompleti;</li>
+<li>test di carico fallito al primo tentativo (cache);</li>
+<li>ritardo dei pagamenti (storie scambiate).</li>
+</ul>
+<p>La velocity della R3 è scesa (15,8 contro 22 stimati) per il lavoro non pianificato delle sedi già attive. Rifacendo la previsione Monte Carlo dopo lo Sprint 9, la PO ha rinunciato <strong>subito</strong> a una storia Could (quota divisa), invece di scoprirlo a fine progetto. Risultato: <strong>225 SP completati su 233</strong>, nessuna data spostata, nessun extra-costo.</p>
+<p><strong>Meeting documentati.</strong> Oltre ai meeting di scoping e planning, sono allegati come esempio:</p>
+<ul>
+<li>uno sprint planning (Sprint 1);</li>
+<li>la review e la retrospettiva della R1 (Sprint 4);</li>
+<li>lo Steering Committee della R2, con la decisione sulla CR-02.</li>
+</ul>
+<p>Gli altri eventi Scrum seguono lo stesso formato e non vengono riportati tutti, per non appesantire la documentazione.</p>
+<h3 id="documenti-prodotti-nell-execution">Documenti prodotti nell'execution</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Documento</th>
+<th>Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td><a href="doc/execution-01-regole-del-team.html"><strong>Regole operative del team</strong></a></td>
+<td>Accordi di lavoro, help meeting, stili decisionali, problem solving, conflitti, matrice RASCI delle attività, retrospettive</td>
+</tr>
+<tr>
+<td>02</td>
+<td><a href="doc/execution-02-gestione-delle-modifiche.html"><strong>Gestione delle modifiche</strong></a></td>
+<td>Processo a due livelli, scope bank, modulo CR, registro delle modifiche, analisi d'impatto della CR-02</td>
+</tr>
+<tr>
+<td>03</td>
+<td><a href="doc/execution-03-diario-degli-sprint.html"><strong>Diario degli sprint</strong></a></td>
+<td>Per ogni sprint: obiettivo, SP pianificati e completati, eventi, rischi verificati</td>
+</tr>
+</tbody>
+</table></div>
+</div><h2 class="md" style="margin-top:36px">Documenti</h2><div class="doc-list"><a href="doc/execution-01-regole-del-team.html"><i class="fa-solid fa-file-lines"></i><span>01 – Regole operative del team</span></a><a href="doc/execution-02-gestione-delle-modifiche.html"><i class="fa-solid fa-file-lines"></i><span>02 – Gestione delle modifiche e registro delle change request</span></a><a href="doc/execution-03-diario-degli-sprint.html"><i class="fa-solid fa-file-lines"></i><span>03 – Diario degli sprint</span></a></div><h2 class="md">Verbali delle riunioni</h2><div class="doc-list"><a href="doc/verbale-sprint-01-planning.html"><i class="fa-solid fa-people-group"></i><span>Sprint 1 – Sprint Planning</span></a><a href="doc/verbale-sprint-04-review-e-retrospettiva.html"><i class="fa-solid fa-people-group"></i><span>Sprint 4 – Sprint Review (Release 1) e Retrospettiva</span></a><a href="doc/verbale-steering-committee-r2.html"><i class="fa-solid fa-people-group"></i><span>Steering Committee – Release 2 e CR-02</span></a></div><nav class="pager"><a class="prev" href="planning.html"><small>← Precedente</small>Planning</a><a class="next" href="monitoring.html"><small>Successivo →</small>Monitoring &amp; Controlling</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

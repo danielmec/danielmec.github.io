@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panoramica | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="index.html" class="active"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+
+<section class="hero">
+  <div class="badge">Elaborato di Project Management · Agile / Scrum</div>
+  <h1>CentroPlus</h1>
+  <p>Simulazione della gestione di un progetto software: un'app web e mobile per prenotazioni, abbonamenti e accessi di una catena di tre centri sportivi in Romagna. Dallo scoping alla chiusura, con ogni scelta motivata.</p>
+  <div class="meta">Daniel Meco · Ingegneria e Scienze Informatiche · Università di Bologna, Campus di Cesena</div>
+</section>
+<div class="kpis">
+  <div class="kpi"><b>175.000 €</b><span>prezzo fisso, scope variabile</span></div>
+  <div class="kpi"><b>Feb – Lug 2027</b><span>Sprint 0 + 12 sprint da 2 settimane</span></div>
+  <div class="kpi"><b>3 release</b><span>Cesena, Forlì, Rimini: tutte nei tempi</span></div>
+  <div class="kpi"><b>225 / 233 SP</b><span>tutti i Must e gli Should consegnati</span></div>
+  <div class="kpi"><b>CPI 0,97</b><span>costo +2,6%, coperto dalla contingency</span></div>
+</div>
+<div class="note"><i class="fa-solid fa-circle-info"></i> Progetto simulato a scopo didattico: aziende, persone (tranne il PM) e dati di consuntivo sono fittizi. Le stime di mercato sono basate su fonti reali, citate nei documenti.</div>
+<h2 style="color:var(--dark);margin-bottom:6px">Le fasi del progetto</h2>
+<div class="phases"><a class="phase-card" href="scoping.html"><i class="fa-solid fa-bullseye"></i><h3>1. Scoping</h3><p>Bisogni degli stakeholder, CoS, make or buy, business case, POS e requisiti.</p></a><a class="phase-card" href="planning.html"><i class="fa-solid fa-diagram-project"></i><h3>2. Planning</h3><p>WBS, product backlog, Kano + MoSCoW, stime con Monte Carlo, release plan, budget e rischi.</p></a><a class="phase-card" href="execution.html"><i class="fa-solid fa-person-running"></i><h3>3. Launching ed Execution</h3><p>Regole del team, gestione delle modifiche e diario dei 12 sprint.</p></a><a class="phase-card" href="monitoring.html"><i class="fa-solid fa-chart-line"></i><h3>4. Monitoring & Controlling</h3><p>Burnup, velocity, AgileEVM, report allo sponsor, issue log e rischi a consuntivo.</p></a><a class="phase-card" href="closing.html"><i class="fa-solid fa-flag-checkered"></i><h3>5. Closing</h3><p>Accettazione, passaggio all'esercizio, Post-Implementation Audit e lessons learned.</p></a><a class="phase-card" href="alternative.html"><i class="fa-solid fa-code-branch"></i><h3>Alternative considerate</h3><p>Modelli di ciclo di vita, ruoli, contratto e strumenti scartati, e cosa cambierebbe se…</p></a></div>
+<div class="md"><h2 id="1-contesto">1. Contesto</h2>
+<p>Negli ultimi anni i centri sportivi hanno ampliato molto la propria offerta: accanto alla classica sala pesi propongono corsi di gruppo, corsi dedicati a specifiche fasce di utenti, campi per sport indoor come il padel (in forte crescita in Italia) e servizi individuali come personal trainer e nutrizionista.</p>
+<p>Più l'offerta cresce, più cresce la complessità organizzativa. Molti centri gestiscono ancora prenotazioni, abbonamenti e comunicazioni con strumenti diversi e non integrati: telefono, WhatsApp, fogli Excel, app di terze parti per i campi. Ne derivano sovrapposizioni, posti vuoti, carico di lavoro elevato per il personale e assenza di dati affidabili per le decisioni.</p>
+<p><strong>CentroPlus</strong> è un'applicazione web e mobile che centralizza in un'unica piattaforma:</p>
+<ul>
+<li>la prenotazione di tutte le attività (corsi, sala pesi, campi, servizi individuali);</li>
+<li>la gestione degli abbonamenti, valida su tutte le sedi;</li>
+<li>l'accesso ai centri tramite QR code;</li>
+<li>le comunicazioni con gli iscritti;</li>
+<li>le statistiche per la direzione.</li>
+</ul>
+<h2 id="2-committente">2. Committente</h2>
+<p><strong>Sport Village S.r.l.</strong> è una catena di tre centri sportivi multidisciplinari in Romagna, con circa <strong>4.000 iscritti</strong> e un fatturato di circa <strong>3,1 M€/anno</strong>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Sede</th>
+<th>Iscritti</th>
+<th>Strutture principali</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cesena</strong> (sede principale)</td>
+<td>~1.700</td>
+<td>Sala pesi, 4 sale corsi, 3 campi da padel, 1 campo da calcetto, palazzetto pallavolo/basket</td>
+</tr>
+<tr>
+<td><strong>Forlì</strong></td>
+<td>~1.400</td>
+<td>Sala pesi, 3 sale corsi, 2 campi da padel, 1 campo da calcetto</td>
+</tr>
+<tr>
+<td><strong>Rimini</strong> (aperta nel 2025)</td>
+<td>~900</td>
+<td>Sala pesi, 2 sale corsi, 2 campi da padel</td>
+</tr>
+</tbody>
+</table></div>
+<p>Oggi ogni sede lavora in modo diverso:</p>
+<ul>
+<li><strong>Corsi:</strong> si prenotano per telefono o WhatsApp e si registrano su fogli Excel.</li>
+<li><strong>Campi da padel:</strong> a Cesena si prenotano su un'app di terze parti a pagamento, nelle altre sedi per telefono.</li>
+<li><strong>Abbonamenti:</strong> un gestionale di cassa diverso per ogni sede, quindi un iscritto di Cesena non può allenarsi a Forlì.</li>
+</ul>
+<p>La direzione vuole una piattaforma unica, pronta prima dell'apertura delle iscrizioni della stagione 2027/28 (settembre 2027).</p>
+<h2 id="3-fornitore-e-team">3. Fornitore e team</h2>
+<p>Il progetto è affidato ad <strong>AppForge S.r.l.</strong>, software house di Cesena con 15 dipendenti. Sport Village non ha un reparto IT interno, quindi sviluppare in casa non è un'opzione.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Nome</th>
+<th>Organizzazione</th>
+<th>Ruolo nel progetto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Roberto Fabbri</td>
+<td>Sport Village – Titolare e CEO</td>
+<td><strong>Sponsor</strong></td>
+</tr>
+<tr>
+<td>Chiara Bertozzi</td>
+<td>Sport Village – Direttrice operativa</td>
+<td><strong>Product Owner</strong></td>
+</tr>
+<tr>
+<td>Marco Pasini</td>
+<td>Sport Village – Direttore sede di Cesena</td>
+<td>Stakeholder chiave (sede pilota)</td>
+</tr>
+<tr>
+<td>Elena Zanotti</td>
+<td>Sport Village – Direttrice sede di Forlì</td>
+<td>Stakeholder chiave</td>
+</tr>
+<tr>
+<td>Luca Gori</td>
+<td>Sport Village – Direttore sede di Rimini</td>
+<td>Stakeholder chiave</td>
+</tr>
+<tr>
+<td>Paola Ricci</td>
+<td>Sport Village – Responsabile amministrazione</td>
+<td>Stakeholder</td>
+</tr>
+<tr>
+<td>Sara Montanari</td>
+<td>Sport Village – Responsabile reception</td>
+<td>Stakeholder (utente chiave)</td>
+</tr>
+<tr>
+<td>Matteo Casadei</td>
+<td>Sport Village – Coordinatore istruttori</td>
+<td>Stakeholder (utente chiave)</td>
+</tr>
+<tr>
+<td>Giacomo Mazzotti</td>
+<td>Sport Village – Responsabile campi e sport indoor</td>
+<td>Stakeholder (utente chiave)</td>
+</tr>
+<tr>
+<td>Avv. Laura Bassi</td>
+<td>Consulente esterna – DPO di Sport Village</td>
+<td>Consulente privacy</td>
+</tr>
+<tr>
+<td>Stefano Amadori</td>
+<td>AppForge – CEO</td>
+<td>Sponsor lato fornitore</td>
+</tr>
+<tr>
+<td><strong>Daniel Meco</strong></td>
+<td>AppForge</td>
+<td><strong>Project Manager</strong></td>
+</tr>
+<tr>
+<td>Federico Bianchi</td>
+<td>AppForge – Sviluppatore senior (backend)</td>
+<td>Sviluppatore, <strong>Scrum Master</strong> (circa 25% del tempo)</td>
+</tr>
+<tr>
+<td>Alessia Conti</td>
+<td>AppForge – Sviluppatrice (web e backoffice)</td>
+<td>Sviluppatrice</td>
+</tr>
+<tr>
+<td>Tommaso Galli</td>
+<td>AppForge – Sviluppatore (mobile)</td>
+<td>Sviluppatore</td>
+</tr>
+<tr>
+<td>Martina Lombardi</td>
+<td>AppForge – UX/UI designer</td>
+<td>Designer (50%)</td>
+</tr>
+<tr>
+<td>Simone Valentini</td>
+<td>AppForge – Tester</td>
+<td>Tester (50%)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Perché questa distribuzione dei ruoli</strong></p>
+<ul>
+<li><strong>Product Owner lato cliente.</strong> Chiara Bertozzi conosce le esigenze di tutte e tre le sedi e ha l'autorità per decidere le priorità. Un PO lato fornitore dovrebbe invece &quot;indovinare&quot; i bisogni del business.</li>
+<li><strong>PM e Scrum Master separati.</strong> Il PM risponde a cliente e sponsor di budget, tempi e contratto. Lo Scrum Master facilita il team e lo protegge dalle pressioni esterne. Affidare i due ruoli alla stessa persona creerebbe un conflitto di interessi.</li>
+<li><strong>Tre sviluppatori full-stack</strong>, ciascuno con un'area prevalente (backend, web/backoffice, mobile). Tre è il minimo per un team Scrum efficace e riduce la dipendenza da una singola persona (bus factor).</li>
+</ul>
+<h2 id="4-scelta-della-metodologia-sintesi">4. Scelta della metodologia (sintesi)</h2>
+<p>Il progetto è gestito con <strong>Scrum</strong>, in sprint di 2 settimane e con 3 release incrementali. È inquadrato nel modello <strong>APM (Adaptive Project Framework)</strong> di Wysocki: l'obiettivo è chiaro (centralizzare la gestione del centro), ma la soluzione, cioè quali funzionalità e in che forma, si definirà progressivamente con il feedback del cliente e degli utenti.</p>
+<p>Il contratto è a <strong>prezzo e tempi fissi, con scope variabile</strong>: le funzionalità &quot;Must&quot; sono garantite, mentre le altre vengono implementate in ordine di priorità finché tempo e budget lo consentono.</p>
+<p><em>Il confronto con le alternative (metodologia, ruoli, contratto, strumenti) è sviluppato nel capitolo 10.</em></p>
+</div>
+
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

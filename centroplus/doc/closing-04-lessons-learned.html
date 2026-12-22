@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>04 – Lessons learned | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a><ul class="sub"><li><a href="../doc/closing-01-accettazione-e-verbale.html">01 – Accettazione del progetto e verbale finale</a></li><li><a href="../doc/closing-02-passaggio-all-esercizio.html">02 – Passaggio all&#x27;esercizio e chiusura amministrativa</a></li><li><a href="../doc/closing-03-post-implementation-audit.html">03 – Post-Implementation Audit</a></li><li><a href="../doc/closing-04-lessons-learned.html" class="active">04 – Lessons learned</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-closing-retrospettiva-di-progetto.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Retrospettiva di progetto</a></li><li><a href="../doc/verbale-closing-steering-committee-finale.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee finale – Chiusura del progetto</a></li></ul></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../closing.html">Closing</a> › Documento 04</div><div class="md"><h1>04 – Lessons learned</h1>
+<p><em>CentroPlus – raccolte nella retrospettiva di progetto (29 luglio 2027) e completate dopo l'audit di ottobre</em></p>
+<h2 id="cosa-ha-funzionato-da-ripetere">Cosa ha funzionato (da ripetere)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Pratica</th>
+<th>Perché ha funzionato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Product Owner lato cliente</strong></td>
+<td>Decisioni rapide e informate. La PO ha tolto la storia Could in un giorno.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Contratto a prezzo fisso con scope variabile</strong></td>
+<td>Ha assorbito 3 modifiche e un calo di velocity senza rinegoziare né litigare.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Scope bank</strong> di 22 SP</td>
+<td>Ha fatto entrare le migliorie per gli over 60, che sono state decisive per l'adozione.</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Monte Carlo ripetuto</strong></td>
+<td>Due decisioni prese in anticipo invece che sotto pressione.</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Rilascio graduale per sede</strong></td>
+<td>I problemi (tornelli, difetti) sono emersi in una sede alla volta.</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Invio anticipato agli store</strong></td>
+<td>Il rifiuto di Apple è arrivato più di 2 settimane prima della R1, non il giorno del rilascio.</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Demo fatte dagli utenti</strong></td>
+<td>Il feedback degli over 60 è arrivato già alla R1.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="cosa-non-ha-funzionato-da-migliorare">Cosa non ha funzionato (da migliorare)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Problema</th>
+<th>Causa</th>
+<th>Raccomandazione per i prossimi progetti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Velocity della R3 sotto la stima (15,8 contro 22)</td>
+<td>Il supporto alle sedi già attive (difetti, UAT) non era stimato</td>
+<td><strong>Riservare il 15–20% della capacità</strong> per il supporto dalla seconda release in poi</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Sprint di rilascio pieni di attività non stimate</td>
+<td>UAT e formazione erano fuori dagli story point</td>
+<td>Pianificare le attività di rilascio nella capacità dello sprint</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Account dei pagamenti attivo solo a giugno</td>
+<td>La verifica del fornitore ha richiesto 5 mesi, sottostimati</td>
+<td>Avviare le pratiche con i fornitori esterni <strong>prima della firma del contratto</strong></td>
+</tr>
+<tr>
+<td>4</td>
+<td>Adozione degli over 60 bassa all'inizio</td>
+<td>Test di usabilità fatti con pochi utenti anziani</td>
+<td>Coinvolgere 5–6 over 60 già nella fase di design, non solo nei test</td>
+</tr>
+<tr>
+<td>5</td>
+<td>EVM difficile da leggere quando cambia lo scope</td>
+<td>Limite dell'AgileEVM</td>
+<td>Presentare sempre l'EVM <strong>insieme</strong> al burnup</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lezioni-per-il-project-manager">Lezioni per il Project Manager</h2>
+<ul>
+<li><strong>I numeri convincono lo sponsor più delle opinioni.</strong> La CR-02 è stata rinviata senza tensioni grazie all'analisi d'impatto in story point ed euro.</li>
+<li><strong>Separare PM e Scrum Master ha pagato.</strong> Il PM ha gestito sponsor, contratto e fornitori, e il team non è mai stato interrotto da richieste dirette.</li>
+<li><strong>&quot;Aggiungere uno sviluppatore&quot; non è quasi mai la risposta a fine progetto</strong> (legge di Brooks). Ridurre lo scope in modo consapevole sì.</li>
+</ul>
+<p>Le lessons learned sono archiviate nel repository della conoscenza di AppForge e verranno presentate al kick-off del prossimo progetto.</p>
+</div><nav class="pager"><a class="prev" href="../doc/closing-03-post-implementation-audit.html"><small>← Precedente</small>03 – Post-Implementation Audit</a><a class="next" href="../doc/verbale-closing-retrospettiva-di-progetto.html"><small>Successivo →</small>Retrospettiva di progetto</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

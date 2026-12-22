@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>02 – Gestione delle modifiche e registro delle change request | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a><ul class="sub"><li><a href="../doc/execution-01-regole-del-team.html">01 – Regole operative del team</a></li><li><a href="../doc/execution-02-gestione-delle-modifiche.html" class="active">02 – Gestione delle modifiche e registro delle change request</a></li><li><a href="../doc/execution-03-diario-degli-sprint.html">03 – Diario degli sprint</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-sprint-01-planning.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 1 – Sprint Planning</a></li><li><a href="../doc/verbale-sprint-04-review-e-retrospettiva.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 4 – Sprint Review (Release 1) e Retrospettiva</a></li><li><a href="../doc/verbale-steering-committee-r2.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Release 2 e CR-02</a></li></ul></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../execution.html">Launching ed Execution</a> › Documento 02</div><div class="md"><h1>02 – Gestione delle modifiche e registro delle change request</h1>
+<p><em>CentroPlus – aggiornato al 30 luglio 2027</em></p>
+<p>In un progetto Agile le modifiche sono <strong>attese</strong>, ma non tutte hanno lo stesso peso. Per questo esistono due percorsi.</p>
+<h2 id="1-il-processo">1. Il processo</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Tipo A – Modifica di backlog</strong></th>
+<th><strong>Tipo B – Change Request formale</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Quando</strong></td>
+<td>Nuova storia Should o Could, oppure modifica di una storia, se rientra nello scope bank</td>
+<td>Tocca un Must, la data di una release o il prezzo, oppure supera lo scope bank</td>
+</tr>
+<tr>
+<td><strong>Chi decide</strong></td>
+<td>Product Owner</td>
+<td>Steering Committee</td>
+</tr>
+<tr>
+<td><strong>Come</strong></td>
+<td>La PO aggiunge la storia al backlog, il team la stima e la PO decide la priorità</td>
+<td>Modulo CR → analisi d'impatto (PM + team) → decisione: approvata, respinta o rinviata</td>
+</tr>
+<tr>
+<td><strong>Tempi</strong></td>
+<td>Alla prima sprint planning utile</td>
+<td>Entro la riunione successiva dello Steering Committee (per urgenze, via email)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Scope bank.</strong> È la riserva di capacità per le modifiche: <strong>22 SP</strong> lasciati liberi nella R3. Il PM ne riporta il consumo nel report mensile. Quando lo scope bank è esaurito, ogni nuova storia deve <strong>sostituirne</strong> una di pari dimensione.</p>
+<h2 id="2-modulo-di-change-request">2. Modulo di Change Request</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ID, data, richiedente</td>
+<td></td>
+</tr>
+<tr>
+<td>Descrizione e motivazione</td>
+<td>Cosa si chiede e perché</td>
+</tr>
+<tr>
+<td>Impatto su scope</td>
+<td>Story point, storie da spostare o eliminare</td>
+</tr>
+<tr>
+<td>Impatto su tempi e costi</td>
+<td>Giorni ed euro, effetto sulle release</td>
+</tr>
+<tr>
+<td>Impatto sui rischi</td>
+<td>Nuovi rischi o rischi aggravati</td>
+</tr>
+<tr>
+<td>Alternative</td>
+<td>Ad esempio una versione ridotta o un rinvio</td>
+</tr>
+<tr>
+<td>Decisione</td>
+<td>Approvata, respinta o rinviata; chi ha deciso e quando</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-registro-delle-modifiche">3. Registro delle modifiche</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Data</th>
+<th>Tipo</th>
+<th>Richiedente</th>
+<th>Descrizione</th>
+<th>SP</th>
+<th>Decisione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CR-01</strong></td>
+<td>10/03</td>
+<td>B</td>
+<td>DPO</td>
+<td>Schermata di consenso esplicito al trattamento dei dati sanitari (richiesta dalla DPIA). Tocca un Must della R1.</td>
+<td>+3</td>
+<td>✅ <strong>Approvata</strong> via email dallo Steering (11/03). Assorbita nella R1 senza spostare la data.</td>
+</tr>
+<tr>
+<td>M-01</td>
+<td>26/04</td>
+<td>A</td>
+<td>Iscritti di Cesena (feedback R1)</td>
+<td>Prenotazione ricorrente (&quot;ogni martedì alle 18&quot;)</td>
+<td>+5</td>
+<td>✅ Aggiunta alla R3 (Should), dallo scope bank</td>
+</tr>
+<tr>
+<td><strong>CR-02</strong></td>
+<td>30/04</td>
+<td>B</td>
+<td>Sponsor</td>
+<td>Gestione dei tornei di padel (tabelloni, iscrizioni a squadre)</td>
+<td>+21</td>
+<td>⏸️ <strong>Rinviata</strong> dallo Steering (28/05). Vedi analisi sotto.</td>
+</tr>
+<tr>
+<td>M-02</td>
+<td>10/05</td>
+<td>A</td>
+<td>Istruttori</td>
+<td>Esportazione delle presenze per corso</td>
+<td>+3</td>
+<td>✅ Aggiunta alla R3, dallo scope bank</td>
+</tr>
+<tr>
+<td>M-03</td>
+<td>07/06</td>
+<td>A</td>
+<td>Iscritti over 60 (feedback R1–R2)</td>
+<td>Migliorie di leggibilità: caratteri più grandi, pulsante &quot;chiama la reception&quot;</td>
+<td>+8</td>
+<td>✅ Aggiunta alla R3, dallo scope bank</td>
+</tr>
+<tr>
+<td>M-04</td>
+<td>18/06</td>
+<td>A</td>
+<td>PO</td>
+<td>Rinuncia alla quota divisa del campo (2.9, Could) per la velocity più bassa in R3</td>
+<td>−8</td>
+<td>✅ Spostata nella roadmap dopo il progetto</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Scope bank:</strong> consumati 16 SP su 22 (M-01, M-02, M-03). La CR-01 è un Must ed è stata assorbita nella R1.</p>
+<h2 id="4-esempio-di-analisi-d-impatto-cr-02-tornei-di-padel">4. Esempio di analisi d'impatto: CR-02 (tornei di padel)</h2>
+<ul>
+<li><strong>Scope:</strong> 21 SP, a fronte di 14 SP residui nello scope bank (alla data dello Steering). Servirebbe eliminare quasi tutti i Could, e non resterebbe <strong>nessun margine</strong> per i feedback di Forlì e Rimini, che sono le sedi ancora da avviare.</li>
+<li><strong>Tempi:</strong> spostare la R3 non è possibile, per la scadenza di settembre.</li>
+<li><strong>Rischi:</strong> si aggraverebbe R03 (velocity) proprio nella release più carica, quella con il rilascio di Rimini.</li>
+<li><strong>Alternativa proposta dal PM:</strong> rinviare i tornei a un <strong>progetto evolutivo</strong> da avviare a settembre, con un contratto separato.</li>
+<li><strong>Decisione dello Steering Committee:</strong> rinviata. Lo sponsor concorda: i tornei sono utili ma non urgenti, la priorità è avviare bene tutte e tre le sedi.</li>
+</ul>
+<p><em>A posteriori la decisione si è rivelata corretta: a giugno sono arrivate le migliorie per gli over 60 (M-03, 8 SP), che senza scope bank non sarebbero entrate.</em></p>
+</div><nav class="pager"><a class="prev" href="../doc/execution-01-regole-del-team.html"><small>← Precedente</small>01 – Regole operative del team</a><a class="next" href="../doc/execution-03-diario-degli-sprint.html"><small>Successivo →</small>03 – Diario degli sprint</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

@@ -87,6 +87,7 @@ const translations = {
         'projects.filter.web':     'Web Development',
         'projects.filter.desktop': 'Desktop Applications',
         'projects.filter.mobile':  'Mobile Apps',
+        'projects.filter.pm':      'Project Management',
         // ── Projects · Cards ──
         'projects.rag.p':       'RAG - Question Answering based on RAG for Italian texts: Combines a retrieval module (recovery of relevant texts) with a generation module to produce answers on the recovered documents. Employed to reduce hallucinations of generative models by providing external evidence, allowing updated answers without retraining the generator.',
         'projects.escape.p':    'Escape Room Multiplayer Game is a real-time web application where players collaborate to solve puzzles and overcome challenges within a fixed time limit. The game features interactive elements, timer countdowns, and team coordination.',
@@ -97,6 +98,8 @@ const translations = {
         'projects.mobile.h3':   'Mobile App Project',
         'projects.mobile.p':    'A new mobile application project is currently in development. Stay tuned for updates!',
         'projects.source':      'View Source',
+        'projects.report':      'Read the Report',
+        'projects.centroplus.p': 'Project Management exam project (University of Bologna): simulated management of CentroPlus, a web and mobile app for a chain of sports centres. Agile/Scrum from scoping to closing, with business case, Kano + MoSCoW backlog, Monte Carlo forecasting, risk management and AgileEVM.',
         'projects.comingsoon':  'Coming Soon',
         // ── Projects · CTA ──
         'projects.cta.h2':  'Have a project in mind?',
@@ -202,6 +205,7 @@ const translations = {
         'projects.filter.web':     'Sviluppo Web',
         'projects.filter.desktop': 'Applicazioni Desktop',
         'projects.filter.mobile':  'App Mobile',
+        'projects.filter.pm':      'Project Management',
         // ── Projects · Cards ──
         'projects.rag.p':       'RAG - Question Answering basato su RAG per testi in italiano: Combina un modulo di retrieval (recupero di testi rilevanti) con un modulo di generazione per produrre risposte sui documenti recuperati. Impiegato per ridurre le hallucination dei modelli generativi fornendo evidenza esterna, permettendo risposte aggiornate senza ri-addestrare il generatore.',
         'projects.escape.p':    'Escape Room è un gioco multiplayer in tempo reale dove i giocatori collaborano per risolvere enigmi entro un limite di tempo. Include elementi interattivi, countdown e coordinamento di squadra.',
@@ -212,6 +216,8 @@ const translations = {
         'projects.mobile.h3':   'Progetto App Mobile',
         'projects.mobile.p':    'Un nuovo progetto di app mobile è attualmente in sviluppo. Restate sintonizzati!',
         'projects.source':      'Vedi Codice',
+        'projects.report':      'Leggi la Relazione',
+        'projects.centroplus.p': "Elaborato di Project Management (Università di Bologna): simulazione della gestione di CentroPlus, app web e mobile per una catena di centri sportivi. Agile/Scrum dallo scoping alla chiusura, con business case, backlog Kano + MoSCoW, previsioni Monte Carlo, gestione dei rischi e AgileEVM.",
         'projects.comingsoon':  'Prossimamente',
         // ── Projects · CTA ──
         'projects.cta.h2':  'Hai un progetto in mente?',

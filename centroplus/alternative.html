@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alternative considerate | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="alternative.html" class="active"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="md"><h1>Alternative considerate</h1>
+<p>Ogni scelta del progetto è stata confrontata con almeno un'alternativa. Questo capitolo le raccoglie e spiega in quali condizioni l'alternativa sarebbe stata preferibile.</p>
+<h3 id="10-1-il-modello-di-ciclo-di-vita">10.1 Il modello di ciclo di vita</h3>
+<p>Wysocki classifica i progetti in base a quanto sono chiari <strong>l'obiettivo</strong> e <strong>la soluzione</strong>. CentroPlus ha un obiettivo chiaro (centralizzare la gestione delle 3 sedi entro settembre), ma una soluzione chiara <strong>solo in parte</strong>: non si sapeva quali funzionalità sarebbero state davvero usate, né come avrebbero reagito gli utenti over 60. È il quadrante dei modelli <strong>adattivi</strong>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Modello</th>
+<th>Quando è adatto</th>
+<th>Perché non è stato scelto</th>
+<th>Cosa avrebbe cambiato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lineare / Waterfall</strong></td>
+<td>Requisiti stabili e completi fin dall'inizio</td>
+<td>I requisiti sono cambiati: CR-01, migliorie per gli over 60, tornei</td>
+<td>Ogni modifica sarebbe diventata una variante contrattuale. Il problema degli over 60 sarebbe emerso solo al collaudo finale.</td>
+</tr>
+<tr>
+<td><strong>Incrementale</strong></td>
+<td>Requisiti stabili, rilascio a pezzi</td>
+<td>È il più vicino alla nostra scelta: ne abbiamo preso i <strong>rilasci per sede</strong></td>
+<td>Contenuto di ogni release fissato all'inizio, senza poter usare il feedback di Cesena per Forlì e Rimini</td>
+</tr>
+<tr>
+<td><strong>Ibrido</strong> (fasi predittive + sviluppo Scrum)</td>
+<td>Contesti regolati, che richiedono documentazione formale e approvazioni a fasi</td>
+<td>Nessun vincolo di certificazione: la documentazione in più non avrebbe aggiunto valore</td>
+<td>Più tempo in analisi iniziale, primo rilascio più tardi</td>
+</tr>
+<tr>
+<td><strong>Kanban</strong></td>
+<td>Flusso continuo di richieste senza scadenze di release</td>
+<td>Il progetto ha <strong>date fisse</strong> (settembre) e serve una cadenza per pianificare e misurare</td>
+<td>È però il modello giusto <strong>dopo</strong> il progetto: l'assistenza lavora a Kanban sulle segnalazioni</td>
+</tr>
+<tr>
+<td><strong>Estremo</strong> (obiettivo incerto)</td>
+<td>Ricerca o innovazione con obiettivo da scoprire</td>
+<td>L'obiettivo era chiaro</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong>Scrum / adattivo</strong> ✅</td>
+<td>Obiettivo chiaro, soluzione da scoprire con l'utente</td>
+<td><strong>Scelto</strong></td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="10-2-ruoli-e-organizzazione">10.2 Ruoli e organizzazione</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Scelta fatta</th>
+<th>Alternativa</th>
+<th>Perché la scelta fatta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PM e Scrum Master <strong>separati</strong></td>
+<td>Una sola persona per entrambi i ruoli (più economico)</td>
+<td>Il PM rappresenta le pressioni di cliente e budget, lo SM protegge il team da quelle pressioni: nella stessa persona i due ruoli entrano in conflitto. Il costo extra è basso, perché lo SM è al 25%. In un team molto piccolo o interno l'unione sarebbe accettabile.</td>
+</tr>
+<tr>
+<td>Product Owner <strong>lato cliente</strong></td>
+<td>PO lato fornitore (un analista AppForge)</td>
+<td>Chi conosce il business decide le priorità. Un PO lato fornitore avrebbe dovuto &quot;indovinare&quot; e chiedere conferma a ogni scelta.</td>
+</tr>
+<tr>
+<td>Fornitore <strong>esterno</strong></td>
+<td>Team IT interno</td>
+<td>Sport Village non ha un reparto IT, e crearlo per un solo progetto non sarebbe sostenibile</td>
+</tr>
+<tr>
+<td><strong>3 sviluppatori</strong></td>
+<td>2 (più economico) o 4 (più veloce)</td>
+<td>Con 2, un'assenza dimezza il team. Con 4, costo +25% per un progetto da 6 mesi e più coordinamento.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="10-3-il-contratto">10.3 Il contratto</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tipo di contratto</th>
+<th>Pro</th>
+<th>Contro</th>
+<th>Scelto?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prezzo fisso e scope fisso</td>
+<td>Certezza per il cliente</td>
+<td>Incompatibile con requisiti che cambiano: ogni modifica diventa una trattativa</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>A consuntivo (tempo e materiali)</td>
+<td>Massima flessibilità</td>
+<td>Il rischio economico ricade tutto sul cliente, che non ha un budget certo</td>
+<td>❌</td>
+</tr>
+<tr>
+<td><strong>Prezzo e tempi fissi, scope variabile</strong></td>
+<td>Budget e data certi per il cliente, flessibilità sul contenuto, Must garantiti</td>
+<td>Richiede fiducia e una PO presente</td>
+<td>✅</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="10-4-strumenti-e-tecniche">10.4 Strumenti e tecniche</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Scelta fatta</th>
+<th>Alternativa</th>
+<th>Motivazione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stime in <strong>story point</strong> con planning poker</td>
+<td>Stime in ore fatte dal PM</td>
+<td>Le stime relative e collettive sono più affidabili, e chi fa il lavoro le condivide</td>
+</tr>
+<tr>
+<td><strong>Monte Carlo</strong></td>
+<td>Data unica dalla velocity media</td>
+<td>La data unica nasconde l'incertezza. Il Monte Carlo ha cambiato due decisioni (R1 ridotta, Could tolto in anticipo).</td>
+</tr>
+<tr>
+<td><strong>Kano + MoSCoW</strong></td>
+<td>Solo MoSCoW</td>
+<td>MoSCoW da solo riflette il contratto, non la soddisfazione degli utenti</td>
+</tr>
+<tr>
+<td><strong>Burnup</strong></td>
+<td>Burndown</td>
+<td>Il burndown confonde un team lento con uno scope cresciuto</td>
+</tr>
+<tr>
+<td><strong>AgileEVM</strong></td>
+<td>EVM classico sulla WBS</td>
+<td>Con lo sviluppo a backlog non esiste una WBS di dettaglio su cui calcolare l'EV. Limite riconosciuto: va letto insieme al burnup.</td>
+</tr>
+<tr>
+<td><strong>Rilascio graduale</strong> per sede</td>
+<td>Big bang (3 sedi insieme)</td>
+<td>Un problema avrebbe bloccato tutta la catena. Il graduale ha fatto emergere tornelli e difetti in una sede alla volta.</td>
+</tr>
+<tr>
+<td><strong>Make</strong> (sviluppo su misura)</td>
+<td>Buy (SaaS)</td>
+<td>VAN di poco superiore (+15 k€) ma rischio molto più alto: la differenza economica da sola non basta. Scelta strategica dello sponsor (vedi analisi di mercato).</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="10-5-cosa-cambierebbe-se">10.5 Cosa cambierebbe se…</h3>
+<ul>
+<li><strong>…il cliente fosse un ospedale o un ente regolato:</strong> approccio <strong>ibrido</strong>, con fasi formali di analisi e validazione e Scrum solo nello sviluppo.</li>
+<li><strong>…il team non conoscesse Scrum:</strong> sprint da 3 settimane all'inizio, uno Scrum Master a tempo pieno e una formazione iniziale.</li>
+<li><strong>…la scadenza fosse anticipata a giugno:</strong> nessuno sviluppatore in più (legge di Brooks). Si tagliano gli Should, si rilasciano solo i Must e si sposta Rimini a settembre.</li>
+<li><strong>…lo sponsor volesse tutte le funzionalità a ogni costo:</strong> contratto a consuntivo con un tetto massimo, e la responsabilità del rischio sul budget resta esplicitamente al cliente.</li>
+</ul>
+<hr />
+</div><nav class="pager"><a class="prev" href="closing.html"><small>← Precedente</small>Closing</a><a class="next" href="allegati.html"><small>Successivo →</small>Indice degli allegati</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

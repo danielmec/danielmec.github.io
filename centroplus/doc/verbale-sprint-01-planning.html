@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sprint 1 – Sprint Planning | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a><ul class="sub"><li><a href="../doc/execution-01-regole-del-team.html">01 – Regole operative del team</a></li><li><a href="../doc/execution-02-gestione-delle-modifiche.html">02 – Gestione delle modifiche e registro delle change request</a></li><li><a href="../doc/execution-03-diario-degli-sprint.html">03 – Diario degli sprint</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-sprint-01-planning.html" class="active"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 1 – Sprint Planning</a></li><li><a href="../doc/verbale-sprint-04-review-e-retrospettiva.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 4 – Sprint Review (Release 1) e Retrospettiva</a></li><li><a href="../doc/verbale-steering-committee-r2.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Release 2 e CR-02</a></li></ul></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../execution.html">Launching ed Execution</a> › Verbale</div><div class="md"><h1>Sprint 1 – Sprint Planning</h1>
+<p><strong>Data:</strong> 8 febbraio 2027, 9:30–12:30 · <strong>Luogo:</strong> sede AppForge · <strong>Facilitatore:</strong> Federico Bianchi (SM)</p>
+<h2 id="partecipanti">Partecipanti</h2>
+<p>Chiara Bertozzi (PO), Federico Bianchi (SM), Alessia Conti, Tommaso Galli, Martina Lombardi, Simone Valentini. Daniel Meco (PM) è presente come osservatore nella prima mezz'ora.</p>
+<h2 id="ordine-del-giorno">Ordine del giorno</h2>
+<ol>
+<li>Esito dello Sprint 0</li>
+<li>Obiettivo dello sprint (proposto dalla PO)</li>
+<li>Selezione delle user story</li>
+<li>Scomposizione in attività e impegno del team</li>
+</ol>
+<h2 id="sintesi">Sintesi</h2>
+<ul>
+<li><strong>Sprint 0.</strong> Bianchi presenta i risultati: ambienti pronti, tornelli di Forlì non compatibili (si va col piano B, i tablet), dati di Cesena incompleti al 7%.</li>
+<li><strong>Obiettivo dello sprint:</strong> <em>&quot;Un iscritto può registrarsi, accedere e vedere il proprio abbonamento&quot;</em>.</li>
+<li><strong>Storie selezionate:</strong> 1.1, 1.5, 1.8, 2.2 e parte del backoffice, per un totale di <strong>20 SP</strong>, poco sotto la velocity stimata, perché è il primo sprint.</li>
+<li><strong>Discussione.</strong> Galli chiede se fare prima l'app mobile o il web. Si sceglie il mobile, perché è il canale principale degli iscritti e ha il rischio più alto: la pubblicazione sugli store.</li>
+</ul>
+<h2 id="decisioni">Decisioni</h2>
+<p>Obiettivo e 20 SP confermati · prima versione di test inviata agli store entro lo Sprint 3 (rischio R11).</p>
+</div><nav class="pager"><a class="prev" href="../doc/execution-03-diario-degli-sprint.html"><small>← Precedente</small>03 – Diario degli sprint</a><a class="next" href="../doc/verbale-sprint-04-review-e-retrospettiva.html"><small>Successivo →</small>Sprint 4 – Sprint Review (Release 1) e Retrospettiva</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

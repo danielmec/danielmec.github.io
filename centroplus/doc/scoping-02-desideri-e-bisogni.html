@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>02 – Desideri e bisogni | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a><ul class="sub"><li><a href="../doc/scoping-01-analisi-stakeholder.html">01 – Analisi degli stakeholder</a></li><li><a href="../doc/scoping-02-desideri-e-bisogni.html" class="active">02 – Desideri e bisogni</a></li><li><a href="../doc/scoping-03-cos-conditions-of-satisfaction.html">03 – CoS (Conditions of Satisfaction)</a></li><li><a href="../doc/scoping-04-analisi-di-mercato.html">04 – Analisi di mercato</a></li><li><a href="../doc/scoping-05-analisi-finanziaria.html">05 – Analisi finanziaria</a></li><li><a href="../doc/scoping-06-swot.html">06 – Analisi SWOT</a></li><li><a href="../doc/scoping-07-pos-project-overview-statement.html">07 – Project Overview Statement (POS)</a></li><li><a href="../doc/scoping-08-rbs-requirements-breakdown-structure.html">08 – RBS (Requirements Breakdown Structure)</a></li><li><a href="../doc/scoping-09-stato-del-progetto.html">09 – Stato del progetto (fine Scoping)</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-scoping-meeting-i-bisogni.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting I – Bisogni degli stakeholder</a></li><li><a href="../doc/verbale-scoping-meeting-ii-mercato-fattibilita.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting II – Mercato e fattibilità</a></li><li><a href="../doc/verbale-scoping-meeting-iii-analisi-tecnica.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting III – Analisi tecnica</a></li></ul></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../scoping.html">Scoping</a> › Documento 02</div><div class="md"><h1>02 – Desideri e bisogni</h1>
+<p><em>CentroPlus – v1.0 – 7 gennaio 2027 (Scoping Meeting I)</em></p>
+<p>Il <strong>desiderio</strong> è ciò che lo stakeholder chiede, il <strong>bisogno</strong> è il problema reale che c'è dietro. Distinguerli evita di costruire funzionalità inutili. Priorità indicative MoSCoW (M, S, C, W).</p>
+<h2 id="direzione-e-personale">Direzione e personale</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Stakeholder</th>
+<th>Desiderio</th>
+<th>Bisogno reale</th>
+<th>Risposta</th>
+<th>Priorità</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sponsor</td>
+<td>&quot;Un'app tipo social&quot;</td>
+<td>Fidelizzare gli iscritti</td>
+<td>App curata, notifiche e news; social rimandato</td>
+<td>S / W</td>
+</tr>
+<tr>
+<td>Product Owner</td>
+<td>&quot;Le tre sedi devono lavorare allo stesso modo&quot;</td>
+<td>Processi e dati uniformi</td>
+<td>Backoffice multi-sede</td>
+<td>M</td>
+</tr>
+<tr>
+<td>Sponsor e PO</td>
+<td>&quot;Abbonamento valido ovunque&quot;</td>
+<td>Più valore per l'iscritto</td>
+<td>Abbonamento multi-sede</td>
+<td>M</td>
+</tr>
+<tr>
+<td>Direttori di sede</td>
+<td>&quot;Vedere com'è andato ieri&quot;</td>
+<td>Dati affidabili</td>
+<td>Dashboard per sede</td>
+<td>S</td>
+</tr>
+<tr>
+<td>Amministrazione</td>
+<td>&quot;Basta contanti&quot;</td>
+<td>Incassi tracciati</td>
+<td>Pagamenti online e ricevute</td>
+<td>S</td>
+</tr>
+<tr>
+<td>Reception</td>
+<td>&quot;Che smettano di chiamare&quot;</td>
+<td>Meno tempo al telefono</td>
+<td>Prenotazione e disdetta da app</td>
+<td>M</td>
+</tr>
+<tr>
+<td>Reception</td>
+<td>&quot;Prenotare per chi non usa l'app&quot;</td>
+<td>Non escludere nessuno</td>
+<td>Prenotazione per conto dell'iscritto</td>
+<td>M</td>
+</tr>
+<tr>
+<td>Istruttori</td>
+<td>&quot;Una chat con gli allievi&quot;</td>
+<td>Avvisare delle variazioni</td>
+<td>Elenco prenotati e notifiche; niente chat</td>
+<td>M / W</td>
+</tr>
+<tr>
+<td>Responsabile campi</td>
+<td>&quot;Multare chi disdice tardi&quot;</td>
+<td>Meno campi vuoti</td>
+<td>Lista d'attesa automatica</td>
+<td>S</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="iscritti-personas-dal-focus-group">Iscritti (personas dal focus group)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Persona</th>
+<th>Desiderio</th>
+<th>Bisogno reale</th>
+<th>Risposta</th>
+<th>Priorità</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Franco, 67 anni</strong>, ginnastica dolce</td>
+<td>&quot;Voglio poter telefonare&quot;</td>
+<td>Non sentirsi escluso</td>
+<td>La reception prenota per lui; app con caratteri grandi</td>
+<td>M</td>
+</tr>
+<tr>
+<td><strong>Valentina, 38 anni</strong>, mamma di due bambini</td>
+<td>&quot;Prenotare anche per i miei figli&quot;</td>
+<td>Gestire la famiglia da un account</td>
+<td>Profilo famiglia</td>
+<td>S</td>
+</tr>
+<tr>
+<td><strong>Nicolò, 29 anni</strong>, gioca a padel</td>
+<td>&quot;Trovare compagni e dividere la quota&quot;</td>
+<td>Organizzare le partite</td>
+<td>Invito ai compagni (M), quota divisa (C)</td>
+<td>M / C</td>
+</tr>
+<tr>
+<td><strong>Giulia, 24 anni</strong>, sala pesi e corso femminile</td>
+<td>&quot;Sapere quanta gente c'è in sala&quot;</td>
+<td>Evitare gli orari di punta</td>
+<td>Fasce orarie con indicatore di affollamento</td>
+<td>S</td>
+</tr>
+<tr>
+<td><strong>Andrea, 45 anni</strong>, PT e nutrizionista</td>
+<td>&quot;I miei appuntamenti in app&quot;</td>
+<td>Avere tutto in un posto</td>
+<td>Agenda dei servizi individuali</td>
+<td>S</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="bisogni-trasversali">Bisogni trasversali</h2>
+<ul>
+<li><strong>Certificato medico:</strong> caricamento in app, avviso di scadenza, blocco delle prenotazioni se scaduto. È un dato sanitario, quindi va coinvolta la DPO.</li>
+<li><strong>Variazioni dell'ultimo minuto:</strong> notifiche push al posto dei messaggi WhatsApp.</li>
+<li><strong>Corsi dedicati:</strong> regole di accesso configurabili (età, livello, categoria).</li>
+</ul>
+<p><strong>Esclusi:</strong> funzioni social, chat, piani alimentari e di allenamento, multe per disdetta. Il valore è basso rispetto ai costi e ai rischi per la privacy.</p>
+</div><nav class="pager"><a class="prev" href="../doc/scoping-01-analisi-stakeholder.html"><small>← Precedente</small>01 – Analisi degli stakeholder</a><a class="next" href="../doc/scoping-03-cos-conditions-of-satisfaction.html"><small>Successivo →</small>03 – CoS (Conditions of Satisfaction)</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

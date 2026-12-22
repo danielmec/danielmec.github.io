@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>02 – Product Backlog | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a><ul class="sub"><li><a href="../doc/planning-01-wbs.html">01 – WBS (Work Breakdown Structure)</a></li><li><a href="../doc/planning-02-product-backlog.html" class="active">02 – Product Backlog</a></li><li><a href="../doc/planning-03-priorita-kano-moscow.html">03 – Priorità: modello di Kano + MoSCoW</a></li><li><a href="../doc/planning-04-stime-velocity-monte-carlo.html">04 – Stime, velocity e previsione Monte Carlo</a></li><li><a href="../doc/planning-05-release-plan-e-gantt.html">05 – Release plan e Gantt</a></li><li><a href="../doc/planning-06-budget.html">06 – Budget</a></li><li><a href="../doc/planning-07-analisi-dei-rischi.html">07 – Analisi dei rischi</a></li><li><a href="../doc/planning-08-piano-di-comunicazione.html">08 – Piano di comunicazione</a></li><li><a href="../doc/planning-09-dor-dod.html">09 – Definition of Ready e Definition of Done</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-planning-kickoff.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Kick-off di progetto</a></li><li><a href="../doc/verbale-planning-meeting-i-backlog.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting I – WBS, backlog e priorità</a></li><li><a href="../doc/verbale-planning-meeting-ii-stime-release.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting II – Stime e release plan</a></li><li><a href="../doc/verbale-planning-meeting-iii-rischi-budget.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting III – Rischi, budget e comunicazione</a></li><li><a href="../doc/verbale-steering-committee-approvazione-piano.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Approvazione del piano (M0)</a></li></ul></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../planning.html">Planning</a> › Documento 02</div><div class="md"><h1>02 – Product Backlog</h1>
+<p><em>CentroPlus – v1.0 – 22 gennaio 2027 (Planning Meeting I e II)</em></p>
+<ul>
+<li><strong>Origine:</strong> le epic derivano dall'RBS; le user story sono scritte con la Product Owner nel formato <em>&quot;Come [utente] voglio [azione] per [beneficio]&quot;</em>.</li>
+<li><strong>Stime:</strong> in <strong>story point</strong> (scala di Fibonacci), con il planning poker del Planning Meeting II.</li>
+<li><strong>Priorità:</strong> MoSCoW e modello di Kano (vedi doc. 03).</li>
+</ul>
+<p><strong>Totale: 214 SP</strong>, di cui Must 148, Should 48, Could 18.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>User story</th>
+<th>SP</th>
+<th>MoSCoW</th>
+<th>Release</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>E0</strong></td>
+<td><strong>Fondamenta tecniche</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>0.1</td>
+<td>Come team vogliamo un test di carico sull'apertura delle prenotazioni del padel, per garantire risposte sotto i 2 s</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>0.2</td>
+<td>Come PO voglio l'app pubblicata sugli store, per renderla scaricabile</td>
+<td>3</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td><strong>E1</strong></td>
+<td><strong>Utenti e abbonamenti</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>Come iscritto voglio registrarmi e accedere, per usare l'app</td>
+<td>5</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>Come iscritto voglio modificare il mio profilo</td>
+<td>3</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>Come iscritto voglio caricare il certificato medico e ricevere un avviso di scadenza</td>
+<td>8</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td>Come reception voglio validare i certificati e bloccare le prenotazioni se scaduti</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>Come iscritto voglio vedere il mio abbonamento, valido in tutte le sedi</td>
+<td>5</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>1.6</td>
+<td>Come amministratore voglio configurare i tipi di abbonamento</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>1.7</td>
+<td>Come genitore voglio gestire i profili dei miei figli</td>
+<td>8</td>
+<td>S</td>
+<td>R3</td>
+</tr>
+<tr>
+<td>1.8</td>
+<td>Come amministratore voglio assegnare ruoli e permessi</td>
+<td>5</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td><strong>E2</strong></td>
+<td><strong>Prenotazioni</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2.1</td>
+<td>Come iscritto voglio prenotare un corso di gruppo, per avere il posto garantito</td>
+<td>8</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>2.2</td>
+<td>Come iscritto voglio disdire una prenotazione entro i limiti previsti</td>
+<td>3</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>2.3</td>
+<td>Come iscritto voglio entrare in lista d'attesa ed essere avvisato se si libera un posto</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>2.4</td>
+<td>Come reception voglio impostare le regole di accesso dei corsi dedicati</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>2.5</td>
+<td>Come iscritto voglio prenotare la sala pesi a fasce orarie</td>
+<td>5</td>
+<td>S</td>
+<td>R3</td>
+</tr>
+<tr>
+<td>2.6</td>
+<td>Come iscritto voglio vedere l'affollamento della sala pesi</td>
+<td>3</td>
+<td>S</td>
+<td>R3</td>
+</tr>
+<tr>
+<td>2.7</td>
+<td>Come iscritto voglio prenotare un campo indoor in qualsiasi sede</td>
+<td>8</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>2.8</td>
+<td>Come giocatore voglio invitare i compagni alla partita</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>2.9</td>
+<td>Come giocatore voglio dividere la quota del campo con i compagni</td>
+<td>8</td>
+<td>C</td>
+<td>R3</td>
+</tr>
+<tr>
+<td>2.10</td>
+<td>Come iscritto voglio prenotare un personal trainer o il nutrizionista</td>
+<td>8</td>
+<td>S</td>
+<td>R3</td>
+</tr>
+<tr>
+<td><strong>E3</strong></td>
+<td><strong>Accesso alle sedi</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3.1</td>
+<td>Come iscritto voglio un QR code personale in app</td>
+<td>3</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>Come reception voglio che all'ingresso si verifichino abbonamento e certificato</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td>Come sede voglio i tornelli integrati con il QR (Cesena, Forlì)</td>
+<td>13</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>3.4</td>
+<td>Come reception voglio leggere il QR da tablet (Rimini e piano B)</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td><strong>E4</strong></td>
+<td><strong>Pagamenti</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4.1</td>
+<td>Come iscritto voglio pagare l'abbonamento online</td>
+<td>8</td>
+<td>S</td>
+<td>R3</td>
+</tr>
+<tr>
+<td>4.2</td>
+<td>Come giocatore voglio pagare il campo online</td>
+<td>5</td>
+<td>S</td>
+<td>R3</td>
+</tr>
+<tr>
+<td>4.3</td>
+<td>Come iscritto voglio vedere storico e ricevute</td>
+<td>3</td>
+<td>S</td>
+<td>R3</td>
+</tr>
+<tr>
+<td><strong>E5</strong></td>
+<td><strong>Comunicazioni</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5.1</td>
+<td>Come iscritto voglio ricevere conferme e promemoria</td>
+<td>5</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>5.2</td>
+<td>Come iscritto voglio essere avvisato se un corso viene annullato</td>
+<td>3</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>5.3</td>
+<td>Come centro voglio pubblicare news ed eventi</td>
+<td>5</td>
+<td>C</td>
+<td>R3</td>
+</tr>
+<tr>
+<td><strong>E6</strong></td>
+<td><strong>Backoffice</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6.1</td>
+<td>Come reception voglio gestire il calendario delle attività per sede</td>
+<td>8</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>6.2</td>
+<td>Come coordinatore voglio assegnare gli istruttori ai corsi</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td>6.3</td>
+<td>Come reception voglio gestire spazi e capienze</td>
+<td>5</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>6.4</td>
+<td>Come reception voglio prenotare per conto di un iscritto</td>
+<td>3</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>6.5</td>
+<td>Come reception voglio gestire l'anagrafica degli iscritti</td>
+<td>5</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>6.6</td>
+<td>Come PO voglio i dati di Cesena migrati</td>
+<td>5</td>
+<td>M</td>
+<td>R1</td>
+</tr>
+<tr>
+<td>6.7</td>
+<td>Come PO voglio i dati di Forlì e Rimini migrati</td>
+<td>5</td>
+<td>M</td>
+<td>R2</td>
+</tr>
+<tr>
+<td><strong>E7</strong></td>
+<td><strong>Statistiche</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7.1</td>
+<td>Come direttore voglio una dashboard di presenze, occupazione e no-show</td>
+<td>8</td>
+<td>S</td>
+<td>R3</td>
+</tr>
+<tr>
+<td>7.2</td>
+<td>Come direttore voglio l'andamento degli abbonamenti</td>
+<td>5</td>
+<td>C</td>
+<td>R3</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="riepilogo-per-release">Riepilogo per release</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Release</th>
+<th>Contenuto</th>
+<th>SP</th>
+<th>Capacità stimata (4 sprint × 22)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R1 – MVP Cesena</strong></td>
+<td>Registrazione, certificato, abbonamento, corsi, notifiche, backoffice</td>
+<td>71 (tutti Must)</td>
+<td>88</td>
+</tr>
+<tr>
+<td><strong>R2 – Campi e accesso</strong></td>
+<td>Campi, QR e tornelli, lista d'attesa, corsi dedicati</td>
+<td>77 (tutti Must)</td>
+<td>88</td>
+</tr>
+<tr>
+<td><strong>R3 – Servizi e pagamenti</strong></td>
+<td>Pagamenti, PT, famiglia, statistiche, Could</td>
+<td>66 (48 S + 18 C)</td>
+<td>88</td>
+</tr>
+</tbody>
+</table></div>
+<p>R3 lascia volutamente <strong>circa 22 SP liberi</strong>: è lo spazio per le nuove user story che emergeranno dal feedback di R1 e R2. In un progetto Agile i requisiti nuovi non sono un'eccezione, sono previsti.</p>
+</div><nav class="pager"><a class="prev" href="../doc/planning-01-wbs.html"><small>← Precedente</small>01 – WBS (Work Breakdown Structure)</a><a class="next" href="../doc/planning-03-priorita-kano-moscow.html"><small>Successivo →</small>03 – Priorità: modello di Kano + MoSCoW</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

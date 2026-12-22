@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="CentroPlus" company="AppForge S.r.l." webLink="" view-date="2027-01-01" view-index="0" gantt-divider-location="420" resource-divider-location="300" version="3.2.3247" locale="it_IT">
+  <description><![CDATA[CentroPlus – App per i centri sportivi Sport Village. Release plan di riferimento (baseline approvata il 29/01/2027).]]></description>
+  <view zooming-state="default:4" id="gantt-chart">
+    <field id="tpd3" name="Nome" width="260" order="0"/>
+    <field id="tpd4" name="Data inizio" width="80" order="1"/>
+    <field id="tpd5" name="Data fine" width="80" order="2"/>
+  </view>
+  <view id="resource-table">
+    <field id="0" name="Nome" width="210" order="0"/>
+    <field id="1" name="Ruolo predefinito" width="120" order="1"/>
+  </view>
+  <calendars>
+    <day-types>
+      <day-type id="0"/>
+      <day-type id="1"/>
+      <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+      <only-show-weekends value="false"/>
+      <overriden-day-types/>
+      <days/>
+    </day-types>
+    <date year="2027" month="1" date="6" type="HOLIDAY"/>
+    <date year="2027" month="3" date="29" type="HOLIDAY"/>
+    <date year="2027" month="6" date="2" type="HOLIDAY"/>
+  </calendars>
+  <tasks empty-milestones="true">
+    <taskproperties>
+      <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+      <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+      <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+      <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+      <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+      <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+      <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+      <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+      <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+      <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+    </taskproperties>
+    <task id="1" name="1. Gestione di progetto" color="#8a8a8a" meeting="false" start="2027-01-04" duration="9" complete="0" expand="true">
+      <task id="2" name="Scoping (POS, CoS, analisi, RBS)" color="#8a8a8a" meeting="false" start="2027-01-04" duration="9" complete="0" expand="true">
+        <depend id="3" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="3" name="Planning (backlog, stime, release plan, rischi)" color="#8a8a8a" meeting="false" start="2027-01-18" duration="10" complete="0" expand="true">
+        <depend id="4" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="4" name="M0 – Piano approvato" color="#4a90d9" meeting="true" start="2027-01-29" duration="0" complete="0" expand="true">
+        <depend id="10" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="5" name="Chiusura (accettazione, lessons learned)" color="#8a8a8a" meeting="false" start="2027-07-26" duration="5" complete="0" expand="true">
+        <depend id="6" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="6" name="M5 – Progetto chiuso" color="#4a90d9" meeting="true" start="2027-07-30" duration="0" complete="0" expand="true"/>
+    </task>
+    <task id="10" name="2. Sprint 0 – Fondamenta" color="#2563eb" meeting="false" start="2027-02-01" duration="5" complete="0" expand="true">
+      <depend id="21" type="2" difference="0" hardness="Strong"/>
+    </task>
+    <task id="20" name="3. Release 1 – MVP Cesena" color="#2563eb" meeting="false" start="2027-02-08" duration="39" complete="0" expand="true">
+      <task id="21" name="Sprint 1" color="#2563eb" meeting="false" start="2027-02-08" duration="10" complete="0" expand="true">
+        <depend id="22" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="22" name="Sprint 2" color="#2563eb" meeting="false" start="2027-02-22" duration="10" complete="0" expand="true">
+        <depend id="23" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="23" name="Sprint 3" color="#2563eb" meeting="false" start="2027-03-08" duration="10" complete="0" expand="true">
+        <depend id="24" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="24" name="Sprint 4" color="#2563eb" meeting="false" start="2027-03-22" duration="9" complete="0" expand="true">
+        <depend id="26" type="2" difference="0" hardness="Strong"/>
+        <depend id="31" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="25" name="UAT, formazione e go-live Cesena" color="#16a34a" meeting="false" start="2027-03-29" duration="4" complete="0" expand="true">
+        <depend id="26" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="26" name="M2 – R1 in esercizio a Cesena" color="#4a90d9" meeting="true" start="2027-04-02" duration="0" complete="0" expand="true"/>
+    </task>
+    <task id="30" name="4. Release 2 – Campi e accesso (+ Forlì)" color="#2563eb" meeting="false" start="2027-04-05" duration="40" complete="0" expand="true">
+      <task id="31" name="Sprint 5" color="#2563eb" meeting="false" start="2027-04-05" duration="10" complete="0" expand="true">
+        <depend id="32" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="32" name="Sprint 6" color="#2563eb" meeting="false" start="2027-04-19" duration="10" complete="0" expand="true">
+        <depend id="33" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="33" name="Sprint 7" color="#2563eb" meeting="false" start="2027-05-03" duration="10" complete="0" expand="true">
+        <depend id="34" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="34" name="Sprint 8" color="#2563eb" meeting="false" start="2027-05-17" duration="10" complete="0" expand="true">
+        <depend id="37" type="2" difference="0" hardness="Strong"/>
+        <depend id="41" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="35" name="Test di carico" color="#16a34a" meeting="false" start="2027-05-17" duration="5" complete="0" expand="true">
+        <depend id="36" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="36" name="UAT, formazione e go-live Forlì" color="#16a34a" meeting="false" start="2027-05-24" duration="5" complete="0" expand="true">
+        <depend id="37" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="37" name="M3 – R2 in esercizio a Cesena e Forlì" color="#4a90d9" meeting="true" start="2027-05-28" duration="0" complete="0" expand="true"/>
+    </task>
+    <task id="40" name="5. Release 3 – Servizi e pagamenti (+ Rimini)" color="#2563eb" meeting="false" start="2027-05-31" duration="39" complete="0" expand="true">
+      <task id="41" name="Sprint 9" color="#2563eb" meeting="false" start="2027-05-31" duration="9" complete="0" expand="true">
+        <depend id="42" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="42" name="Sprint 10" color="#2563eb" meeting="false" start="2027-06-14" duration="10" complete="0" expand="true">
+        <depend id="44" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="44" name="Sprint 11" color="#2563eb" meeting="false" start="2027-06-28" duration="10" complete="0" expand="true">
+        <depend id="45" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="45" name="Sprint 12" color="#2563eb" meeting="false" start="2027-07-12" duration="10" complete="0" expand="true">
+        <depend id="43" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="46" name="UAT, formazione e go-live Rimini" color="#16a34a" meeting="false" start="2027-07-19" duration="5" complete="0" expand="true">
+        <depend id="43" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="43" name="M4 – R3 in esercizio nelle 3 sedi" color="#4a90d9" meeting="true" start="2027-07-23" duration="0" complete="0" expand="true">
+        <depend id="5" type="2" difference="0" hardness="Strong"/>
+      </task>
+    </task>
+    <task id="50" name="6. Privacy e sicurezza" color="#ea580c" meeting="false" start="2027-02-01" duration="35" complete="0" expand="true">
+      <task id="51" name="DPIA sul certificato medico" color="#ea580c" meeting="false" start="2027-02-01" duration="35" complete="0" expand="true">
+        <depend id="52" type="2" difference="0" hardness="Strong"/>
+      </task>
+      <task id="52" name="M1 – DPIA approvata" color="#4a90d9" meeting="true" start="2027-03-19" duration="0" complete="0" expand="true"/>
+      <task id="53" name="Penetration test esterno" color="#ea580c" meeting="false" start="2027-05-10" duration="10" complete="0" expand="true"/>
+    </task>
+  </tasks>
+  <resources>
+    <resource id="0" name="Daniel Meco" function="Default:1" contacts="" phone=""/>
+    <resource id="1" name="Chiara Bertozzi (PO)" function="Default:8" contacts="" phone=""/>
+    <resource id="2" name="Federico Bianchi" function="Default:2" contacts="" phone=""/>
+    <resource id="3" name="Alessia Conti" function="Default:2" contacts="" phone=""/>
+    <resource id="4" name="Tommaso Galli" function="Default:2" contacts="" phone=""/>
+    <resource id="5" name="Martina Lombardi" function="Default:5" contacts="" phone=""/>
+    <resource id="6" name="Simone Valentini" function="Default:4" contacts="" phone=""/>
+  </resources>
+  <allocations>
+    <allocation task-id="2" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="2" resource-id="1" function="Default:8" responsible="false" load="30.0"/>
+    <allocation task-id="3" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="3" resource-id="2" function="Default:2" responsible="false" load="25.0"/>
+    <allocation task-id="3" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="3" resource-id="1" function="Default:8" responsible="false" load="30.0"/>
+    <allocation task-id="5" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="5" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="5" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="5" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="5" resource-id="6" function="Default:4" responsible="false" load="60.0"/>
+    <allocation task-id="10" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="10" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="10" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="10" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="10" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="21" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="21" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="21" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="21" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="21" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="22" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="22" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="22" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="22" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="22" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="23" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="23" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="23" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="23" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="23" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="24" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="24" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="24" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="24" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="24" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="25" resource-id="6" function="Default:4" responsible="false" load="100.0"/>
+    <allocation task-id="25" resource-id="1" function="Default:8" responsible="false" load="50.0"/>
+    <allocation task-id="31" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="31" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="31" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="31" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="31" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="32" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="32" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="32" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="32" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="32" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="33" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="33" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="33" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="33" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="33" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="34" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="34" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="34" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="34" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="34" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="35" resource-id="2" function="Default:2" responsible="false" load="50.0"/>
+    <allocation task-id="35" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="36" resource-id="6" function="Default:4" responsible="false" load="100.0"/>
+    <allocation task-id="36" resource-id="1" function="Default:8" responsible="false" load="50.0"/>
+    <allocation task-id="41" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="41" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="41" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="41" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="41" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="42" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="42" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="42" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="42" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="42" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="44" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="44" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="44" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="44" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="44" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="45" resource-id="2" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="45" resource-id="3" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="45" resource-id="4" function="Default:2" responsible="false" load="100.0"/>
+    <allocation task-id="45" resource-id="5" function="Default:5" responsible="false" load="50.0"/>
+    <allocation task-id="45" resource-id="6" function="Default:4" responsible="false" load="50.0"/>
+    <allocation task-id="46" resource-id="6" function="Default:4" responsible="false" load="100.0"/>
+    <allocation task-id="46" resource-id="1" function="Default:8" responsible="false" load="50.0"/>
+    <allocation task-id="51" resource-id="0" function="Default:1" responsible="true" load="20.0"/>
+  </allocations>
+  <vacations/>
+  <previous/>
+  <roles roleset-name="Default"/>
+</project>

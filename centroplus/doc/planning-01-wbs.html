@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>01 – WBS (Work Breakdown Structure) | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a><ul class="sub"><li><a href="../doc/planning-01-wbs.html" class="active">01 – WBS (Work Breakdown Structure)</a></li><li><a href="../doc/planning-02-product-backlog.html">02 – Product Backlog</a></li><li><a href="../doc/planning-03-priorita-kano-moscow.html">03 – Priorità: modello di Kano + MoSCoW</a></li><li><a href="../doc/planning-04-stime-velocity-monte-carlo.html">04 – Stime, velocity e previsione Monte Carlo</a></li><li><a href="../doc/planning-05-release-plan-e-gantt.html">05 – Release plan e Gantt</a></li><li><a href="../doc/planning-06-budget.html">06 – Budget</a></li><li><a href="../doc/planning-07-analisi-dei-rischi.html">07 – Analisi dei rischi</a></li><li><a href="../doc/planning-08-piano-di-comunicazione.html">08 – Piano di comunicazione</a></li><li><a href="../doc/planning-09-dor-dod.html">09 – Definition of Ready e Definition of Done</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-planning-kickoff.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Kick-off di progetto</a></li><li><a href="../doc/verbale-planning-meeting-i-backlog.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting I – WBS, backlog e priorità</a></li><li><a href="../doc/verbale-planning-meeting-ii-stime-release.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting II – Stime e release plan</a></li><li><a href="../doc/verbale-planning-meeting-iii-rischi-budget.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting III – Rischi, budget e comunicazione</a></li><li><a href="../doc/verbale-steering-committee-approvazione-piano.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Approvazione del piano (M0)</a></li></ul></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../planning.html">Planning</a> › Documento 01</div><div class="md"><h1>01 – WBS (Work Breakdown Structure)</h1>
+<p><em>CentroPlus – v1.0 – 20 gennaio 2027 (Planning Meeting I)</em></p>
+<p>La WBS copre <strong>tutto il lavoro del progetto</strong>, non solo lo sviluppo: gestione, rilasci in sede, formazione, migrazione dei dati, privacy. È orientata ai deliverable e si ferma al livello 3.</p>
+<p>Il dettaglio dello sviluppo <strong>non</strong> è qui ma nel <strong>product backlog</strong> (epic → user story), che viene raffinato sprint dopo sprint (<em>rolling wave planning</em>). Pianificare oggi nel dettaglio le funzionalità di luglio sarebbe uno spreco, perché cambieranno con il feedback delle prime release.</p>
+<pre><code>CentroPlus
+├── 1. Project management
+│   ├── 1.1 Scoping (POS, CoS, analisi, RBS)
+│   ├── 1.2 Planning (backlog, stime, release plan, budget, rischi)
+│   ├── 1.3 Monitoring e reporting (report mensili, Steering Committee)
+│   └── 1.4 Closing (accettazione, lessons learned)
+├── 2. Sprint 0 – Fondamenta
+│   ├── 2.1 Ambienti di test e produzione, pipeline di rilascio
+│   ├── 2.2 Architettura e autenticazione di base
+│   ├── 2.3 Design system accessibile (componenti grafici)
+│   ├── 2.4 Spike: verifica integrazione tornelli
+│   └── 2.5 Pulizia dei dati da migrare
+├── 3. Release 1 – MVP (Cesena)
+│   ├── 3.1 Sviluppo sprint 1–4 (vedi backlog)
+│   ├── 3.2 Migrazione dati di Cesena
+│   ├── 3.3 Test di accettazione utente (UAT) a Cesena
+│   ├── 3.4 Formazione del personale di Cesena
+│   └── 3.5 Go-live di Cesena e comunicazione agli iscritti
+├── 4. Release 2 – Campi e accesso (Cesena + Forlì)
+│   ├── 4.1 Sviluppo sprint 5–8
+│   ├── 4.2 Migrazione dati di Forlì e Rimini
+│   ├── 4.3 Test di carico e UAT
+│   ├── 4.4 Formazione del personale di Forlì
+│   └── 4.5 Go-live di Forlì
+├── 5. Release 3 – Servizi e pagamenti (tutte le sedi)
+│   ├── 5.1 Sviluppo sprint 9–12
+│   ├── 5.2 UAT finale nelle 3 sedi
+│   ├── 5.3 Formazione del personale di Rimini
+│   └── 5.4 Go-live di Rimini
+├── 6. Privacy e sicurezza
+│   ├── 6.1 Valutazione d'impatto privacy (DPIA) sul certificato medico
+│   ├── 6.2 Informative e consensi
+│   └── 6.3 Test di sicurezza esterno (penetration test)
+└── 7. Passaggio all'esercizio
+    ├── 7.1 Manuali utente (iscritti, reception, direzione)
+    ├── 7.2 Documentazione tecnica
+    └── 7.3 Passaggio al servizio di assistenza
+</code></pre>
+</div><nav class="pager"><a class="prev" href="../planning.html"><small>← Precedente</small>Planning</a><a class="next" href="../doc/planning-02-product-backlog.html"><small>Successivo →</small>02 – Product Backlog</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

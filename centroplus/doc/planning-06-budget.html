@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>06 – Budget | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a><ul class="sub"><li><a href="../doc/planning-01-wbs.html">01 – WBS (Work Breakdown Structure)</a></li><li><a href="../doc/planning-02-product-backlog.html">02 – Product Backlog</a></li><li><a href="../doc/planning-03-priorita-kano-moscow.html">03 – Priorità: modello di Kano + MoSCoW</a></li><li><a href="../doc/planning-04-stime-velocity-monte-carlo.html">04 – Stime, velocity e previsione Monte Carlo</a></li><li><a href="../doc/planning-05-release-plan-e-gantt.html">05 – Release plan e Gantt</a></li><li><a href="../doc/planning-06-budget.html" class="active">06 – Budget</a></li><li><a href="../doc/planning-07-analisi-dei-rischi.html">07 – Analisi dei rischi</a></li><li><a href="../doc/planning-08-piano-di-comunicazione.html">08 – Piano di comunicazione</a></li><li><a href="../doc/planning-09-dor-dod.html">09 – Definition of Ready e Definition of Done</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-planning-kickoff.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Kick-off di progetto</a></li><li><a href="../doc/verbale-planning-meeting-i-backlog.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting I – WBS, backlog e priorità</a></li><li><a href="../doc/verbale-planning-meeting-ii-stime-release.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting II – Stime e release plan</a></li><li><a href="../doc/verbale-planning-meeting-iii-rischi-budget.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting III – Rischi, budget e comunicazione</a></li><li><a href="../doc/verbale-steering-committee-approvazione-piano.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Approvazione del piano (M0)</a></li></ul></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../planning.html">Planning</a> › Documento 06</div><div class="md"><h1>06 – Budget</h1>
+<p><em>CentroPlus – v1.0 – 26 gennaio 2027 (Planning Meeting III)</em></p>
+<p>Il budget è il <strong>costo interno di AppForge</strong>, cioè ciò che il PM deve rispettare. È diverso dal prezzo pagato dal cliente, che è di 175.000 €.</p>
+<h2 id="1-costo-giornaliero-per-ruolo">1. Costo giornaliero per ruolo</h2>
+<p>Costo aziendale = RAL × 1,4 ÷ 220 giorni lavorativi.</p>
+<p>Il coefficiente 1,4 è la regola pratica diffusa per stimare il costo di un dipendente:</p>
+<ul>
+<li>contributi INPS a carico dell'azienda, circa il 28–31%;</li>
+<li>TFR, circa il 7%;</li>
+<li>INAIL, sotto l'1%.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ruolo</th>
+<th>RAL usata</th>
+<th>Riferimento di mercato</th>
+<th>€/giorno</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sviluppatore senior / Scrum Master (circa 5 anni)</td>
+<td>42.000 €</td>
+<td>45–50 k€ per 5–10 anni (Hays 2025), con i valori più alti a Milano</td>
+<td>267</td>
+</tr>
+<tr>
+<td>Sviluppatore (2–4 anni)</td>
+<td>30.000 €</td>
+<td>Media &quot;developer&quot; circa 31,8 k€ (Indeed); junior circa 26,7 k€</td>
+<td>190</td>
+</tr>
+<tr>
+<td>UX/UI designer</td>
+<td>32.000 €</td>
+<td>Circa 32–35 k€ (Payscale, Remitly)</td>
+<td>204</td>
+</tr>
+<tr>
+<td>Tester</td>
+<td>28.000 €</td>
+<td>Nessuna fonte specifica trovata: stimato poco sotto lo sviluppatore</td>
+<td>178</td>
+</tr>
+<tr>
+<td>Project Manager (3–5 anni)</td>
+<td>45.000 €</td>
+<td>IT project manager 5–10 anni: 55–65 k€ (Hays 2025)</td>
+<td>286</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Perché alcune RAL sono sotto i riferimenti nazionali.</strong> AppForge è una piccola software house di Cesena, non di Milano o Roma, dove le guide retributive registrano i valori più alti. Inoltre senior e PM hanno un'esperienza vicina al limite inferiore delle fasce Hays.</p>
+<p><strong>Fonti:</strong></p>
+<ul>
+<li>Hays Salary Guide 2025, tramite <a href="https://www.money.it/quanto-guadagna-settore-it-italia-classifica-stipendi-piu-alti" target="_blank" rel="noopener">Money.it</a>;</li>
+<li><a href="https://it.indeed.com/career/developer/salaries" target="_blank" rel="noopener">Indeed – stipendi developer</a> e <a href="https://it.indeed.com/career/junior-software-developer/salaries" target="_blank" rel="noopener">junior developer</a>;</li>
+<li><a href="https://www.payscale.com/research/IT/Job=Senior_UX_Designer/Salary/5d673220/Mid-Career" target="_blank" rel="noopener">Payscale – UX Designer</a>;</li>
+<li><a href="https://www.remitly.com/blog/it/lavori/stipendio-ux-designer/" target="_blank" rel="noopener">Remitly – stipendio UX designer</a>;</li>
+<li>coefficiente del costo aziendale: <a href="https://www.funnifin.com/blog/risorse-umane/costo-reale-dipendente-azienda-ral-calcolo-2026/" target="_blank" rel="noopener">Funnifin</a>, <a href="https://www.pmi.it/impresa/contabilita-e-fisco/495665/costo-del-lavoro-calcolo-dipendente-azienda.html" target="_blank" rel="noopener">PMI.it</a>.</li>
+</ul>
+<h2 id="2-costo-del-personale-bottom-up">2. Costo del personale (bottom-up)</h2>
+<p>Giorni lavorativi: scoping e planning 19 · sviluppo (Sprint 0 + 12 sprint, festivi esclusi) 123 · chiusura 5.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ruolo</th>
+<th>Impegno</th>
+<th>Giorni</th>
+<th>Costo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Senior / SM (Bianchi)</td>
+<td>5 gg di planning, 100% in sviluppo e chiusura</td>
+<td>133</td>
+<td>35.511 €</td>
+</tr>
+<tr>
+<td>2 sviluppatori (Conti, Galli)</td>
+<td>100% in sviluppo e chiusura</td>
+<td>256</td>
+<td>48.640 €</td>
+</tr>
+<tr>
+<td>UX/UI (Lombardi)</td>
+<td>10 gg di planning, 50% in sviluppo</td>
+<td>71,5</td>
+<td>14.586 €</td>
+</tr>
+<tr>
+<td>Tester (Valentini)</td>
+<td>50% in sviluppo, 3 gg di collaudo</td>
+<td>64,5</td>
+<td>11.481 €</td>
+</tr>
+<tr>
+<td>PM (Meco)</td>
+<td>100% in scoping e planning, 30% in sviluppo, 100% in chiusura</td>
+<td>60,9</td>
+<td>17.417 €</td>
+</tr>
+<tr>
+<td><strong>Totale personale</strong></td>
+<td></td>
+<td></td>
+<td><strong>127.635 €</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-altri-costi-riserva-e-totale">3. Altri costi, riserva e totale</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Voce</th>
+<th>Importo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Totale personale</td>
+<td>127.635 €</td>
+</tr>
+<tr>
+<td>Cloud per sviluppo e test</td>
+<td>1.800 €</td>
+</tr>
+<tr>
+<td>Strumenti (Jira, Confluence)</td>
+<td>600 €</td>
+</tr>
+<tr>
+<td>Dispositivi di test (smartphone iOS e Android)</td>
+<td>1.200 €</td>
+</tr>
+<tr>
+<td>Penetration test esterno</td>
+<td>2.400 €</td>
+</tr>
+<tr>
+<td>Trasferte nelle sedi di Forlì e Rimini</td>
+<td>1.000 €</td>
+</tr>
+<tr>
+<td><strong>Costo pianificato (BAC)</strong></td>
+<td><strong>134.635 €</strong></td>
+</tr>
+<tr>
+<td>Riserva per rischi noti (contingency, 10%)</td>
+<td>13.464 €</td>
+</tr>
+<tr>
+<td><strong>Budget totale</strong></td>
+<td><strong>148.099 €</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-distribuzione-nel-tempo-valore-pianificato">4. Distribuzione nel tempo (valore pianificato)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Periodo</th>
+<th>Costo</th>
+<th>Cumulato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scoping e planning (gennaio)</td>
+<td>8.809 €</td>
+<td>8.809 €</td>
+</tr>
+<tr>
+<td>Sprint 0</td>
+<td>4.619 €</td>
+<td>13.428 €</td>
+</tr>
+<tr>
+<td>R1 (Sprint 1–4, 39 gg)</td>
+<td>36.028 €</td>
+<td>49.456 €</td>
+</tr>
+<tr>
+<td>R2 (Sprint 5–8)</td>
+<td>36.952 €</td>
+<td>86.408 €</td>
+</tr>
+<tr>
+<td>R3 (Sprint 9–12, 39 gg)</td>
+<td>36.028 €</td>
+<td>122.436 €</td>
+</tr>
+<tr>
+<td>Chiusura</td>
+<td>5.199 €</td>
+<td>127.635 €</td>
+</tr>
+<tr>
+<td>Altri costi (distribuiti)</td>
+<td>7.000 €</td>
+<td><strong>134.635 €</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Ogni sprint pieno costa circa <strong>9.240 €</strong> di personale. Questo valore pianificato (PV) è la base dell'<strong>Earned Value</strong> nel monitoring.</p>
+<h2 id="5-confronto-con-lo-scoping">5. Confronto con lo scoping</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>Scoping (stima preliminare)</th>
+<th>Planning (bottom-up)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Costo interno</td>
+<td>≈ 145.000 €</td>
+<td>148.099 € (+2%)</td>
+</tr>
+<tr>
+<td>Margine AppForge su 175.000 €</td>
+<td>≈ 30.000 € (17%)</td>
+<td>26.901 € (15%)</td>
+</tr>
+</tbody>
+</table></div>
+<p>La stima si è affinata con il dettaglio del piano e lo scostamento è contenuto. Se la contingency non viene usata, il margine sale a circa 40.000 €.</p>
+</div><nav class="pager"><a class="prev" href="../doc/planning-05-release-plan-e-gantt.html"><small>← Precedente</small>05 – Release plan e Gantt</a><a class="next" href="../doc/planning-07-analisi-dei-rischi.html"><small>Successivo →</small>07 – Analisi dei rischi</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

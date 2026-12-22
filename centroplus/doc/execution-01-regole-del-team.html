@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>01 – Regole operative del team | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a><ul class="sub"><li><a href="../doc/execution-01-regole-del-team.html" class="active">01 – Regole operative del team</a></li><li><a href="../doc/execution-02-gestione-delle-modifiche.html">02 – Gestione delle modifiche e registro delle change request</a></li><li><a href="../doc/execution-03-diario-degli-sprint.html">03 – Diario degli sprint</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-sprint-01-planning.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 1 – Sprint Planning</a></li><li><a href="../doc/verbale-sprint-04-review-e-retrospettiva.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Sprint 4 – Sprint Review (Release 1) e Retrospettiva</a></li><li><a href="../doc/verbale-steering-committee-r2.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Release 2 e CR-02</a></li></ul></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../execution.html">Launching ed Execution</a> › Documento 01</div><div class="md"><h1>01 – Regole operative del team</h1>
+<p><em>CentroPlus – v1.0 – 1 febbraio 2027 (Sprint 0)</em></p>
+<p>Definite dal team nello Sprint 0 e riviste alle retrospettive.</p>
+<h2 id="1-accordi-di-lavoro-working-agreement">1. Accordi di lavoro (working agreement)</h2>
+<ul>
+<li><strong>Fascia comune</strong> 10:00–16:00, in cui tutti sono raggiungibili; <strong>daily</strong> alle 9:15.</li>
+<li><strong>Jira</strong> aggiornato entro fine giornata: lo stato delle storie deve essere sempre vero.</li>
+<li><strong>Code review</strong> entro 24 ore. Nessun codice entra senza la revisione di un collega.</li>
+<li><strong>Nessuna richiesta diretta al team</strong> da parte del cliente: tutto passa dalla PO. Lo Scrum Master intercetta le eccezioni.</li>
+<li><strong>Help meeting:</strong> chi è bloccato da più di mezza giornata chiede una sessione di aiuto (massimo 30', con il collega più esperto sul tema). Chiedere aiuto presto costa meno che perdere giorni.</li>
+<li><strong>Area prevalente per sviluppatore</strong>, ma tutti possono lavorare su tutto:
+<ul>
+<li>Bianchi: backend e integrazioni;</li>
+<li>Conti: web e backoffice;</li>
+<li>Galli: app mobile.</li>
+</ul>
+</li>
+</ul>
+<h2 id="2-chi-decide-cosa">2. Chi decide cosa</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tipo di decisione</th>
+<th>Chi decide</th>
+<th>Stile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tecnica (come realizzare una storia)</td>
+<td>Team di sviluppo</td>
+<td><strong>Consenso</strong>, perché chi fa il lavoro decide come</td>
+</tr>
+<tr>
+<td>Di prodotto (priorità, cosa entra nello sprint)</td>
+<td>Product Owner</td>
+<td><strong>Consultivo</strong>: sente team e utenti, poi decide</td>
+</tr>
+<tr>
+<td>Di progetto (budget, rischi, pianificazione)</td>
+<td>Project Manager</td>
+<td><strong>Consultivo</strong></td>
+</tr>
+<tr>
+<td>Su Must, tempi o costo contrattuale</td>
+<td>Steering Committee</td>
+<td><strong>Su proposta del PM</strong>, con analisi d'impatto</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-risoluzione-dei-problemi">3. Risoluzione dei problemi</h2>
+<p>Metodo in 5 passi:</p>
+<ol>
+<li><strong>Definire il problema</strong> con dati, non con impressioni.</li>
+<li><strong>Trovare la causa radice</strong> con la tecnica dei &quot;5 perché&quot;.</li>
+<li><strong>Individuare le alternative.</strong></li>
+<li><strong>Scegliere e agire.</strong></li>
+<li><strong>Verificare</strong> che il problema sia risolto.</li>
+</ol>
+<p><strong>Esempio (Sprint 8).</strong> Il test di carico misura 3,1 secondi di risposta (obiettivo &lt; 2 s).</p>
+<ul>
+<li><em>Perché?</em> Le query sul calendario dei campi sono lente.</li>
+<li><em>Perché?</em> Ogni richiesta ricalcola la disponibilità di tutte le sedi.</li>
+<li><em>Perché?</em> Non c'è una cache.</li>
+</ul>
+<p>Soluzione: cache della disponibilità aggiornata a ogni prenotazione. Nuovo test: <strong>1,4 s</strong> ✅.</p>
+<h2 id="4-gestione-dei-conflitti">4. Gestione dei conflitti</h2>
+<ol>
+<li>Le persone coinvolte ne parlano direttamente, separando il problema dalla persona.</li>
+<li>Se non basta, lo Scrum Master facilita.</li>
+<li>Se il conflitto riguarda priorità o risorse, si passa a PO o PM.</li>
+<li>Lo Steering Committee interviene solo per i conflitti tra committente e fornitore.</li>
+</ol>
+<h2 id="5-matrice-rasci-delle-attività">5. Matrice RASCI delle attività</h2>
+<p>Mentre la RACI del piano di comunicazione riguarda le <strong>decisioni</strong>, la RASCI assegna le <strong>attività</strong> alle persone.</p>
+<p><strong>Legenda:</strong></p>
+<ul>
+<li><strong>R</strong> = esegue;</li>
+<li><strong>A</strong> = ne risponde (una sola persona per attività);</li>
+<li><strong>S</strong> = supporta;</li>
+<li><strong>C</strong> = consultato;</li>
+<li><strong>I</strong> = informato.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Attività</th>
+<th>Bianchi</th>
+<th>Conti</th>
+<th>Galli</th>
+<th>Lombardi</th>
+<th>Valentini</th>
+<th>Meco (PM)</th>
+<th>Bertozzi (PO)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ambienti e architettura</td>
+<td>A/R</td>
+<td>S</td>
+<td>S</td>
+<td>–</td>
+<td>C</td>
+<td>I</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Backend e API</td>
+<td>A/R</td>
+<td>S</td>
+<td>S</td>
+<td>–</td>
+<td>C</td>
+<td>–</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Integrazione tornelli e pagamenti</td>
+<td>A/R</td>
+<td>–</td>
+<td>S</td>
+<td>–</td>
+<td>C</td>
+<td>I</td>
+<td>I</td>
+</tr>
+<tr>
+<td>App mobile (iOS e Android)</td>
+<td>S</td>
+<td>S</td>
+<td>A/R</td>
+<td>C</td>
+<td>C</td>
+<td>–</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Web e backoffice</td>
+<td>S</td>
+<td>A/R</td>
+<td>–</td>
+<td>C</td>
+<td>C</td>
+<td>–</td>
+<td>I</td>
+</tr>
+<tr>
+<td>UX/UI e accessibilità</td>
+<td>–</td>
+<td>C</td>
+<td>C</td>
+<td>A/R</td>
+<td>S</td>
+<td>–</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Test e qualità</td>
+<td>S</td>
+<td>S</td>
+<td>S</td>
+<td>C</td>
+<td>A/R</td>
+<td>I</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Test di carico</td>
+<td>A/R</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>S</td>
+<td>I</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Pubblicazione sugli store</td>
+<td>S</td>
+<td>–</td>
+<td>A/R</td>
+<td>C</td>
+<td>S</td>
+<td>I</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Migrazione dei dati</td>
+<td>R</td>
+<td>S</td>
+<td>–</td>
+<td>–</td>
+<td>C</td>
+<td>I</td>
+<td>A</td>
+</tr>
+<tr>
+<td>Formazione del personale</td>
+<td>C</td>
+<td>R</td>
+<td>S</td>
+<td>S</td>
+<td>–</td>
+<td>A</td>
+<td>C</td>
+</tr>
+<tr>
+<td>UAT nelle sedi</td>
+<td>S</td>
+<td>S</td>
+<td>S</td>
+<td>–</td>
+<td>R</td>
+<td>I</td>
+<td>A</td>
+</tr>
+<tr>
+<td>Report, budget e rischi</td>
+<td>C</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>A/R</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Priorità del backlog</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+<td>I</td>
+<td>A/R</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Due scelte da notare:</strong></p>
+<ul>
+<li><strong>Migrazione dei dati e UAT:</strong> ne risponde la <strong>PO</strong>, non AppForge. I dati e l'accettazione sono responsabilità del cliente; il team li esegue e li supporta.</li>
+<li><strong>Ogni area tecnica ha un responsabile e almeno un supporto.</strong> È la contromisura al rischio R10 (uscita o malattia di uno sviluppatore), e ha funzionato quando Galli è stato assente nello Sprint 7.</li>
+</ul>
+<h2 id="6-brainstorming-e-miglioramento-continuo">6. Brainstorming e miglioramento continuo</h2>
+<p>Alle retrospettive si usa il formato <strong>&quot;Cosa ha funzionato / Cosa non ha funzionato / Cosa proviamo&quot;</strong>, con massimo 2 azioni di miglioramento per sprint. Ogni azione ha un responsabile e si verifica alla retrospettiva successiva.</p>
+</div><nav class="pager"><a class="prev" href="../execution.html"><small>← Precedente</small>Launching ed Execution</a><a class="next" href="../doc/execution-02-gestione-delle-modifiche.html"><small>Successivo →</small>02 – Gestione delle modifiche e registro delle change request</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

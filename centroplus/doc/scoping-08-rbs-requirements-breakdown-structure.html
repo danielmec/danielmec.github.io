@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>08 – RBS (Requirements Breakdown Structure) | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a><ul class="sub"><li><a href="../doc/scoping-01-analisi-stakeholder.html">01 – Analisi degli stakeholder</a></li><li><a href="../doc/scoping-02-desideri-e-bisogni.html">02 – Desideri e bisogni</a></li><li><a href="../doc/scoping-03-cos-conditions-of-satisfaction.html">03 – CoS (Conditions of Satisfaction)</a></li><li><a href="../doc/scoping-04-analisi-di-mercato.html">04 – Analisi di mercato</a></li><li><a href="../doc/scoping-05-analisi-finanziaria.html">05 – Analisi finanziaria</a></li><li><a href="../doc/scoping-06-swot.html">06 – Analisi SWOT</a></li><li><a href="../doc/scoping-07-pos-project-overview-statement.html">07 – Project Overview Statement (POS)</a></li><li><a href="../doc/scoping-08-rbs-requirements-breakdown-structure.html" class="active">08 – RBS (Requirements Breakdown Structure)</a></li><li><a href="../doc/scoping-09-stato-del-progetto.html">09 – Stato del progetto (fine Scoping)</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-scoping-meeting-i-bisogni.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting I – Bisogni degli stakeholder</a></li><li><a href="../doc/verbale-scoping-meeting-ii-mercato-fattibilita.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting II – Mercato e fattibilità</a></li><li><a href="../doc/verbale-scoping-meeting-iii-analisi-tecnica.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Scoping Meeting III – Analisi tecnica</a></li></ul></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../scoping.html">Scoping</a> › Documento 08</div><div class="md"><h1>08 – RBS (Requirements Breakdown Structure)</h1>
+<p><em>CentroPlus – v1.0 – 14 gennaio 2027 (Scoping Meeting III)</em></p>
+<p>L'RBS è la <strong>base di partenza del product backlog</strong>:</p>
+<ul>
+<li>ogni area funzionale (da 1 a 7) diventa una <strong>epic</strong>, e i suoi requisiti vengono scomposti in user story durante il planning;</li>
+<li>i requisiti non funzionali (area 8) entrano nella Definition of Done.</li>
+</ul>
+<p>Priorità MoSCoW indicative: <strong>M</strong> = garantito dal contratto.</p>
+<pre><code>CentroPlus
+├── 1. Utenti e abbonamenti
+│   ├── 1.1 Registrazione, login e profilo ................................ M
+│   ├── 1.2 Certificato medico: caricamento, scadenza, blocco ............. M
+│   ├── 1.3 Abbonamenti multi-sede ........................................ M
+│   ├── 1.4 Profilo famiglia (genitore e figli) ........................... S
+│   └── 1.5 Ruoli e permessi ............................................. M
+├── 2. Prenotazioni
+│   ├── 2.1 Corsi di gruppo: capienza, disdetta, lista d'attesa ........... M
+│   ├── 2.2 Corsi dedicati: regole di accesso ............................. M
+│   ├── 2.3 Sala pesi a fasce orarie con affollamento ..................... S
+│   ├── 2.4 Campi indoor con invito ai compagni ........................... M
+│   ├── 2.5 Quota del campo divisa ........................................ C
+│   └── 2.6 Agenda personal trainer e nutrizionista ...................... S
+├── 3. Accesso
+│   ├── 3.1 QR code personale ............................................ M
+│   └── 3.2 Integrazione tornelli (Cesena, Forlì) e tablet (Rimini) ....... M
+├── 4. Pagamenti
+│   ├── 4.1 Pagamento online di abbonamenti e campi ....................... S
+│   └── 4.2 Storico e ricevute ............................................ S
+├── 5. Comunicazioni
+│   ├── 5.1 Notifiche: conferme, promemoria, variazioni ................... M
+│   └── 5.2 News ed eventi ................................................ C
+├── 6. Backoffice
+│   ├── 6.1 Calendario attività e istruttori per sede ..................... M
+│   ├── 6.2 Gestione spazi e capienze ..................................... M
+│   ├── 6.3 Gestione iscritti e prenotazione per loro conto ............... M
+│   └── 6.4 Migrazione dei dati attivi .................................... M
+├── 7. Statistiche
+│   ├── 7.1 Presenze, occupazione, no-show per sede ....................... S
+│   └── 7.2 Andamento degli abbonamenti ................................... C
+└── 8. Requisiti non funzionali
+    ├── 8.1 Accessibilità (WCAG 2.1 AA, test con over 60) .................. M
+    ├── 8.2 Privacy (DPIA, cifratura del certificato medico) .............. M
+    ├── 8.3 Prestazioni (500 utenti contemporanei, risposta &lt; 2 s) ........ M
+    ├── 8.4 Disponibilità ≥ 99,5% ......................................... S
+    ├── 8.5 Piattaforme iOS, Android, web ................................. M
+    └── 8.6 Nuova sede aggiungibile da configurazione ..................... S
+</code></pre>
+<p><strong>Vincoli tecnici rilevanti per la gestione:</strong></p>
+<ul>
+<li>app multipiattaforma (un solo codice, coerente con un unico sviluppatore mobile);</li>
+<li>ambiente di test separato, per rilasciare una sede alla volta;</li>
+<li>account dei pagamenti da attivare subito;</li>
+<li>tablet con lettore QR come piano B se i tornelli non sono integrabili.</li>
+</ul>
+</div><nav class="pager"><a class="prev" href="../doc/scoping-07-pos-project-overview-statement.html"><small>← Precedente</small>07 – Project Overview Statement (POS)</a><a class="next" href="../doc/scoping-09-stato-del-progetto.html"><small>Successivo →</small>09 – Stato del progetto (fine Scoping)</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

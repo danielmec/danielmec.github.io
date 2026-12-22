@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planning | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="planning.html" class="active"><span class="num">2</span><span>Planning</span></a><ul class="sub"><li><a href="doc/planning-01-wbs.html">01 – WBS (Work Breakdown Structure)</a></li><li><a href="doc/planning-02-product-backlog.html">02 – Product Backlog</a></li><li><a href="doc/planning-03-priorita-kano-moscow.html">03 – Priorità: modello di Kano + MoSCoW</a></li><li><a href="doc/planning-04-stime-velocity-monte-carlo.html">04 – Stime, velocity e previsione Monte Carlo</a></li><li><a href="doc/planning-05-release-plan-e-gantt.html">05 – Release plan e Gantt</a></li><li><a href="doc/planning-06-budget.html">06 – Budget</a></li><li><a href="doc/planning-07-analisi-dei-rischi.html">07 – Analisi dei rischi</a></li><li><a href="doc/planning-08-piano-di-comunicazione.html">08 – Piano di comunicazione</a></li><li><a href="doc/planning-09-dor-dod.html">09 – Definition of Ready e Definition of Done</a></li><li class="label">Verbali</li><li><a href="doc/verbale-planning-kickoff.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Kick-off di progetto</a></li><li><a href="doc/verbale-planning-meeting-i-backlog.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting I – WBS, backlog e priorità</a></li><li><a href="doc/verbale-planning-meeting-ii-stime-release.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting II – Stime e release plan</a></li><li><a href="doc/verbale-planning-meeting-iii-rischi-budget.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting III – Rischi, budget e comunicazione</a></li><li><a href="doc/verbale-steering-committee-approvazione-piano.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Approvazione del piano (M0)</a></li></ul></li><li><a href="execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="index.html">CentroPlus</a> › Fase 2</div><div class="md"><h1>Fase di Planning</h1>
+<p><strong>Obiettivo:</strong> trasformare i requisiti dello scoping in un piano realistico (cosa si rilascia, quando, con quale costo e quali rischi), senza pianificare in dettaglio ciò che cambierà.</p>
+<p><strong>Periodo:</strong> 18–29 gennaio 2027.</p>
+<p><strong>Approccio.</strong> Il planning segue la logica delle <em>Joint Project Planning Session</em> (JPPS) di Wysocki: il piano non è scritto dal solo PM ma costruito insieme a team e Product Owner, così chi farà il lavoro ne condivide le stime. In ottica Agile si applica il <strong>rolling wave planning</strong>:</p>
+<ul>
+<li>la WBS copre tutto il progetto, ma solo fino al livello 3;</li>
+<li>il dettaglio dello sviluppo vive nel product backlog e viene raffinato sprint dopo sprint.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Meeting</th>
+<th>Data</th>
+<th>Scopo</th>
+<th>Documenti prodotti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Kick-off</strong></td>
+<td>18 gen</td>
+<td>Presentare il progetto al team, ruoli e regole</td>
+<td>–</td>
+</tr>
+<tr>
+<td><strong>Planning I</strong></td>
+<td>20 gen</td>
+<td>WBS, user story, priorità</td>
+<td>WBS, Product backlog, Kano/MoSCoW</td>
+</tr>
+<tr>
+<td><strong>Planning II</strong></td>
+<td>22 gen</td>
+<td>Planning poker, velocity, Monte Carlo, release plan</td>
+<td>Stime e Monte Carlo, Release plan e Gantt, DoR/DoD</td>
+</tr>
+<tr>
+<td><strong>Planning III</strong></td>
+<td>26 gen</td>
+<td>Rischi, budget, comunicazione</td>
+<td>Budget, Analisi dei rischi, Piano di comunicazione</td>
+</tr>
+<tr>
+<td><strong>Steering Committee</strong></td>
+<td>29 gen</td>
+<td>Approvazione del piano (milestone M0)</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Scelte principali e motivazioni</strong></p>
+<ul>
+<li><strong>Priorità con Kano + MoSCoW.</strong>
+<ul>
+<li>MoSCoW riflette il contratto (i Must sono garantiti).</li>
+<li>Kano riflette la soddisfazione degli utenti.</li>
+<li>Insieme hanno evidenziato, per esempio, che l'abbonamento multi-sede è un fattore &quot;attrattivo&quot; per gli utenti ma strategico per il business, e che le news sono indifferenti: sono il primo taglio possibile.</li>
+</ul>
+</li>
+<li><strong>Stime in story point con planning poker.</strong> Sono stime relative e collettive, più affidabili delle ore stimate da una sola persona. Le divergenze, come quella sulla storia dei tornelli, fanno emergere i rischi.</li>
+<li><strong>Previsione Monte Carlo</strong> (approfondimento autonomo).
+<ul>
+<li>Invece di una data secca, il piano dice <em>con quale probabilità</em> si rispettano le scadenze.</li>
+<li>La simulazione ha mostrato che la R1 prevista (86 SP) aveva solo il 40% di probabilità di essere pronta in tempo. La R1 è stata ridotta a 71 SP (87%).</li>
+<li>Il codice della simulazione è allegato (<code>monte_carlo.py</code>).</li>
+</ul>
+</li>
+<li><strong>Tre release con rilascio graduale per sede.</strong> Ogni sede fa da collaudo per la successiva. La R3 lascia circa 22 SP liberi per le richieste nate dal feedback.</li>
+<li><strong>Budget bottom-up</strong> dalle RAL e dai giorni di lavoro: 134.635 € più il 10% di contingency, cioè 148.099 €. È coerente con la stima preliminare dello scoping (+2%).</li>
+<li><strong>Registro dei rischi</strong> con probabilità, impatto, strategia, trigger e responsabile. I rischi principali (scope creep e scarsa adozione) sono collegati al business case.</li>
+<li><strong>DoR e DoD.</strong> Garantiscono che i requisiti non funzionali, come accessibilità e privacy, vengano rispettati da ogni user story e non controllati solo alla fine.</li>
+</ul>
+<h3 id="documenti-prodotti-nel-planning">Documenti prodotti nel planning</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Documento</th>
+<th>Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td><a href="doc/planning-01-wbs.html"><strong>WBS</strong></a></td>
+<td>Tutto il lavoro del progetto (gestione, sviluppo, rilasci, formazione, privacy) fino al livello 3</td>
+</tr>
+<tr>
+<td>02</td>
+<td><a href="doc/planning-02-product-backlog.html"><strong>Product backlog</strong></a></td>
+<td>8 epic e 39 user story con story point, MoSCoW e release di destinazione (214 SP)</td>
+</tr>
+<tr>
+<td>03</td>
+<td><a href="doc/planning-03-priorita-kano-moscow.html"><strong>Priorità Kano + MoSCoW</strong></a></td>
+<td>Risultati del questionario Kano e decisioni sulle priorità</td>
+</tr>
+<tr>
+<td>04</td>
+<td><a href="doc/planning-04-stime-velocity-monte-carlo.html"><strong>Stime, velocity e Monte Carlo</strong></a></td>
+<td>Planning poker, calcolo della velocity, simulazione probabilistica delle scadenze</td>
+</tr>
+<tr>
+<td>05</td>
+<td><a href="doc/planning-05-release-plan-e-gantt.html"><strong>Release plan e Gantt</strong></a></td>
+<td>Calendario degli sprint, milestone M0–M5, diagramma di Gantt</td>
+</tr>
+<tr>
+<td>06</td>
+<td><a href="doc/planning-06-budget.html"><strong>Budget</strong></a></td>
+<td>Costi per ruolo, contingency, distribuzione nel tempo (base per l'Earned Value)</td>
+</tr>
+<tr>
+<td>07</td>
+<td><a href="doc/planning-07-analisi-dei-rischi.html"><strong>Analisi dei rischi</strong></a></td>
+<td>13 rischi con punteggio P×I, strategie, trigger e responsabili</td>
+</tr>
+<tr>
+<td>08</td>
+<td><a href="doc/planning-08-piano-di-comunicazione.html"><strong>Piano di comunicazione</strong></a></td>
+<td>Eventi e meeting, strumenti, matrice RACI, escalation</td>
+</tr>
+<tr>
+<td>09</td>
+<td><a href="doc/planning-09-dor-dod.html"><strong>DoR e DoD</strong></a></td>
+<td>Criteri per iniziare e per chiudere una user story e una release</td>
+</tr>
+</tbody>
+</table></div>
+</div><h2 class="md" style="margin-top:36px">Documenti</h2><div class="doc-list"><a href="doc/planning-01-wbs.html"><i class="fa-solid fa-file-lines"></i><span>01 – WBS (Work Breakdown Structure)</span></a><a href="doc/planning-02-product-backlog.html"><i class="fa-solid fa-file-lines"></i><span>02 – Product Backlog</span></a><a href="doc/planning-03-priorita-kano-moscow.html"><i class="fa-solid fa-file-lines"></i><span>03 – Priorità: modello di Kano + MoSCoW</span></a><a href="doc/planning-04-stime-velocity-monte-carlo.html"><i class="fa-solid fa-file-lines"></i><span>04 – Stime, velocity e previsione Monte Carlo</span></a><a href="doc/planning-05-release-plan-e-gantt.html"><i class="fa-solid fa-file-lines"></i><span>05 – Release plan e Gantt</span></a><a href="doc/planning-06-budget.html"><i class="fa-solid fa-file-lines"></i><span>06 – Budget</span></a><a href="doc/planning-07-analisi-dei-rischi.html"><i class="fa-solid fa-file-lines"></i><span>07 – Analisi dei rischi</span></a><a href="doc/planning-08-piano-di-comunicazione.html"><i class="fa-solid fa-file-lines"></i><span>08 – Piano di comunicazione</span></a><a href="doc/planning-09-dor-dod.html"><i class="fa-solid fa-file-lines"></i><span>09 – Definition of Ready e Definition of Done</span></a></div><h2 class="md">Verbali delle riunioni</h2><div class="doc-list"><a href="doc/verbale-planning-kickoff.html"><i class="fa-solid fa-people-group"></i><span>Kick-off di progetto</span></a><a href="doc/verbale-planning-meeting-i-backlog.html"><i class="fa-solid fa-people-group"></i><span>Planning Meeting I – WBS, backlog e priorità</span></a><a href="doc/verbale-planning-meeting-ii-stime-release.html"><i class="fa-solid fa-people-group"></i><span>Planning Meeting II – Stime e release plan</span></a><a href="doc/verbale-planning-meeting-iii-rischi-budget.html"><i class="fa-solid fa-people-group"></i><span>Planning Meeting III – Rischi, budget e comunicazione</span></a><a href="doc/verbale-steering-committee-approvazione-piano.html"><i class="fa-solid fa-people-group"></i><span>Steering Committee – Approvazione del piano (M0)</span></a></div><nav class="pager"><a class="prev" href="scoping.html"><small>← Precedente</small>Scoping</a><a class="next" href="execution.html"><small>Successivo →</small>Launching ed Execution</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>

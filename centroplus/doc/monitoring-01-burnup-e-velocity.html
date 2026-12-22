@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>01 – Burnup e velocity | CentroPlus – Project Management</title>
+<meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <div>
+    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+<div class="layout">
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a><ul class="sub"><li><a href="../doc/monitoring-01-burnup-e-velocity.html" class="active">01 – Burnup e velocity</a></li><li><a href="../doc/monitoring-02-earned-value.html">02 – Earned Value (AgileEVM)</a></li><li><a href="../doc/monitoring-03-report-mensile-giugno.html">03 – Report mensile di avanzamento (esempio: giugno 2027)</a></li><li><a href="../doc/monitoring-04-issue-log.html">04 – Issue log</a></li><li><a href="../doc/monitoring-05-registro-rischi-consuntivo.html">05 – Registro dei rischi a consuntivo</a></li></ul></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<main><div class="content">
+<div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../monitoring.html">Monitoring & Controlling</a> › Documento 01</div><div class="md"><h1>01 – Burnup e velocity</h1>
+<p><em>CentroPlus – dati aggiornati a fine Sprint 12 (23 luglio 2027). Grafici generati con <code>grafici.py</code>.</em></p>
+<h2 id="release-burnup">Release burnup</h2>
+<p><img src="../img/burnup.png" alt="Release burnup" /></p>
+<p>Abbiamo scelto il <strong>burnup</strong> invece del burndown perché mostra <strong>due linee separate</strong>:</p>
+<ul>
+<li>il lavoro completato;</li>
+<li>lo scope totale.</li>
+</ul>
+<p>Con il burndown, quando lo scope cresce la linea sale e non si capisce se il team ha rallentato o se è arrivato lavoro nuovo. Qui invece si vedono chiaramente:</p>
+<ul>
+<li>la CR-01 (+3 SP nello Sprint 3);</li>
+<li>le storie aggiunte dallo scope bank (Sprint 6, 7 e 9);</li>
+<li>la rinuncia alla quota divisa (M-04, −8 SP nello Sprint 10).</li>
+</ul>
+<p><strong>Lettura:</strong></p>
+<ul>
+<li>fino alla R2 il team è <strong>sopra il piano</strong> (velocity media di 22 SP);</li>
+<li>nella R3 la curva rallenta, e le due linee si incontrano comunque a fine Sprint 12 grazie alla riduzione dello scope decisa in anticipo.</li>
+</ul>
+<h2 id="velocity">Velocity</h2>
+<p><img src="../img/velocity.png" alt="Velocity per sprint" /></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>R1 (S1–S4)</th>
+<th>R2 (S5–S8)</th>
+<th>R3 (S9–S12)</th>
+<th>Progetto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SP completati</td>
+<td>74</td>
+<td>88</td>
+<td>63</td>
+<td><strong>225</strong></td>
+</tr>
+<tr>
+<td>Velocity media</td>
+<td>18,5</td>
+<td>22,0</td>
+<td>15,8</td>
+<td><strong>18,8</strong></td>
+</tr>
+<tr>
+<td>Rapporto completati / impegnati</td>
+<td>96%</td>
+<td>97%</td>
+<td>81%</td>
+<td>91%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cause degli scostamenti:</strong></p>
+<ul>
+<li><strong>S1:</strong> rodaggio.</li>
+<li><strong>S4 e S12:</strong> sprint di rilascio, con UAT e formazione.</li>
+<li><strong>S7:</strong> uno sviluppatore assente 4 giorni.</li>
+<li><strong>S9–S12:</strong> correzione di difetti dalle sedi già attive e pagamenti bloccati.</li>
+</ul>
+<p>Dalla R3 in poi, nella sprint planning il team ha <strong>riservato il 15% della capacità</strong> al supporto delle sedi attive (azione emersa in retrospettiva).</p>
+<h2 id="previsione-monte-carlo-ripetuta-durante-il-progetto">Previsione Monte Carlo (ripetuta durante il progetto)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Momento</th>
+<th>Dati usati</th>
+<th>Domanda</th>
+<th>Risultato</th>
+<th>Decisione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Planning (22/01)</td>
+<td>Velocity stimata (16–28)</td>
+<td>R1 da 86 SP entro S4?</td>
+<td>40%</td>
+<td>R1 ridotta a 71 SP</td>
+</tr>
+<tr>
+<td>Fine R2 (28/05)</td>
+<td>Velocity reale S1–S8</td>
+<td>Tutta la R3 entro S12?</td>
+<td>99%</td>
+<td>Nessuna, ma da ripetere dopo S9</td>
+</tr>
+<tr>
+<td>Dopo S9 (14/06)</td>
+<td>Velocity reale S1–S9</td>
+<td>Tutta la R3 (57 SP rimanenti)?</td>
+<td><strong>66%</strong></td>
+<td>La PO toglie la quota divisa (M-04) → <strong>95%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Il valore della previsione sta nel <strong>momento</strong> in cui si decide. A metà giugno, rinunciare a una storia Could è una scelta tranquilla; scoprirlo il 22 luglio avrebbe significato un rilascio di Rimini sotto pressione.</p>
+</div><nav class="pager"><a class="prev" href="../monitoring.html"><small>← Precedente</small>Monitoring &amp; Controlling</a><a class="next" href="../doc/monitoring-02-earned-value.html"><small>Successivo →</small>02 – Earned Value (AgileEVM)</a></nav>
+</div></main>
+</div>
+<footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
+<script>
+document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+</script>
+
+</body>
+</html>
