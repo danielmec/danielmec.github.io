@@ -5,21 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Retrospettiva di progetto | CentroPlus – Project Management</title>
 <meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <a class="brand" href="../index.html"><span class="logo">Daniel Meco</span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
   <div>
-    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
-    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+    <a class="back" href="../../projects.html"><span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-expanded="false">Menu</button>
   </div>
 </header>
 <div class="layout">
-<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a><ul class="sub"><li><a href="../doc/closing-01-accettazione-e-verbale.html">01 – Accettazione del progetto e verbale finale</a></li><li><a href="../doc/closing-02-passaggio-all-esercizio.html">02 – Passaggio all&#x27;esercizio e chiusura amministrativa</a></li><li><a href="../doc/closing-03-post-implementation-audit.html">03 – Post-Implementation Audit</a></li><li><a href="../doc/closing-04-lessons-learned.html">04 – Lessons learned</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-closing-retrospettiva-di-progetto.html" class="active"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Retrospettiva di progetto</a></li><li><a href="../doc/verbale-closing-steering-committee-finale.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee finale – Chiusura del progetto</a></li></ul></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a><ul class="sub"><li><a href="../doc/closing-01-accettazione-e-verbale.html">01 – Accettazione del progetto e verbale finale</a></li><li><a href="../doc/closing-02-passaggio-all-esercizio.html">02 – Passaggio all&#x27;esercizio e chiusura amministrativa</a></li><li><a href="../doc/closing-03-post-implementation-audit.html">03 – Post-Implementation Audit</a></li><li><a href="../doc/closing-04-lessons-learned.html">04 – Lessons learned</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-closing-retrospettiva-di-progetto.html" class="active">Retrospettiva di progetto</a></li><li><a href="../doc/verbale-closing-steering-committee-finale.html">Steering Committee finale – Chiusura del progetto</a></li></ul></li><li><a href="../alternative.html"><span class="num"></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"></span><span>Indice degli allegati</span></a></li></ul></aside>
 <main><div class="content">
 <div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../closing.html">Closing</a> › Verbale</div><div class="md"><h1>Retrospettiva di progetto</h1>
 <p><strong>Data:</strong> 29 luglio 2027, 14:00–17:00 · <strong>Luogo:</strong> sede AppForge · <strong>Facilitatore:</strong> Federico Bianchi (SM)</p>
@@ -46,7 +45,7 @@
 </div>
 <footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
 <script>
-document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+document.querySelector('.menu-btn').addEventListener('click',e=>e.currentTarget.setAttribute('aria-expanded',document.querySelector('.sidebar').classList.toggle('open')));
 </script>
 
 </body>

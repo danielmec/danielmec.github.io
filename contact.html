@@ -3,74 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me | Daniel Meco</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Contact | Daniel Meco</title>
+    <meta name="description" content="How to contact Daniel Meco.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-
-    <section class="contact-hero">
-        <div class="container">
-            <div class="hero-badge" data-i18n="contact.hero.badge">Let's Talk</div>
-            <h2 data-i18n="contact.hero.h2">Get In Touch</h2>
-            <p data-i18n="contact.hero.p">Have a question or want to work together? Feel free to contact me!</p>
+    <main class="container">
+        <div class="intro">
+            <h1 data-i18n="contact.title">Contact</h1>
+            <p data-i18n="contact.intro">For work opportunities, projects or questions, write to me by email or use the form below.</p>
         </div>
-    </section>
 
-    <section class="contact-content">
-        <div class="container" data-reveal>
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <h3 data-i18n="contact.info.h3">Contact Information</h3>
-                    <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <p><a href="mailto:danielmeco20@gmail.com">danielmeco20@gmail.com</a></p>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <p data-i18n="contact.info.location">Rimini, Italy</p>
-                    </div>
-                    <div class="social-links-contact">
-                        <h4 data-i18n="contact.connect">Connect With Me</h4>
-                        <div class="social-icons">
-                            <a href="https://github.com/danielmec" target="_blank"><i class="fab fa-github"></i></a>
-                            <a href="https://www.linkedin.com/in/daniel-meco-62a2a9253/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        </div>
-                    </div>
+        <section>
+            <h2 data-i18n="contact.details">Details</h2>
+            <dl class="rows">
+                <div>
+                    <dt>Email</dt>
+                    <dd><a href="mailto:danielmeco20@gmail.com">danielmeco20@gmail.com</a></dd>
                 </div>
-                
-                <div class="contact-form">
-                    <h3 data-i18n="contact.form.h3">Send Me a Message</h3>
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <label for="name" data-i18n="contact.form.name">Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="email" data-i18n="contact.form.email">Email</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="subject" data-i18n="contact.form.subject">Subject</label>
-                            <input type="text" id="subject" name="subject" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message" data-i18n="contact.form.message">Message</label>
-                            <textarea id="message" name="message" rows="6" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn submit-btn" data-i18n="contact.form.btn">Send Message</button>
-                    </form>
+                <div>
+                    <dt>LinkedIn</dt>
+                    <dd><a href="https://www.linkedin.com/in/daniel-meco-62a2a9253/">daniel-meco</a></dd>
                 </div>
-            </div>
-        </div>
-    </section>
+                <div>
+                    <dt>GitHub</dt>
+                    <dd><a href="https://github.com/danielmec">danielmec</a></dd>
+                </div>
+                <div>
+                    <dt data-i18n="contact.location">Location</dt>
+                    <dd data-i18n="contact.location.v">Rimini, Italy</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section>
+            <h2 data-i18n="contact.form">Send a message</h2>
+            <form id="contactForm">
+                <div class="field">
+                    <label for="name" data-i18n="contact.form.name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="email" data-i18n="contact.form.email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="field">
+                    <label for="subject" data-i18n="contact.form.subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="field">
+                    <label for="message" data-i18n="contact.form.message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="submit" data-i18n="contact.form.btn">Send message</button>
+                <p class="hint" data-i18n="contact.form.hint">The message opens in your email app, ready to send.</p>
+            </form>
+        </section>
+    </main>
 
     <script src="js/navbar.js"></script>
     <script src="js/footer.js"></script>

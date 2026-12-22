@@ -5,27 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>07 – Analisi dei rischi | CentroPlus – Project Management</title>
 <meta name="description" content="CentroPlus: elaborato di Project Management (Agile/Scrum) di Daniel Meco, Università di Bologna.">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="../index.html"><span class="logo">Daniel<span>Meco</span></span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
+  <a class="brand" href="../index.html"><span class="logo">Daniel Meco</span><span class="sep">|</span><span class="proj">CentroPlus · Project Management</span></a>
   <div>
-    <a class="back" href="../../projects.html"><i class="fa-solid fa-arrow-left"></i> <span>Tutti i progetti</span></a>
-    <button class="menu-btn" aria-label="Apri il menu"><i class="fa-solid fa-bars"></i></button>
+    <a class="back" href="../../projects.html"><span>Tutti i progetti</span></a>
+    <button class="menu-btn" aria-expanded="false">Menu</button>
   </div>
 </header>
 <div class="layout">
-<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"><i class="fa-solid fa-house"></i></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a><ul class="sub"><li><a href="../doc/planning-01-wbs.html">01 – WBS (Work Breakdown Structure)</a></li><li><a href="../doc/planning-02-product-backlog.html">02 – Product Backlog</a></li><li><a href="../doc/planning-03-priorita-kano-moscow.html">03 – Priorità: modello di Kano + MoSCoW</a></li><li><a href="../doc/planning-04-stime-velocity-monte-carlo.html">04 – Stime, velocity e previsione Monte Carlo</a></li><li><a href="../doc/planning-05-release-plan-e-gantt.html">05 – Release plan e Gantt</a></li><li><a href="../doc/planning-06-budget.html">06 – Budget</a></li><li><a href="../doc/planning-07-analisi-dei-rischi.html" class="active">07 – Analisi dei rischi</a></li><li><a href="../doc/planning-08-piano-di-comunicazione.html">08 – Piano di comunicazione</a></li><li><a href="../doc/planning-09-dor-dod.html">09 – Definition of Ready e Definition of Done</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-planning-kickoff.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Kick-off di progetto</a></li><li><a href="../doc/verbale-planning-meeting-i-backlog.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting I – WBS, backlog e priorità</a></li><li><a href="../doc/verbale-planning-meeting-ii-stime-release.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting II – Stime e release plan</a></li><li><a href="../doc/verbale-planning-meeting-iii-rischi-budget.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Planning Meeting III – Rischi, budget e comunicazione</a></li><li><a href="../doc/verbale-steering-committee-approvazione-piano.html"><i class="fa-solid fa-people-group" style="color:var(--primary);font-size:.75rem"></i>Steering Committee – Approvazione del piano (M0)</a></li></ul></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"><i class="fa-solid fa-code-branch"></i></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"><i class="fa-solid fa-folder-open"></i></span><span>Indice degli allegati</span></a></li></ul></aside>
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a><ul class="sub"><li><a href="../doc/planning-01-wbs.html">01 – WBS (Work Breakdown Structure)</a></li><li><a href="../doc/planning-02-product-backlog.html">02 – Product Backlog</a></li><li><a href="../doc/planning-03-priorita-kano-moscow.html">03 – Priorità: modello di Kano + MoSCoW</a></li><li><a href="../doc/planning-04-stime-velocity-monte-carlo.html">04 – Stime, velocity e previsione Monte Carlo</a></li><li><a href="../doc/planning-05-release-plan-e-gantt.html">05 – Release plan e Gantt</a></li><li><a href="../doc/planning-06-budget.html">06 – Budget</a></li><li><a href="../doc/planning-07-analisi-dei-rischi.html" class="active">07 – Analisi dei rischi</a></li><li><a href="../doc/planning-08-piano-di-comunicazione.html">08 – Piano di comunicazione</a></li><li><a href="../doc/planning-09-dor-dod.html">09 – Definition of Ready e Definition of Done</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-planning-kickoff.html">Kick-off di progetto</a></li><li><a href="../doc/verbale-planning-meeting-i-backlog.html">Planning Meeting I – WBS, backlog e priorità</a></li><li><a href="../doc/verbale-planning-meeting-ii-stime-release.html">Planning Meeting II – Stime e release plan</a></li><li><a href="../doc/verbale-planning-meeting-iii-rischi-budget.html">Planning Meeting III – Rischi, budget e comunicazione</a></li><li><a href="../doc/verbale-steering-committee-approvazione-piano.html">Steering Committee – Approvazione del piano (M0)</a></li></ul></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"></span><span>Indice degli allegati</span></a></li></ul></aside>
 <main><div class="content">
 <div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../planning.html">Planning</a> › Documento 07</div><div class="md"><h1>07 – Analisi dei rischi</h1>
 <p><em>CentroPlus – v1.0 – 26 gennaio 2027 (Planning Meeting III)</em></p>
 <p><strong>Valutazione:</strong></p>
 <ul>
-<li>Probabilità (P) e impatto (I) sono su una scala da 1 a 5. <strong>Punteggio = P × I</strong>: 🔴 15 o più · 🟡 8–14 · 🟢 7 o meno.</li>
+<li>Probabilità (P) e impatto (I) sono su una scala da 1 a 5. <strong>Punteggio = P × I</strong>: <span class="risk-high">15 o più</span> · <span class="risk-mid">8–14</span> · <span class="risk-low">7 o meno</span>.</li>
 <li><strong>Strategie:</strong> evitare, mitigare, trasferire, accettare.</li>
 <li><strong>Trigger:</strong> è il segnale che il rischio si sta verificando.</li>
 </ul>
@@ -48,7 +47,7 @@
 <td><strong>Scope creep:</strong> richieste continue di nuove funzionalità</td>
 <td>4</td>
 <td>4</td>
-<td>🔴 16</td>
+<td><span class="risk-high">16</span></td>
 <td><strong>Mitigare:</strong> ogni richiesta passa dal backlog e dalla PO; i Could escono per primi; i cambiamenti che toccano i Must passano dallo Steering Committee</td>
 <td>SP aggiunti &gt; 10% per release</td>
 <td>PM</td>
@@ -58,7 +57,7 @@
 <td><strong>Scarsa adozione dell'app</strong> (over 60, iscritti abitudinari)</td>
 <td>3</td>
 <td>5</td>
-<td>🔴 15</td>
+<td><span class="risk-high">15</span></td>
 <td><strong>Mitigare:</strong> test con over 60, prenotazione via reception sempre possibile, supporto in sede nelle prime 2 settimane, campagna agli iscritti</td>
 <td>&lt; 40% di iscritti attivi a Cesena 4 settimane dopo la R1</td>
 <td>PO</td>
@@ -68,7 +67,7 @@
 <td>Velocity inferiore alle stime</td>
 <td>3</td>
 <td>4</td>
-<td>🟡 12</td>
+<td><span class="risk-mid">12</span></td>
 <td><strong>Mitigare:</strong> R1 ridotta grazie al Monte Carlo, circa 22 SP liberi in R3, previsione ripetuta a ogni release</td>
 <td>Velocity media &lt; 18 dopo 3 sprint</td>
 <td>SM</td>
@@ -78,7 +77,7 @@
 <td>PO poco disponibile</td>
 <td>3</td>
 <td>4</td>
-<td>🟡 12</td>
+<td><span class="risk-mid">12</span></td>
 <td><strong>Mitigare:</strong> 4 h a settimana previste nelle CoS; il direttore di Cesena fa da delegato della PO</td>
 <td>2 sprint review consecutive senza PO</td>
 <td>PM</td>
@@ -88,7 +87,7 @@
 <td>Dati da migrare incompleti o errati</td>
 <td>4</td>
 <td>3</td>
-<td>🟡 12</td>
+<td><span class="risk-mid">12</span></td>
 <td><strong>Mitigare:</strong> pulizia nello Sprint 0, controlli automatici di validazione, la reception completa i dati mancanti</td>
 <td>&gt; 5% di record scartati</td>
 <td>PO</td>
@@ -98,7 +97,7 @@
 <td>DPIA non approvata in tempo, o trattamento dei dati sanitari non conforme</td>
 <td>2</td>
 <td>5</td>
-<td>🟡 10</td>
+<td><span class="risk-mid">10</span></td>
 <td><strong>Mitigare:</strong> DPO coinvolta dallo scoping, privacy by design. <strong>Piano B:</strong> R1 senza caricamento del certificato (controllo manuale)</td>
 <td>DPIA non chiusa entro il 12/03</td>
 <td>PM</td>
@@ -108,7 +107,7 @@
 <td>Tornelli non integrabili con il QR</td>
 <td>3</td>
 <td>3</td>
-<td>🟡 9</td>
+<td><span class="risk-mid">9</span></td>
 <td><strong>Mitigare:</strong> spike nello Sprint 0. <strong>Piano B:</strong> tablet con lettore QR</td>
 <td>Esito negativo dello spike</td>
 <td>Bianchi</td>
@@ -118,7 +117,7 @@
 <td>App lenta al picco del venerdì (padel)</td>
 <td>3</td>
 <td>3</td>
-<td>🟡 9</td>
+<td><span class="risk-mid">9</span></td>
 <td><strong>Mitigare:</strong> test di carico prima della R2, scalabilità automatica del cloud</td>
 <td>Risposta &gt; 2 s nel test</td>
 <td>Bianchi</td>
@@ -128,7 +127,7 @@
 <td>Resistenza del personale al cambiamento</td>
 <td>3</td>
 <td>3</td>
-<td>🟡 9</td>
+<td><span class="risk-mid">9</span></td>
 <td><strong>Mitigare:</strong> un utente chiave per sede alle sprint review, formazione prima di ogni rilascio</td>
 <td>Feedback negativi alle review</td>
 <td>Direttori</td>
@@ -138,7 +137,7 @@
 <td>Uscita o malattia di uno sviluppatore</td>
 <td>2</td>
 <td>4</td>
-<td>🟡 8</td>
+<td><span class="risk-mid">8</span></td>
 <td><strong>Mitigare:</strong> revisione del codice incrociata, lavoro in coppia sulle parti critiche, documentazione. <strong>Piano B:</strong> sostituto da AppForge</td>
 <td>Assenza &gt; 5 giorni</td>
 <td>CEO AppForge</td>
@@ -148,7 +147,7 @@
 <td>Ritardo nell'approvazione degli store</td>
 <td>2</td>
 <td>4</td>
-<td>🟡 8</td>
+<td><span class="risk-mid">8</span></td>
 <td><strong>Mitigare:</strong> account aperti a gennaio, versione di test inviata agli store già nello Sprint 3, linee guida verificate</td>
 <td>Rifiuto della prima pubblicazione</td>
 <td>Galli</td>
@@ -158,7 +157,7 @@
 <td>Ritardo nell'attivazione dei pagamenti</td>
 <td>2</td>
 <td>2</td>
-<td>🟢 4</td>
+<td><span class="risk-low">4</span></td>
 <td><strong>Accettare:</strong> i pagamenti sono in R3; nel frattempo si paga in reception</td>
 <td>Account non attivo entro aprile</td>
 <td>Ricci</td>
@@ -168,7 +167,7 @@
 <td>Guasto dell'infrastruttura in produzione</td>
 <td>1</td>
 <td>4</td>
-<td>🟢 4</td>
+<td><span class="risk-low">4</span></td>
 <td><strong>Trasferire:</strong> accordo sui livelli di servizio (SLA) col fornitore cloud, backup giornalieri</td>
 <td>Disponibilità &lt; 99,5%</td>
 <td>Bianchi</td>
@@ -186,7 +185,7 @@
 </div>
 <footer class="site-footer">CentroPlus – Elaborato di Project Management · Daniel Meco · Università di Bologna, Campus di Cesena</footer>
 <script>
-document.querySelector('.menu-btn').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
+document.querySelector('.menu-btn').addEventListener('click',e=>e.currentTarget.setAttribute('aria-expanded',document.querySelector('.sidebar').classList.toggle('open')));
 </script>
 
 </body>

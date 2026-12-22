@@ -4,244 +4,92 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Daniel Meco</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <meta name="description" content="University and personal projects by Daniel Meco: web, desktop, mobile and project management.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-
-    <section class="projects-hero">
-        <div class="container">
-            <div class="hero-badge" data-i18n="projects.hero.badge">Portfolio</div>
-            <h1 data-i18n="projects.hero.h1">My Projects</h1>
-            <p data-i18n="projects.hero.p">A collection of my recent work and personal projects</p>
+    <main class="container">
+        <div class="intro">
+            <h1 data-i18n="projects.title">Projects</h1>
+            <p data-i18n="projects.intro">University and personal projects.</p>
         </div>
-    </section>
 
-    <section class="projects-content">
-        <div class="container">
-            <div class="projects-filter" data-reveal>
-                <button class="filter-btn active" data-filter="all" data-i18n="projects.filter.all">All Projects</button>
-                <button class="filter-btn" data-filter="web" data-i18n="projects.filter.web">Web Development</button>
-                <button class="filter-btn" data-filter="desktop" data-i18n="projects.filter.desktop">Desktop Applications</button>
-                <button class="filter-btn" data-filter="mobile" data-i18n="projects.filter.mobile">Mobile Apps</button>
-                <button class="filter-btn" data-filter="pm" data-i18n="projects.filter.pm">Project Management</button>
-            </div>
-
-            <div class="projects-grid">
-                <!-- CentroPlus – Project Management -->
-                <div class="project-card" data-category="pm">
-                    <div class="project-image" style="position: relative; width: 100%; height: 0; padding-bottom: 60%; overflow: hidden;">
-                        <img src="assets/images/centroplus.png" alt="CentroPlus – Project Management" 
-                             style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; object-fit: cover; object-position: center;">
-                    </div>
-                    <div class="project-info">
-                        <h3>CentroPlus – Project Management</h3>
-                        <p data-i18n="projects.centroplus.p">Project Management exam project (University of Bologna): simulated management of CentroPlus, a web and mobile app for a chain of sports centres. Agile/Scrum from scoping to closing, with business case, Kano + MoSCoW backlog, Monte Carlo forecasting, risk management and AgileEVM.</p>
-                        <div class="project-tags">
-                            <span>Scrum</span>
-                            <span>Risk Management</span>
-                            <span>Monte Carlo</span>
-                            <span>AgileEVM</span>
-                            <span>Python</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="centroplus/index.html" class="btn">
-                                <i class="fas fa-book-open"></i> <span data-i18n="projects.report">Read the Report</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- RAG Project -->
-                <div class="project-card" data-category="web">
-                    <div class="project-image" style="position: relative; width: 100%; height: 0; padding-bottom: 60%; overflow: hidden;">
-                        <img src="assets/images/rag.png" alt="RAG Question Answering" 
-                             style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; object-fit: cover; object-position: center;" 
-                             onerror="this.src='https://via.placeholder.com/600x400?text=RAG'">
-                    </div>
-                    <div class="project-info">
-                        <h3>RAG - Question Answering</h3>
-                        <p data-i18n="projects.rag.p">RAG - Question Answering based on RAG for Italian texts: Combines a retrieval module (recovery of relevant texts) with a generation module to produce answers on the recovered documents. Employed to reduce hallucinations of generative models by providing external evidence, allowing updated answers without retraining the generator.</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>RAG</span>
-                            <span>LLMs</span>
-                            <span>AI</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://colab.research.google.com/drive/1o1PaIjE8jDSEbsqtZB_i4g-5EVnWzDNl?usp=sharing#scrollTo=QXOokooGEcOV" class="btn" target="_blank">
-                                <i class="fas fa-external-link-alt"></i> <span data-i18n="projects.source">View Source</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Escape Room Project -->
-                <div class="project-card" data-category="web">
-                    <div class="project-image" style="position: relative; width: 100%; height: 0; padding-bottom: 60%; overflow: hidden;">
-                        <img src="assets/images/escapeRoom.png" alt="Escape Room" 
-                             style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; object-fit: cover; object-position: center;" 
-                             onerror="this.src='https://via.placeholder.com/600x400?text=Escape+Room'">
-                    </div>
-                    <div class="project-info">
-                        <h3>Escape Room</h3>
-                        <p data-i18n="projects.escape.p">Escape Room Multiplayer Game is a real-time web application where players collaborate to solve puzzles and overcome challenges within a fixed time limit. The game features interactive elements, timer countdowns, and team coordination.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>NodeJs</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/danielmec/Escape-Room.git" class="btn" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="projects.source">View Source</span>
-                            </a>
-                            <!-- <a href="#" class="btn">Live Demo</a> -->
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Fit Flow Project -->
-                <div class="project-card" data-category="desktop" data-category="mobile">
-                    <div class="project-image" style="position: relative; width: 100%; height: 0; padding-bottom: 60%; overflow: hidden;">
-                        <img src="assets/images/FitFlow.png" alt="Fit Flow" 
-                             style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; object-fit: cover; object-position: center;" 
-                             onerror="this.src='https://via.placeholder.com/600x400?text=Fit+Flow'">
-                    </div>
-                    <div class="project-info">
-                        <h3>Fit Flow</h3>
-                        <p data-i18n="projects.fitflow.p">A cross-platform application (iOS, MacOS, Android, Desktop) built with .NET MAUI that manages gym customers, personal trainers, workout plans, equipment, and a booking system to provide a pre-scheduled training plan, saving time.</p>
-                        <div class="project-tags">
-                            <span>C#</span>
-                            <span>XAML</span>
-                            <span>Firebase NoSQL</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/danielmec/GymProject.git" class="btn" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="projects.source">View Source</span>
-                            </a>
-                            <!-- <a href="#" class="btn">Live Demo</a> -->
-                        </div>
-                    </div>
-                </div>
-
-
-                <!-- Risk Project -->
-                <div class="project-card" data-category="desktop">
-                    <div class="project-image" style="position: relative; width: 100%; height: 0; padding-bottom: 60%; overflow: hidden;">
-                        <img src="assets/images/risk.png" alt="Risk Multiplayer Application" 
-                             style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; object-fit: cover; object-position: center;" 
-                             onerror="this.src='https://via.placeholder.com/600x400?text=Risk+Multiplayer+Application'">
-                    </div>
-                    <div class="project-info">
-                        <h3>Risk Multiplayer Application</h3>
-                        <p data-i18n="projects.risk.p">Risk is a multiplayer desktop application inspired by the board game Risiko, developed entirely in Scala. The project features a modular and functional architecture, supporting two game modes: local and online.</p>
-                
-                        <div class="project-tags">
-                            <span>Scala</span>
-                            <span>Akka</span>
-                            <span>ScalaFX</span>
-                            <span>SBT</span>
-                            <span>Java</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/danielmec/PPS-25-Risk.git" class="btn" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="projects.source">View Source</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Java Dependency Analyzer Project -->
-                <div class="project-card" data-category="desktop">
-                    <div class="project-image" style="position: relative; width: 100%; height: 0; padding-bottom: 60%; overflow: hidden;">
-                        <img src="assets/images/Analyzer.png" alt="Java Dependency Analyzer" 
-                             style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 100%; height: 100%; object-fit: cover; object-position: center;" 
-                             onerror="this.src='https://via.placeholder.com/600x400?text=Java+Dependency+Analyzer'">
-                    </div>
-                    <div class="project-info">
-                        <h3>Java Dependency Analyzer</h3>
-                        <p data-i18n="projects.analyzer.p">A desktop application that analyzes dependencies in Java projects. The application scans user-selected Java projects, extracts dependencies from each Java file, visualizes class relationships through an interactive graph, and provides statistics on analyzed files and found dependencies.</p>
-                        <div class="project-tags">
-                            <span>Electron</span>
-                            <span>Node.js</span>
-                            <span>React</span>
-                            <span>D3.js</span>
-                            <span>RxJS</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/danielmec/pcd-assignment-02.git" class="btn" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="projects.source">View Source</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-
-                <!-- Distributed Honeypot -->
-                <div class="project-card" data-category="web" data-reveal>
-                    <div class="project-image" style="position:relative;width:100%;height:0;padding-bottom:60%;overflow:hidden;background:linear-gradient(135deg,#0d1117 60%,#1a1a2e);">
-                        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;">
-                            <i class="fas fa-shield-virus" style="font-size:4rem;color:#4361ee;"></i>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>Distributed Honeypot</h3>
-                        <p data-i18n="projects.honeypot.p">Distributed cybersecurity system that simulates vulnerable services (fake login page, SSH server, file uploader) to capture and analyze intrusion attempts in real time. Real-time dashboard with live map visualization, charts and interactive SSH terminal.</p>
-                        <div class="project-tags">
-                            <span>Vue.js 3</span>
-                            <span>Node.js</span>
-                            <span>MongoDB</span>
-                            <span>MQTT</span>
-                            <span>Socket.IO</span>
-                            <span>Docker</span>
-                            <span>Groq AI</span>
-                            <span>Nginx</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/floyddc/Distributed-Honeypot.git" class="btn" target="_blank">
-                                <i class="fab fa-github"></i> <span data-i18n="projects.source">View Source</span>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-
-                <!-- Spazio per progetti futuri 
-                <div class="project-card future-project" data-category="mobile">
-                    <div class="project-image" style="position: relative; width: 100%; height: 0; padding-bottom: 60%; overflow: hidden; background-color: #f4f7fa;">
-                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
-                            <i class="fas fa-mobile-alt" style="font-size: 4rem; color: var(--primary-color);"></i>
-                            <h3 style="margin-top: 20px;" data-i18n="projects.comingsoon">Coming Soon</h3>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3 data-i18n="projects.mobile.h3">Mobile App Project</h3>
-                        <p data-i18n="projects.mobile.p">A new mobile application project is currently in development. Stay tuned for updates!</p>
-                        <div class="project-tags">
-                            <span>React Native</span>
-                            <span>Firebase</span>
-                            <span>In Development</span>
-                        </div>
-                    </div>
-                </div>
-            -->
-            </div>
+        <div class="filters">
+            <button type="button" data-filter="all" aria-pressed="true" data-i18n="projects.filter.all">All</button>
+            <button type="button" data-filter="web" aria-pressed="false" data-i18n="projects.filter.web">Web</button>
+            <button type="button" data-filter="desktop" aria-pressed="false" data-i18n="projects.filter.desktop">Desktop</button>
+            <button type="button" data-filter="mobile" aria-pressed="false" data-i18n="projects.filter.mobile">Mobile</button>
+            <button type="button" data-filter="pm" aria-pressed="false" data-i18n="projects.filter.pm">Project management</button>
         </div>
-    </section>
 
-    <section class="project-cta">
-        <div class="container">
-            <h2 data-i18n="projects.cta.h2">Have a project in mind?</h2>
-            <p data-i18n="projects.cta.p">I'm always looking for new challenges and opportunities to collaborate.</p>
-            <a href="contact.html" class="btn primary" data-i18n="projects.cta.btn">Let's Talk</a>
+        <div class="project-list">
+            <article class="project" data-category="pm">
+                <div class="project-text">
+                    <h3>CentroPlus</h3>
+                    <p class="tech">Scrum, risk management, Monte Carlo, AgileEVM, Python</p>
+                    <p data-i18n="project.centroplus">Project Management exam at the University of Bologna: the simulated management of a web and mobile app for a chain of sports centres. It follows a Scrum project from scoping to closing, including business case, backlog, Monte Carlo forecasts, risk management and AgileEVM.</p>
+                    <p><a href="centroplus/index.html" data-i18n="projects.report">Read the report (in Italian)</a></p>
+                </div>
+                <img class="fit-chart" src="centroplus/img/burnup.png" alt="CentroPlus release burnup chart" loading="lazy">
+            </article>
+            <article class="project" data-category="web">
+                <div class="project-text">
+                    <h3>RAG question answering</h3>
+                    <p class="tech">Python, RAG, LLMs</p>
+                    <p data-i18n="project.rag">Question answering on Italian texts. A retrieval module finds the relevant documents and a generation module answers from them, which reduces hallucinations and allows updated answers without retraining the model.</p>
+                    <p><a href="https://colab.research.google.com/drive/1o1PaIjE8jDSEbsqtZB_i4g-5EVnWzDNl?usp=sharing#scrollTo=QXOokooGEcOV" data-i18n="projects.notebook">Open the notebook</a></p>
+                </div>
+            </article>
+            <article class="project" data-category="web">
+                <div class="project-text">
+                    <h3>Escape Room</h3>
+                    <p class="tech">HTML, CSS, JavaScript, React, Node.js, Socket.io</p>
+                    <p data-i18n="project.escape">Real-time multiplayer web game in which a team solves puzzles together before the time runs out. Live communication between players uses Socket.io.</p>
+                    <p><a href="https://github.com/danielmec/Escape-Room.git" data-i18n="projects.source">Source code</a></p>
+                </div>
+                <img src="assets/images/escapeRoom.png" alt="Escape Room start screen" loading="lazy">
+            </article>
+            <article class="project" data-category="desktop mobile">
+                <div class="project-text">
+                    <h3>FitFlow</h3>
+                    <p class="tech">C#, XAML, .NET MAUI, Firebase</p>
+                    <p data-i18n="project.fitflow">Gym management app for iOS, macOS, Android and desktop. It handles customers, personal trainers, workout plans, equipment and bookings.</p>
+                    <p><a href="https://github.com/danielmec/GymProject.git" data-i18n="projects.source">Source code</a></p>
+                </div>
+                <img class="fit-upper" src="assets/images/FitFlow.png" alt="FitFlow login screen" loading="lazy">
+            </article>
+            <article class="project" data-category="desktop">
+                <div class="project-text">
+                    <h3>Risk</h3>
+                    <p class="tech">Scala, Akka, ScalaFX, SBT</p>
+                    <p data-i18n="project.risk">Multiplayer desktop version of the board game Risk, written entirely in Scala with a modular, functional architecture. It can be played locally or online.</p>
+                    <p><a href="https://github.com/danielmec/PPS-25-Risk.git" data-i18n="projects.source">Source code</a></p>
+                </div>
+                <img src="assets/images/risk.png" alt="Risk game board during a match" loading="lazy">
+            </article>
+            <article class="project" data-category="desktop">
+                <div class="project-text">
+                    <h3>Java Dependency Analyzer</h3>
+                    <p class="tech">Electron, Node.js, React, D3.js, RxJS</p>
+                    <p data-i18n="project.analyzer">Desktop tool that scans a Java project, extracts the dependencies between classes and shows them as an interactive graph, with statistics on the analysed files.</p>
+                    <p><a href="https://github.com/danielmec/pcd-assignment-02.git" data-i18n="projects.source">Source code</a></p>
+                </div>
+                <img class="fit-left" src="assets/images/Analyzer.png" alt="Dependency Analyzer window" loading="lazy">
+            </article>
+            <article class="project" data-category="web">
+                <div class="project-text">
+                    <h3>Distributed Honeypot</h3>
+                    <p class="tech">Vue.js, Node.js, MongoDB, MQTT, Socket.IO, Docker, Nginx, Groq</p>
+                    <p data-i18n="project.honeypot">Distributed system that simulates vulnerable services (login page, SSH server, file uploader) to record intrusion attempts in real time. It includes a live dashboard with a map, LLM-based attack analysis, containerised microservices and a CI/CD pipeline.</p>
+                    <p><a href="https://github.com/floyddc/Distributed-Honeypot.git" data-i18n="projects.source">Source code</a></p>
+                </div>
+            </article>
         </div>
-    </section>
+    </main>
 
     <script src="js/navbar.js"></script>
     <script src="js/footer.js"></script>

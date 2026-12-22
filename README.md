@@ -8,8 +8,7 @@ Il progetto è composto dai seguenti file e cartelle:
 
 - **index.html**: La pagina principale del sito, contenente la struttura HTML di base e i collegamenti ai file CSS e JavaScript.
 - **css/**: Cartella contenente i file CSS.
-  - **style.css**: Stili principali per il sito.
-  - **responsive.css**: Stili responsivi per adattare il sito a diverse dimensioni di schermo.
+  - **style.css**: Stili del sito, compresi quelli per schermi piccoli.
 - **js/**: Cartella contenente i file JavaScript.
   - **main.js**: Codice JavaScript principale per gestire interazioni e dinamiche della pagina.
 - **assets/**: Cartella contenente risorse grafiche.

@@ -1,165 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Meco | Portfolio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <title>Daniel Meco, computer engineer</title>
+    <meta name="description" content="Daniel Meco, Master's student in Computer Engineering at the University of Bologna. Projects and contact details.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-badge" data-i18n="index.hero.badge">Available for opportunities</div>
-                <h1 data-i18n-html="index.hero.h1">Hello, I'm <span>Daniel Meco</span></h1>
-                <h2><span id="typed-text">Computer Engineer</span></h2>
-                <p data-i18n="index.hero.p">Welcome to my professional portfolio. I create elegant solutions through
-                    code — web, desktop, and beyond.</p>
-                <div class="cta-buttons">
-                    <a href="projects.html" class="btn primary"><span data-i18n="index.hero.work">View My
-                            Work</span></a>
-                    <a href="contact.html" class="btn secondary"><span data-i18n="index.hero.contact">Contact
-                            Me</span></a>
-                </div>
-            </div>
+    <main class="container">
+        <div class="intro">
+            <h1>Daniel Meco</h1>
+            <p class="role" data-i18n="home.role">Computer engineer, Rimini, Italy</p>
+            <p data-i18n="home.p1">I'm a Master's student in Computer Engineering at the University of Bologna. I build web, desktop and cross-platform applications, and I'm interested in distributed systems and artificial intelligence.</p>
+            <p data-i18n="home.p2">I'm currently available for work opportunities.</p>
+            <ul class="link-list">
+                <li><a href="mailto:danielmeco20@gmail.com">danielmeco20@gmail.com</a></li>
+                <li><a href="https://github.com/danielmec">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/daniel-meco-62a2a9253/">LinkedIn</a></li>
+            </ul>
         </div>
-    </section>
 
-    <section class="featured-projects">
-        <div class="container">
-            <h2 class="section-title" data-reveal data-i18n-html="index.featured.title">Featured <span>Projects</span>
-            </h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/rag.png" alt="RAG Question Answering"
-                            onerror="this.src='https://via.placeholder.com/350x200?text=RAG'">
-                    </div>
-                    <div class="project-info">
-                        <h3>RAG - Question Answering</h3>
-                        <p data-i18n="index.rag.desc">RAG - Question Answering based on RAG for Italian texts: Combines
-                            a retrieval module with a generation module to produce answers on recovered documents. Used
-                            to reduce hallucinations of generative models by providing external evidence.</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>RAG</span>
-                            <span>LLMs</span>
-                            <span>AI</span>
-                        </div>
-                        <a href="https://colab.research.google.com/drive/1o1PaIjE8jDSEbsqtZB_i4g-5EVnWzDNl?usp=sharing#scrollTo=QXOokooGEcOV"
-                            target="_blank" class="btn" data-i18n="index.learn">Learn More</a>
-                    </div>
+        <section>
+            <h2 data-i18n="home.projects">Selected projects</h2>
+            <article class="project" data-category="web">
+                <div class="project-text">
+                    <h3>RAG question answering</h3>
+                    <p class="tech">Python, RAG, LLMs</p>
+                    <p data-i18n="project.rag">Question answering on Italian texts. A retrieval module finds the relevant documents and a generation module answers from them, which reduces hallucinations and allows updated answers without retraining the model.</p>
+                    <p><a href="https://colab.research.google.com/drive/1o1PaIjE8jDSEbsqtZB_i4g-5EVnWzDNl?usp=sharing#scrollTo=QXOokooGEcOV" data-i18n="projects.notebook">Open the notebook</a></p>
                 </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/escapeRoom.png" alt="Project 1"
-                            onerror="this.src='https://via.placeholder.com/350x200?text=Project+1'">
-                    </div>
-                    <div class="project-info">
-                        <h3>Escape Room</h3>
-                        <p data-i18n="index.escape.desc">Escape Room Multiplayer Game is a real-time web application
-                            where players collaborate to solve puzzles and overcome challenges within a fixed time
-                            limit.</p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>NodeJs</span>
-                            <span>React</span>
-                        </div>
-                        <a href="https://github.com/danielmec/Escape-Room.git" class="btn" data-i18n="index.learn">Learn
-                            More</a>
-                    </div>
+            </article>
+            <article class="project" data-category="web">
+                <div class="project-text">
+                    <h3>Escape Room</h3>
+                    <p class="tech">HTML, CSS, JavaScript, React, Node.js, Socket.io</p>
+                    <p data-i18n="project.escape">Real-time multiplayer web game in which a team solves puzzles together before the time runs out. Live communication between players uses Socket.io.</p>
+                    <p><a href="https://github.com/danielmec/Escape-Room.git" data-i18n="projects.source">Source code</a></p>
                 </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/images/FitFlow.png" alt="Project 2"
-                            onerror="this.src='https://via.placeholder.com/350x200?text=Project+2'">
-                    </div>
-                    <div class="project-info">
-                        <h3>Fit Flow</h3>
-                        <p data-i18n="index.fitflow.desc">FitFlow is a cross-platform application (iOS, MacOS, Android,
-                            Desktop) developed with .NET MAUI that offers a comprehensive solution for gym management.
-                        </p>
-                        <div class="project-tags">
-                            <span>C#</span>
-                            <span>XAML</span>
-                            <span>Firebase NoSQL</span>
-                        </div>
-                        <a href="https://github.com/danielmec/GymProject.git" class="btn" data-i18n="index.learn">Learn
-                            More</a>
-                    </div>
+                <img src="assets/images/escapeRoom.png" alt="Escape Room start screen" loading="lazy">
+            </article>
+            <article class="project" data-category="desktop mobile">
+                <div class="project-text">
+                    <h3>FitFlow</h3>
+                    <p class="tech">C#, XAML, .NET MAUI, Firebase</p>
+                    <p data-i18n="project.fitflow">Gym management app for iOS, macOS, Android and desktop. It handles customers, personal trainers, workout plans, equipment and bookings.</p>
+                    <p><a href="https://github.com/danielmec/GymProject.git" data-i18n="projects.source">Source code</a></p>
                 </div>
-            </div>
-            <div class="view-all">
-                <a href="projects.html" class="btn secondary" data-i18n="index.viewall">View All Projects</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="skills">
-        <div class="container">
-            <h2 class="section-title" data-reveal data-i18n-html="index.skills.title">My <span>Skills</span></h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3 data-i18n="index.skills.frontend">Frontend</h3>
-                    <ul>
-                        <li><i class="fab fa-html5"></i> HTML5</li>
-                        <li><i class="fab fa-css3-alt"></i> CSS3</li>
-                        <li><i class="fab fa-js"></i> JavaScript</li>
-                        <li><i class="fab fa-react"></i> React</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3 data-i18n="index.skills.backend">Backend</h3>
-                    <ul>
-                        <li><i class="fab fa-java"></i> Java</li>
-                        <li><i class="fas fa-code"></i> Scala</li>
-                        <li><i class="fas fa-code"></i> C++</li>
-                        <li><i class="fab fa-code"></i> C#</li>
-                        <li><i class="fab fa-node-js"></i> Node.js</li>
-                        <li><i class="fas fa-database"></i> SQL</li>
-                        <li><i class="fab fa-python"></i> Python</li>
-                        <li><i class="fab fa-php"></i> PHP</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3 data-i18n="index.skills.tools">Tools</h3>
-                    <ul>
-                        <li><i class="fab fa-git-alt"></i> Git</li>
-                        <li><i class="fab fa-github"></i> GitHub</li>
-                        <li><i class="fas fa-terminal"></i> Command Line</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="contact-brief">
-        <div class="container">
-            <h2 data-reveal data-i18n="index.cta.h2">Interested in working together?</h2>
-            <p data-i18n="index.cta.p">I'm always open to discussing new projects, creative ideas or opportunities to be
-                part of your vision.</p>
-            <a href="contact.html" class="btn primary" data-i18n="index.cta.btn">Get In Touch</a>
-        </div>
-    </section>
+                <img class="fit-upper" src="assets/images/FitFlow.png" alt="FitFlow login screen" loading="lazy">
+            </article>
+            <p class="more"><a href="projects.html" data-i18n="home.all">All projects</a></p>
+        </section>
+    </main>
 
     <script src="js/navbar.js"></script>
     <script src="js/footer.js"></script>
     <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
-
 </html>
