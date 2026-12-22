@@ -18,7 +18,7 @@
   </div>
 </header>
 <div class="layout">
-<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a><ul class="sub"><li><a href="../doc/execution-01-regole-del-team.html">01 – Regole operative del team</a></li><li><a href="../doc/execution-02-gestione-delle-modifiche.html" class="active">02 – Gestione delle modifiche e registro delle change request</a></li><li><a href="../doc/execution-03-diario-degli-sprint.html">03 – Diario degli sprint</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-sprint-01-planning.html">Sprint 1 – Sprint Planning</a></li><li><a href="../doc/verbale-sprint-04-review-e-retrospettiva.html">Sprint 4 – Sprint Review (Release 1) e Retrospettiva</a></li><li><a href="../doc/verbale-steering-committee-r2.html">Steering Committee – Release 2 e CR-02</a></li></ul></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"></span><span>Indice degli allegati</span></a></li></ul></aside>
+<aside class="sidebar"><h4>Relazione</h4><ul><li><a href="../index.html"><span class="num"></span><span>Panoramica</span></a></li><li><a href="../scoping.html"><span class="num">1</span><span>Scoping</span></a></li><li><a href="../planning.html"><span class="num">2</span><span>Planning</span></a></li><li><a href="../execution.html"><span class="num">3</span><span>Launching ed Execution</span></a><ul class="sub"><li><a href="../doc/execution-01-regole-del-team.html">01 – Regole operative del team</a></li><li><a href="../doc/execution-02-gestione-delle-modifiche.html" class="active">02 – Gestione delle modifiche e registro delle change request</a></li><li><a href="../doc/execution-03-diario-degli-sprint.html">03 – Diario degli sprint</a></li><li class="label">Verbali</li><li><a href="../doc/verbale-sprint-01-planning.html">Sprint 1 – Sprint Planning</a></li><li><a href="../doc/verbale-sprint-04-review-e-retrospettiva.html">Sprint 4 – Sprint Review (Release 1) e Retrospettiva</a></li><li><a href="../doc/verbale-steering-committee-r2.html">Steering Committee – Release 2, CR-02 e CR-03</a></li></ul></li><li><a href="../monitoring.html"><span class="num">4</span><span>Monitoring & Controlling</span></a></li><li><a href="../closing.html"><span class="num">5</span><span>Closing</span></a></li><li><a href="../alternative.html"><span class="num"></span><span>Alternative considerate</span></a></li><li><a href="../allegati.html"><span class="num"></span><span>Indice degli allegati</span></a></li></ul></aside>
 <main><div class="content">
 <div class="breadcrumb"><a href="../index.html">CentroPlus</a> › <a href="../execution.html">Launching ed Execution</a> › Documento 02</div><div class="md"><h1>02 – Gestione delle modifiche e registro delle change request</h1>
 <p><em>CentroPlus – aggiornato al 30 luglio 2027</em></p>
@@ -134,7 +134,7 @@
 <td>Sponsor</td>
 <td>Gestione dei tornei di padel (tabelloni, iscrizioni a squadre)</td>
 <td>+21</td>
-<td>⏸️ <strong>Rinviata</strong> dallo Steering (28/05). Vedi analisi sotto.</td>
+<td><strong>Rinviata</strong> dallo Steering (28/05). Vedi analisi sotto.</td>
 </tr>
 <tr>
 <td>M-02</td>
@@ -144,6 +144,15 @@
 <td>Esportazione delle presenze per corso</td>
 <td>+3</td>
 <td>Aggiunta alla R3, dallo scope bank</td>
+</tr>
+<tr>
+<td><strong>CR-03</strong></td>
+<td>20/05</td>
+<td>B</td>
+<td>Marco Pasini, direttore di Cesena (tramite la PO)</td>
+<td>Prenotazione delle singole postazioni della sala pesi (rack, pedane, panche), come estensione della storia 2.5. Richiede QR o lettori sulle postazioni, cioè hardware fuori scope nelle CoS.</td>
+<td>+13</td>
+<td><strong>Rinviata</strong> dallo Steering (28/05) con un criterio basato sui dati. Vedi analisi sotto.</td>
 </tr>
 <tr>
 <td>M-03</td>
@@ -175,6 +184,79 @@
 <li><strong>Decisione dello Steering Committee:</strong> rinviata. Lo sponsor concorda: i tornei sono utili ma non urgenti, la priorità è avviare bene tutte e tre le sedi.</li>
 </ul>
 <p><em>A posteriori la decisione si è rivelata corretta: a giugno sono arrivate le migliorie per gli over 60 (M-03, 8 SP), che senza scope bank non sarebbero entrate.</em></p>
+<h2 id="5-esempio-di-analisi-d-impatto-cr-03-prenotazione-delle-postazioni-in-sala-pesi">5. Esempio di analisi d'impatto: CR-03 (prenotazione delle postazioni in sala pesi)</h2>
+<ul>
+<li>
+<p><strong>Problema segnalato:</strong> a Cesena, nelle ore di punta (18–20), la sala pesi è piena e gli iscritti si contendono rack e pedane. In aprile sono arrivati due reclami scritti.</p>
+</li>
+<li>
+<p><strong>Scope:</strong> circa 13 SP: anagrafica delle postazioni, slot da 30 minuti, check-in con QR sulla postazione, gestione dei no-show. Lo scope bank residuo è di 14 SP, quindi non resterebbe margine per Forlì e Rimini, come per la CR-02.</p>
+</li>
+<li>
+<p><strong>Costi per il cliente:</strong> QR o lettori su ogni postazione, cioè un acquisto di hardware escluso dalle CoS.</p>
+</li>
+<li>
+<p><strong>Valore incerto.</strong> È stato fatto un sondaggio in app agli iscritti di Cesena: una domanda in stile Kano, 214 risposte.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Esito Kano</th>
+<th>Quota</th>
+<th>Chi risponde così</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attrattiva</td>
+<td>24%</td>
+<td>Soprattutto chi si allena con il bilanciere</td>
+</tr>
+<tr>
+<td>Indifferente</td>
+<td>49%</td>
+<td></td>
+</tr>
+<tr>
+<td>Inversa</td>
+<td>21%</td>
+<td>&quot;Non voglio dover prenotare per allenarmi&quot;</td>
+</tr>
+<tr>
+<td>Risposte contraddittorie</td>
+<td>6%</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>La funzione interessa una minoranza, e un utente su cinque la vivrebbe come un ostacolo. Per gli over 60 il rischio è ancora maggiore.</p>
+</li>
+<li>
+<p><strong>Il problema è costante o occasionale?</strong> Non lo sa ancora nessuno. I dati di affollamento della sala pesi (storia 2.6, in esercizio dalla R2) sono disponibili solo da pochi giorni.</p>
+</li>
+<li>
+<p><strong>Alternative valutate:</strong></p>
+<ul>
+<li>approvare subito;</li>
+<li>respingere;</li>
+<li><strong>rinviare con un criterio misurabile</strong>, intervenendo intanto con una misura organizzativa a costo zero.</li>
+</ul>
+</li>
+<li>
+<p><strong>Decisione dello Steering Committee: rinvio con criterio.</strong></p>
+<ul>
+<li><em>Misura immediata:</em> regola dei 20 minuti per rack e pedane nelle ore di punta, decisa dal direttore di sede.</li>
+<li><em>Criterio:</em> la funzione entra nella roadmap, come pilota limitato a rack e pedane della sede interessata, se l'affollamento nelle ore di punta supera l'<strong>85% della capienza per almeno 3 giorni a settimana</strong>.</li>
+<li><em>Periodo di misura:</em> dal 13 settembre al 10 ottobre. Su suggerimento dei direttori, i mesi estivi sono esclusi perché non rappresentativi.</li>
+<li><em>Verifica:</em> nel Post-Implementation Audit.</li>
+</ul>
+</li>
+</ul>
+<p><em>Perché questa CR è interessante:</em></p>
+<ul>
+<li><strong>non ogni problema richiede software:</strong> la regola dei 20 minuti ha risposto subito ai reclami;</li>
+<li><strong>la decisione sul software è stata presa sui dati e non sulle impressioni;</strong></li>
+<li><strong>possedere il codice (scelta make) permette di aggiungere la funzione quando i dati la giustificano.</strong> Con un SaaS Sport Village dipenderebbe dalla roadmap del fornitore.</li>
+</ul>
 </div><nav class="pager"><a class="prev" href="../doc/execution-01-regole-del-team.html"><small>← Precedente</small>01 – Regole operative del team</a><a class="next" href="../doc/execution-03-diario-degli-sprint.html"><small>Successivo →</small>03 – Diario degli sprint</a></nav>
 </div></main>
 </div>
