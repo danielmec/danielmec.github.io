@@ -176,9 +176,26 @@
 </pre>
 <p><em>Il diagramma Mermaid qui sopra è una versione testuale semplificata. Il Gantt di riferimento è quello qui sotto.</em></p>
 <p><img src="../img/Gantt.png" alt="Gantt di progetto" /></p>
+<h2 id="project-network-diagram-livello-release">Project network diagram (livello release)</h2>
+<p>Il diagramma reticolare è fatto <strong>a livello di release, non di singole attività</strong>. In Scrum le attività di sviluppo si definiscono sprint per sprint, quindi un reticolo dettagliato per sei mesi sarebbe stato inventato e da rifare a ogni modifica. Restano invece le dipendenze tra blocchi di lavoro e quelle esterne, che vanno pianificate.</p>
+<p><img src="../img/Network_Diagram.png" alt="Project network diagram di CentroPlus" /></p>
+<p><strong>Come si legge</strong></p>
+<ul>
+<li><strong>Cammino critico</strong> (in rosso): la catena delle release. Ogni giorno di ritardo sposterebbe la data finale; poiché le date sono fisse per contratto, un ritardo qui si assorbe <strong>riducendo lo scope</strong>, non spostando la data (esempio: M-04).</li>
+<li><strong>Attività parallele</strong> (in grigio), ciascuna con il suo margine (<em>slack</em>):
+<ul>
+<li>DPIA: deve finire prima dell'UAT di Cesena, margine di 5 giorni lavorativi;</li>
+<li>spike sui tornelli: decide come integrare gli accessi nella R2, margine di circa 2 mesi;</li>
+<li>test di carico e penetration test: margine <strong>zero</strong> rispetto all'UAT di Forlì, quindi di fatto critici;</li>
+<li>account dei pagamenti: dipendenza da un fornitore esterno, serve alle storie della R3.</li>
+</ul>
+</li>
+<li><strong>Consuntivo</strong> (in arancione): il test di carico fallito (I-06) ha consumato un margine già nullo ed è stato risolto in 4 giorni; il ritardo dell'account dei pagamenti (I-08) è stato assorbito spostando le storie allo Sprint 11.</li>
+</ul>
 <p><strong>File allegati:</strong></p>
 <ul>
 <li><code>Gantt.png</code>: generato dallo script <code>gantt.py</code>;</li>
+<li><code>Network_Diagram.png</code>: generato dallo script <code>network.py</code>;</li>
 <li><code>CentroPlus_Gantt.gan</code>: progetto completo per <strong>GanttProject</strong>, con dipendenze fine-inizio, festività, risorse e percentuali di impegno.</li>
 </ul>
 </div><nav class="pager"><a class="prev" href="../doc/planning-04-stime-velocity-monte-carlo.html"><small>← Precedente</small>04 – Stime, velocity e previsione Monte Carlo</a><a class="next" href="../doc/planning-06-budget.html"><small>Successivo →</small>06 – Budget</a></nav>
