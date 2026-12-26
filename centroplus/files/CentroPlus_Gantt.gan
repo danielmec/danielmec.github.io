@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project name="CentroPlus" company="AppForge S.r.l." webLink="" view-date="2027-01-01" view-index="0" gantt-divider-location="420" resource-divider-location="300" version="3.2.3247" locale="it_IT">
-  <description><![CDATA[CentroPlus – App per i centri sportivi Sport Village. Release plan di riferimento (baseline approvata il 29/01/2027).]]></description>
+<project name="CentroPlus" company="LabApp S.r.l." webLink="" view-date="2027-01-01" view-index="0" gantt-divider-location="420" resource-divider-location="300" version="3.2.3247" locale="it_IT">
+  <description><![CDATA[CentroPlus – App per i centri sportivi Polisport Group. Release plan di riferimento (baseline approvata il 29/01/2027).]]></description>
   <view zooming-state="default:4" id="gantt-chart">
     <field id="tpd3" name="Nome" width="260" order="0"/>
     <field id="tpd4" name="Data inizio" width="80" order="1"/>
